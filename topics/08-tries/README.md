@@ -93,11 +93,19 @@ def dfs(n, i):
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0208 | [Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree/) | Medium | Trie | ✅ |
-| 0211 | [Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure/) | Medium | Trie + DFS on wildcard | ✅ |
-| 0421 | [Maximum XOR of Two Numbers in an Array](0421-maximum-xor-of-two-numbers-in-an-array/) | Medium | Binary trie, greedy opposite bit | ✅ |
-| 0648 | [Replace Words](0648-replace-words/) | Medium | Trie shortest-prefix lookup | ✅ |
-| 1268 | [Search Suggestions System](1268-search-suggestions-system/) | Medium | Sort + binary search / trie top-3 | ✅ |
-| 0212 | [Word Search II](0212-word-search-ii/) | Hard | Trie + grid backtracking | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Build the basic trie: insert, search, prefix** (Medium): 0208
+2. **Walk the trie to the shortest prefix** (Medium): 0648, 1268
+3. **DFS through the trie for wildcards** (Medium): 0211
+4. **Binary trie, greedy on opposite bits** (Medium): 0421
+5. **Trie-guided grid backtracking with pruning** (Hard): 0212
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0208 | [Implement Trie (Prefix Tree)](01-0208-implement-trie-prefix-tree/) | Medium | Trie | ✅ |
+| 2 | 0648 | [Replace Words](02-0648-replace-words/) | Medium | Trie shortest-prefix lookup | ✅ |
+| 2 | 1268 | [Search Suggestions System](03-1268-search-suggestions-system/) | Medium | Sort + binary search / trie top-3 | ✅ |
+| 3 | 0211 | [Design Add and Search Words Data Structure](04-0211-design-add-and-search-words-data-structure/) | Medium | Trie + DFS on wildcard | ✅ |
+| 4 | 0421 | [Maximum XOR of Two Numbers in an Array](05-0421-maximum-xor-of-two-numbers-in-an-array/) | Medium | Binary trie, greedy opposite bit | ✅ |
+| 5 | 0212 | [Word Search II](06-0212-word-search-ii/) | Hard | Trie + grid backtracking | ✅ |

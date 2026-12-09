@@ -121,31 +121,50 @@ for fast != nil && fast.Next != nil {
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/) | Easy | Dummy head merge | ✅ |
-| 0083 | [Remove Duplicates from Sorted List](0083-remove-duplicates-from-sorted-list/) | Easy | Skip equal successors | ✅ |
-| 0141 | [Linked List Cycle](0141-linked-list-cycle/) | Easy | Floyd fast/slow | ✅ |
-| 0160 | [Intersection of Two Linked Lists](0160-intersection-of-two-linked-lists/) | Easy | Two pointers switch heads | ✅ |
-| 0206 | [Reverse Linked List](0206-reverse-linked-list/) | Easy | Iterative reversal | ✅ |
-| 0234 | [Palindrome Linked List](0234-palindrome-linked-list/) | Easy | Middle + reverse second half | ✅ |
-| 0876 | [Middle of the Linked List](0876-middle-of-the-linked-list/) | Easy | Fast/slow pointers | ✅ |
-| 0002 | [Add Two Numbers](0002-add-two-numbers/) | Medium | Digit-wise add with carry | ✅ |
-| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/) | Medium | Fast/slow with n gap | ✅ |
-| 0024 | [Swap Nodes in Pairs](0024-swap-nodes-in-pairs/) | Medium | Dummy + pairwise rewiring | ✅ |
-| 0061 | [Rotate List](0061-rotate-list/) | Medium | Close ring, cut at n-k | ✅ |
-| 0082 | [Remove Duplicates from Sorted List II](0082-remove-duplicates-from-sorted-list-ii/) | Medium | Dummy + skip duplicate runs | ✅ |
-| 0086 | [Partition List](0086-partition-list/) | Medium | Two dummy lists | ✅ |
-| 0092 | [Reverse Linked List II](0092-reverse-linked-list-ii/) | Medium | Sublist reversal | ✅ |
-| 0138 | [Copy List with Random Pointer](0138-copy-list-with-random-pointer/) | Medium | Hashmap old→new / interleave | ✅ |
-| 0142 | [Linked List Cycle II](0142-linked-list-cycle-ii/) | Medium | Floyd phase 2 (cycle entry) | ✅ |
-| 0143 | [Reorder List](0143-reorder-list/) | Medium | Find mid + reverse + merge | ✅ |
-| 0146 | [LRU Cache](0146-lru-cache/) | Medium | Hashmap + doubly linked list | ✅ |
-| 0147 | [Insertion Sort List](0147-insertion-sort-list/) | Medium | Splice into dummy-headed sorted list | ✅ |
-| 0148 | [Sort List](0148-sort-list/) | Medium | Merge sort on list | ✅ |
-| 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/) | Medium | Floyd cycle on indices | ✅ |
-| 0328 | [Odd Even Linked List](0328-odd-even-linked-list/) | Medium | Two chains in place, then join | ✅ |
-| 0430 | [Flatten a Multilevel Doubly Linked List](0430-flatten-a-multilevel-doubly-linked-list/) | Medium | Splice child list in place | ✅ |
-| 0445 | [Add Two Numbers II](0445-add-two-numbers-ii/) | Medium | Two stacks + prepend | ✅ |
-| 0023 | [Merge k Sorted Lists](0023-merge-k-sorted-lists/) | Hard | Min-heap / divide & conquer | ✅ |
-| 0025 | [Reverse Nodes in k-Group](0025-reverse-nodes-in-k-group/) | Hard | Group reversal with dummy | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Pointer rewiring: reverse a list** (Easy): 0206, 0083
+2. **Dummy head to build a merged list** (Easy): 0021
+3. **Fast/slow pointers: middle and cycle** (Easy): 0876, 0141
+4. **Two pointers that switch heads** (Easy): 0160
+5. **Combine middle + reverse** (Easy): 0234
+6. **Gap pointers and dummy for deletions** (Medium): 0019, 0082
+7. **Digit lists with carry** (Medium): 0002, 0445
+8. **Split into chains, then join** (Medium): 0328, 0086
+9. **Local rewiring: pairs, sublists, rotation** (Medium): 0024, 0092, 0061
+10. **Floyd phase 2: cycle entry** (Medium): 0142, 0287
+11. **Middle + reverse + merge combined** (Medium): 0143
+12. **Sorting a list: insertion then merge sort** (Medium): 0147, 0148
+13. **Copy with extra pointers / splice children** (Medium): 0138, 0430
+14. **Hashmap + doubly linked list design** (Medium): 0146
+15. **Merge k lists with a heap** (Hard): 0023
+16. **Reverse in groups of k** (Hard): 0025
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0206 | [Reverse Linked List](01-0206-reverse-linked-list/) | Easy | Iterative reversal | ✅ |
+| 1 | 0083 | [Remove Duplicates from Sorted List](02-0083-remove-duplicates-from-sorted-list/) | Easy | Skip equal successors | ✅ |
+| 2 | 0021 | [Merge Two Sorted Lists](03-0021-merge-two-sorted-lists/) | Easy | Dummy head merge | ✅ |
+| 3 | 0876 | [Middle of the Linked List](04-0876-middle-of-the-linked-list/) | Easy | Fast/slow pointers | ✅ |
+| 3 | 0141 | [Linked List Cycle](05-0141-linked-list-cycle/) | Easy | Floyd fast/slow | ✅ |
+| 4 | 0160 | [Intersection of Two Linked Lists](06-0160-intersection-of-two-linked-lists/) | Easy | Two pointers switch heads | ✅ |
+| 5 | 0234 | [Palindrome Linked List](07-0234-palindrome-linked-list/) | Easy | Middle + reverse second half | ✅ |
+| 6 | 0019 | [Remove Nth Node From End of List](08-0019-remove-nth-node-from-end-of-list/) | Medium | Fast/slow with n gap | ✅ |
+| 6 | 0082 | [Remove Duplicates from Sorted List II](09-0082-remove-duplicates-from-sorted-list-ii/) | Medium | Dummy + skip duplicate runs | ✅ |
+| 7 | 0002 | [Add Two Numbers](10-0002-add-two-numbers/) | Medium | Digit-wise add with carry | ✅ |
+| 7 | 0445 | [Add Two Numbers II](11-0445-add-two-numbers-ii/) | Medium | Two stacks + prepend | ✅ |
+| 8 | 0328 | [Odd Even Linked List](12-0328-odd-even-linked-list/) | Medium | Two chains in place, then join | ✅ |
+| 8 | 0086 | [Partition List](13-0086-partition-list/) | Medium | Two dummy lists | ✅ |
+| 9 | 0024 | [Swap Nodes in Pairs](14-0024-swap-nodes-in-pairs/) | Medium | Dummy + pairwise rewiring | ✅ |
+| 9 | 0092 | [Reverse Linked List II](15-0092-reverse-linked-list-ii/) | Medium | Sublist reversal | ✅ |
+| 9 | 0061 | [Rotate List](16-0061-rotate-list/) | Medium | Close ring, cut at n-k | ✅ |
+| 10 | 0142 | [Linked List Cycle II](17-0142-linked-list-cycle-ii/) | Medium | Floyd phase 2 (cycle entry) | ✅ |
+| 10 | 0287 | [Find the Duplicate Number](18-0287-find-the-duplicate-number/) | Medium | Floyd cycle on indices | ✅ |
+| 11 | 0143 | [Reorder List](19-0143-reorder-list/) | Medium | Find mid + reverse + merge | ✅ |
+| 12 | 0147 | [Insertion Sort List](20-0147-insertion-sort-list/) | Medium | Splice into dummy-headed sorted list | ✅ |
+| 12 | 0148 | [Sort List](21-0148-sort-list/) | Medium | Merge sort on list | ✅ |
+| 13 | 0138 | [Copy List with Random Pointer](22-0138-copy-list-with-random-pointer/) | Medium | Hashmap old→new / interleave | ✅ |
+| 13 | 0430 | [Flatten a Multilevel Doubly Linked List](23-0430-flatten-a-multilevel-doubly-linked-list/) | Medium | Splice child list in place | ✅ |
+| 14 | 0146 | [LRU Cache](24-0146-lru-cache/) | Medium | Hashmap + doubly linked list | ✅ |
+| 15 | 0023 | [Merge k Sorted Lists](25-0023-merge-k-sorted-lists/) | Hard | Min-heap / divide & conquer | ✅ |
+| 16 | 0025 | [Reverse Nodes in k-Group](26-0025-reverse-nodes-in-k-group/) | Hard | Group reversal with dummy | ✅ |

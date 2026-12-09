@@ -79,20 +79,36 @@ return lo == 0
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0045 | [Jump Game II](0045-jump-game-ii/) | Medium | BFS-style level greedy | ✅ |
-| 0053 | [Maximum Subarray](0053-maximum-subarray/) | Medium | Kadane | ✅ |
-| 0055 | [Jump Game](0055-jump-game/) | Medium | Track farthest reach | ✅ |
-| 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/) | Medium | Sum positive deltas | ✅ |
-| 0134 | [Gas Station](0134-gas-station/) | Medium | Reset start on negative tank | ✅ |
-| 0659 | [Split Array into Consecutive Subsequences](0659-split-array-into-consecutive-subsequences/) | Medium | count + tails, extend before starting | ✅ |
-| 0678 | [Valid Parenthesis String](0678-valid-parenthesis-string/) | Medium | Track min/max open count | ✅ |
-| 0763 | [Partition Labels](0763-partition-labels/) | Medium | Last occurrence + window end | ✅ |
-| 0846 | [Hand of Straights](0846-hand-of-straights/) | Medium | Sorted counts, build from min | ✅ |
-| 0918 | [Maximum Sum Circular Subarray](0918-maximum-sum-circular-subarray/) | Medium | Kadane on max & min | ✅ |
-| 1024 | [Video Stitching](1024-video-stitching/) | Medium | Interval cover as Jump Game II | ✅ |
-| 1296 | [Divide Array in Sets of K Consecutive Numbers](1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium | Smallest value starts a group (sorted counts) | ✅ |
-| 1899 | [Merge Triplets to Form Target Triplet](1899-merge-triplets-to-form-target-triplet/) | Medium | Filter valid triplets | ✅ |
-| 0135 | [Candy](0135-candy/) | Hard | Two passes L→R, R→L | ✅ |
-| 1326 | [Minimum Number of Taps to Open to Water a Garden](1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard | Taps → intervals, Jump Game II sweep | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Take every profitable step** (Medium): 0122
+2. **Discard what overshoots, then check coverage** (Medium): 1899
+3. **Kadane: drop a negative running sum** (Medium): 0053
+4. **Circular max = total minus min subarray** (Medium): 0918
+5. **Track the farthest reachable index** (Medium): 0055, 0045
+6. **Interval cover as jump levels** (Medium): 1024
+7. **Cut at the last-occurrence boundary** (Medium): 0763
+8. **Reset the start when the tank goes negative** (Medium): 0134
+9. **Smallest value must start a group** (Medium): 0846, 1296
+10. **Extend existing runs before starting new ones** (Medium): 0659
+11. **Track a range of possible open counts** (Medium): 0678
+12. **Two passes for constraints toward both neighbours** (Hard): 0135
+13. **Taps become intervals, then jump greedy** (Hard): 1326
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0122 | [Best Time to Buy and Sell Stock II](01-0122-best-time-to-buy-and-sell-stock-ii/) | Medium | Sum positive deltas | ✅ |
+| 2 | 1899 | [Merge Triplets to Form Target Triplet](02-1899-merge-triplets-to-form-target-triplet/) | Medium | Filter valid triplets | ✅ |
+| 3 | 0053 | [Maximum Subarray](03-0053-maximum-subarray/) | Medium | Kadane | ✅ |
+| 4 | 0918 | [Maximum Sum Circular Subarray](04-0918-maximum-sum-circular-subarray/) | Medium | Kadane on max & min | ✅ |
+| 5 | 0055 | [Jump Game](05-0055-jump-game/) | Medium | Track farthest reach | ✅ |
+| 5 | 0045 | [Jump Game II](06-0045-jump-game-ii/) | Medium | BFS-style level greedy | ✅ |
+| 6 | 1024 | [Video Stitching](07-1024-video-stitching/) | Medium | Interval cover as Jump Game II | ✅ |
+| 7 | 0763 | [Partition Labels](08-0763-partition-labels/) | Medium | Last occurrence + window end | ✅ |
+| 8 | 0134 | [Gas Station](09-0134-gas-station/) | Medium | Reset start on negative tank | ✅ |
+| 9 | 0846 | [Hand of Straights](10-0846-hand-of-straights/) | Medium | Sorted counts, build from min | ✅ |
+| 9 | 1296 | [Divide Array in Sets of K Consecutive Numbers](11-1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium | Smallest value starts a group (sorted counts) | ✅ |
+| 10 | 0659 | [Split Array into Consecutive Subsequences](12-0659-split-array-into-consecutive-subsequences/) | Medium | count + tails, extend before starting | ✅ |
+| 11 | 0678 | [Valid Parenthesis String](13-0678-valid-parenthesis-string/) | Medium | Track min/max open count | ✅ |
+| 12 | 0135 | [Candy](14-0135-candy/) | Hard | Two passes L→R, R→L | ✅ |
+| 13 | 1326 | [Minimum Number of Taps to Open to Water a Garden](15-1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard | Taps → intervals, Jump Game II sweep | ✅ |

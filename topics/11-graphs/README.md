@@ -125,34 +125,54 @@ def find(x):
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0463 | [Island Perimeter](0463-island-perimeter/) | Easy | Count exposed sides per cell | ✅ |
-| 0130 | [Surrounded Regions](0130-surrounded-regions/) | Medium | DFS from border | ✅ |
-| 0133 | [Clone Graph](0133-clone-graph/) | Medium | DFS + hashmap old→new | ✅ |
-| 0200 | [Number of Islands](0200-number-of-islands/) | Medium | Grid DFS/BFS flood fill | ✅ |
-| 0207 | [Course Schedule](0207-course-schedule/) | Medium | Cycle detection / Kahn's | ✅ |
-| 0210 | [Course Schedule II](0210-course-schedule-ii/) | Medium | Topological sort | ✅ |
-| 0261 | [Graph Valid Tree](0261-graph-valid-tree/) | Medium | n-1 edges + connected | ✅ |
-| 0286 | [Walls and Gates](0286-walls-and-gates/) | Medium | Multi-source BFS | ✅ |
-| 0310 | [Minimum Height Trees](0310-minimum-height-trees/) | Medium | Leaf trimming (tree centre) | ✅ |
-| 0323 | [Number of Connected Components in an Undirected Graph](0323-number-of-connected-components-in-an-undirected-graph/) | Medium | Union-Find / DFS | ✅ |
-| 0399 | [Evaluate Division](0399-evaluate-division/) | Medium | Weighted graph DFS / weighted Union-Find | ✅ |
-| 0417 | [Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow/) | Medium | Reverse DFS from both oceans | ✅ |
-| 0433 | [Minimum Genetic Mutation](0433-minimum-genetic-mutation/) | Medium | BFS over strings | ✅ |
-| 0542 | [01 Matrix](0542-01-matrix/) | Medium | Multi-source BFS from 0s | ✅ |
-| 0547 | [Number of Provinces](0547-number-of-provinces/) | Medium | DFS components / Union-Find | ✅ |
-| 0684 | [Redundant Connection](0684-redundant-connection/) | Medium | Union-Find | ✅ |
-| 0695 | [Max Area of Island](0695-max-area-of-island/) | Medium | Grid DFS | ✅ |
-| 0752 | [Open the Lock](0752-open-the-lock/) | Medium | BFS on implicit state graph | ✅ |
-| 0785 | [Is Graph Bipartite?](0785-is-graph-bipartite/) | Medium | BFS 2-colouring | ✅ |
-| 0909 | [Snakes and Ladders](0909-snakes-and-ladders/) | Medium | BFS on board | ✅ |
-| 0990 | [Satisfiability of Equality Equations](0990-satisfiability-of-equality-equations/) | Medium | Union-Find, == then != | ✅ |
-| 0994 | [Rotting Oranges](0994-rotting-oranges/) | Medium | Multi-source BFS | ✅ |
-| 1020 | [Number of Enclaves](1020-number-of-enclaves/) | Medium | Flood from border | ✅ |
-| 1306 | [Jump Game III](1306-jump-game-iii/) | Medium | BFS over indices | ✅ |
-| 1462 | [Course Schedule IV](1462-course-schedule-iv/) | Medium | Floyd–Warshall reachability | ✅ |
-| 0127 | [Word Ladder](0127-word-ladder/) | Hard | BFS with wildcard buckets | ✅ |
-| 0305 | [Number of Islands II](0305-number-of-islands-ii/) | Hard | Online Union-Find | ✅ |
-| 0317 | [Shortest Distance from All Buildings](0317-shortest-distance-from-all-buildings/) | Hard | BFS per building + reach count | ✅ |
-| 0827 | [Making A Large Island](0827-making-a-large-island/) | Hard | Label islands + sizes, try each 0 | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Walk a grid and count neighbours** (Easy): 0463
+2. **Flood fill a grid with DFS/BFS** (Medium): 0200, 0695
+3. **Flood from the border, reverse thinking** (Medium): 0130, 1020, 0417
+4. **Count components in an explicit graph** (Medium): 0547, 0323
+5. **Graph traversal with an old→new map** (Medium): 0133
+6. **Multi-source BFS, distances by levels** (Medium): 0994, 0286, 0542
+7. **BFS on implicit index and board graphs** (Medium): 1306, 0909
+8. **BFS over string states** (Medium): 0433, 0752
+9. **Topological sort and directed cycle detection** (Medium): 0207, 0210
+10. **Reachability closure and leaf trimming on DAGs/trees** (Medium): 1462, 0310
+11. **Two-colouring for bipartite checks** (Medium): 0785
+12. **Union-Find for cycles and constraints** (Medium): 0684, 0261, 0990
+13. **Weighted edges, multiply along paths** (Medium): 0399
+14. **Large BFS with wildcard buckets** (Hard): 0127
+15. **Label islands, then combine neighbours** (Hard): 0827
+16. **One BFS per source, accumulate totals** (Hard): 0317
+17. **Online Union-Find as cells appear** (Hard): 0305
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0463 | [Island Perimeter](01-0463-island-perimeter/) | Easy | Count exposed sides per cell | ✅ |
+| 2 | 0200 | [Number of Islands](02-0200-number-of-islands/) | Medium | Grid DFS/BFS flood fill | ✅ |
+| 2 | 0695 | [Max Area of Island](03-0695-max-area-of-island/) | Medium | Grid DFS | ✅ |
+| 3 | 0130 | [Surrounded Regions](04-0130-surrounded-regions/) | Medium | DFS from border | ✅ |
+| 3 | 1020 | [Number of Enclaves](05-1020-number-of-enclaves/) | Medium | Flood from border | ✅ |
+| 3 | 0417 | [Pacific Atlantic Water Flow](06-0417-pacific-atlantic-water-flow/) | Medium | Reverse DFS from both oceans | ✅ |
+| 4 | 0547 | [Number of Provinces](07-0547-number-of-provinces/) | Medium | DFS components / Union-Find | ✅ |
+| 4 | 0323 | [Number of Connected Components in an Undirected Graph](08-0323-number-of-connected-components-in-an-undirected-graph/) | Medium | Union-Find / DFS | ✅ |
+| 5 | 0133 | [Clone Graph](09-0133-clone-graph/) | Medium | DFS + hashmap old→new | ✅ |
+| 6 | 0994 | [Rotting Oranges](10-0994-rotting-oranges/) | Medium | Multi-source BFS | ✅ |
+| 6 | 0286 | [Walls and Gates](11-0286-walls-and-gates/) | Medium | Multi-source BFS | ✅ |
+| 6 | 0542 | [01 Matrix](12-0542-01-matrix/) | Medium | Multi-source BFS from 0s | ✅ |
+| 7 | 1306 | [Jump Game III](13-1306-jump-game-iii/) | Medium | BFS over indices | ✅ |
+| 7 | 0909 | [Snakes and Ladders](14-0909-snakes-and-ladders/) | Medium | BFS on board | ✅ |
+| 8 | 0433 | [Minimum Genetic Mutation](15-0433-minimum-genetic-mutation/) | Medium | BFS over strings | ✅ |
+| 8 | 0752 | [Open the Lock](16-0752-open-the-lock/) | Medium | BFS on implicit state graph | ✅ |
+| 9 | 0207 | [Course Schedule](17-0207-course-schedule/) | Medium | Cycle detection / Kahn's | ✅ |
+| 9 | 0210 | [Course Schedule II](18-0210-course-schedule-ii/) | Medium | Topological sort | ✅ |
+| 10 | 1462 | [Course Schedule IV](19-1462-course-schedule-iv/) | Medium | Floyd–Warshall reachability | ✅ |
+| 10 | 0310 | [Minimum Height Trees](20-0310-minimum-height-trees/) | Medium | Leaf trimming (tree centre) | ✅ |
+| 11 | 0785 | [Is Graph Bipartite?](21-0785-is-graph-bipartite/) | Medium | BFS 2-colouring | ✅ |
+| 12 | 0684 | [Redundant Connection](22-0684-redundant-connection/) | Medium | Union-Find | ✅ |
+| 12 | 0261 | [Graph Valid Tree](23-0261-graph-valid-tree/) | Medium | n-1 edges + connected | ✅ |
+| 12 | 0990 | [Satisfiability of Equality Equations](24-0990-satisfiability-of-equality-equations/) | Medium | Union-Find, == then != | ✅ |
+| 13 | 0399 | [Evaluate Division](25-0399-evaluate-division/) | Medium | Weighted graph DFS / weighted Union-Find | ✅ |
+| 14 | 0127 | [Word Ladder](26-0127-word-ladder/) | Hard | BFS with wildcard buckets | ✅ |
+| 15 | 0827 | [Making A Large Island](27-0827-making-a-large-island/) | Hard | Label islands + sizes, try each 0 | ✅ |
+| 16 | 0317 | [Shortest Distance from All Buildings](28-0317-shortest-distance-from-all-buildings/) | Hard | BFS per building + reach count | ✅ |
+| 17 | 0305 | [Number of Islands II](29-0305-number-of-islands-ii/) | Hard | Online Union-Find | ✅ |

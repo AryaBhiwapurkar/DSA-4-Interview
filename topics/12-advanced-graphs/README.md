@@ -92,15 +92,27 @@ return route[::-1]
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0953 | [Verifying an Alien Dictionary](0953-verifying-an-alien-dictionary/) | Easy | Rank map, adjacent pairs | ✅ |
-| 0743 | [Network Delay Time](0743-network-delay-time/) | Medium | Dijkstra | ✅ |
-| 0787 | [Cheapest Flights Within K Stops](0787-cheapest-flights-within-k-stops/) | Medium | Bellman-Ford, k+1 rounds | ✅ |
-| 1514 | [Path with Maximum Probability](1514-path-with-maximum-probability/) | Medium | Max-heap Dijkstra, multiply | ✅ |
-| 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | MST (Prim's) | ✅ |
-| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/) | Medium | Dijkstra on max edge | ✅ |
-| 0269 | [Alien Dictionary](0269-alien-dictionary/) | Hard | Topological sort on chars | ✅ |
-| 0332 | [Reconstruct Itinerary](0332-reconstruct-itinerary/) | Hard | Hierholzer (Eulerian path) | ✅ |
-| 0778 | [Swim in Rising Water](0778-swim-in-rising-water/) | Hard | Dijkstra on max edge | ✅ |
-| 1192 | [Critical Connections in a Network](1192-critical-connections-in-a-network/) | Hard | Tarjan's bridges | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Custom order check on adjacent words** (Easy): 0953
+2. **Dijkstra with a min-heap** (Medium): 0743
+3. **Dijkstra variants: products and minimax paths** (Medium): 1514, 1631
+4. **Minimum spanning tree with Prim's** (Medium): 1584
+5. **Bellman-Ford with an edge limit** (Medium): 0787
+6. **Minimax Dijkstra on a grid** (Hard): 0778
+7. **Build edges from order, then topo sort** (Hard): 0269
+8. **Eulerian path with Hierholzer** (Hard): 0332
+9. **Tarjan low-link to find bridges** (Hard): 1192
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0953 | [Verifying an Alien Dictionary](01-0953-verifying-an-alien-dictionary/) | Easy | Rank map, adjacent pairs | ✅ |
+| 2 | 0743 | [Network Delay Time](02-0743-network-delay-time/) | Medium | Dijkstra | ✅ |
+| 3 | 1514 | [Path with Maximum Probability](03-1514-path-with-maximum-probability/) | Medium | Max-heap Dijkstra, multiply | ✅ |
+| 3 | 1631 | [Path With Minimum Effort](04-1631-path-with-minimum-effort/) | Medium | Dijkstra on max edge | ✅ |
+| 4 | 1584 | [Min Cost to Connect All Points](05-1584-min-cost-to-connect-all-points/) | Medium | MST (Prim's) | ✅ |
+| 5 | 0787 | [Cheapest Flights Within K Stops](06-0787-cheapest-flights-within-k-stops/) | Medium | Bellman-Ford, k+1 rounds | ✅ |
+| 6 | 0778 | [Swim in Rising Water](07-0778-swim-in-rising-water/) | Hard | Dijkstra on max edge | ✅ |
+| 7 | 0269 | [Alien Dictionary](08-0269-alien-dictionary/) | Hard | Topological sort on chars | ✅ |
+| 8 | 0332 | [Reconstruct Itinerary](09-0332-reconstruct-itinerary/) | Hard | Hierholzer (Eulerian path) | ✅ |
+| 9 | 1192 | [Critical Connections in a Network](10-1192-critical-connections-in-a-network/) | Hard | Tarjan's bridges | ✅ |

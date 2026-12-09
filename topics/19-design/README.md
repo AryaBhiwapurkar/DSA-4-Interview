@@ -11,12 +11,12 @@ Design problems ask you to build a class whose methods meet target complexities.
 When one view deletes something, the others either update immediately (map → list iterator) or skip it later (**lazy deletion** with ids).
 
 Related design problems elsewhere in the repo:
-- [0146 LRU Cache](../06-linked-list/0146-lru-cache/)
-- [0155 Min Stack](../04-stack/0155-min-stack/)
-- [0380 Insert Delete GetRandom O(1)](../01-arrays-hashing/0380-insert-delete-getrandom-o1/)
-- [0981 Time Based Key-Value Store](../05-binary-search/0981-time-based-key-value-store/)
-- [0295 Find Median from Data Stream](../09-heap-priority-queue/0295-find-median-from-data-stream/)
-- [0355 Design Twitter](../09-heap-priority-queue/0355-design-twitter/)
+- [0146 LRU Cache](../06-linked-list/24-0146-lru-cache/)
+- [0155 Min Stack](../04-stack/05-0155-min-stack/)
+- [0380 Insert Delete GetRandom O(1)](../01-arrays-hashing/36-0380-insert-delete-getrandom-o1/)
+- [0981 Time Based Key-Value Store](../05-binary-search/09-0981-time-based-key-value-store/)
+- [0295 Find Median from Data Stream](../09-heap-priority-queue/13-0295-find-median-from-data-stream/)
+- [0355 Design Twitter](../09-heap-priority-queue/09-0355-design-twitter/)
 
 ## When to Use
 - "Implement class X with O(1) get/put/…": hash map plus an ordering structure (0146, 0460).
@@ -82,11 +82,19 @@ while st[-1][1] in removed:                  # before reading the other view
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0706 | [Design HashMap](0706-design-hashmap/) | Easy | Buckets + separate chaining | ✅ |
-| 0348 | [Design Tic-Tac-Toe](0348-design-tic-tac-toe/) | Medium | Per-line ±1 counters | ✅ |
-| 0362 | [Design Hit Counter](0362-design-hit-counter/) | Medium | Timestamp queue / ring buckets | ✅ |
-| 0622 | [Design Circular Queue](0622-design-circular-queue/) | Medium | Ring buffer, head + count | ✅ |
-| 0460 | [LFU Cache](0460-lfu-cache/) | Hard | Freq buckets of LRU lists + minFreq | ✅ |
-| 0716 | [Max Stack](0716-max-stack/) | Hard | Stack + heap, lazy deletion by id | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Hash map internals: buckets and chaining** (Easy): 0706
+2. **Fixed-size ring buffers and time windows** (Medium): 0622, 0362
+3. **O(1) updates with per-line counters** (Medium): 0348
+4. **Two structures in sync, lazy deletion** (Hard): 0716
+5. **Nested maps of LRU lists, minFreq** (Hard): 0460
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0706 | [Design HashMap](01-0706-design-hashmap/) | Easy | Buckets + separate chaining | ✅ |
+| 2 | 0622 | [Design Circular Queue](02-0622-design-circular-queue/) | Medium | Ring buffer, head + count | ✅ |
+| 2 | 0362 | [Design Hit Counter](03-0362-design-hit-counter/) | Medium | Timestamp queue / ring buckets | ✅ |
+| 3 | 0348 | [Design Tic-Tac-Toe](04-0348-design-tic-tac-toe/) | Medium | Per-line ±1 counters | ✅ |
+| 4 | 0716 | [Max Stack](05-0716-max-stack/) | Hard | Stack + heap, lazy deletion by id | ✅ |
+| 5 | 0460 | [LFU Cache](06-0460-lfu-cache/) | Hard | Freq buckets of LRU lists + minFreq | ✅ |

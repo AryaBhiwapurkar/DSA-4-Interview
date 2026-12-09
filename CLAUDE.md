@@ -6,7 +6,7 @@ repo when stuck or revising. Content must be accurate, interview-oriented, and
 quick to scan. No filler.
 
 ## Gold Standard
-`topics/01-arrays-hashing/0001-two-sum/` is the reference implementation.
+`topics/01-arrays-hashing/04-0001-two-sum/` is the reference implementation.
 Every problem folder must match its structure, section order, tone, and level
 of detail. When in doubt, open it and mirror it.
 
@@ -35,11 +35,15 @@ topics/<NN-topic>/
 15-greedy, 16-intervals, 17-math-geometry, 18-bit-manipulation
 
 Problems from other lists go into the closest topic. If none fits, ASK me
-before creating a new folder. Never rename, merge, or split folders without asking.
+before creating a new folder. Never rename, merge, or split topic folders without asking
+(problem-folder position prefixes are managed by scripts/renumber.py).
 
 ## Naming
-- Problem folder: 4-digit LeetCode number + slug from the LeetCode URL,
-  e.g. `0167-two-sum-ii-input-array-is-sorted`.
+- Problem folder: position in the topic's learning order + 4-digit LeetCode
+  number + slug from the LeetCode URL, e.g. `03-0167-two-sum-ii-input-array-is-sorted`.
+  The position prefix makes file explorers list problems in study order.
+  Never set it by hand: insert the problem's row in the topic table, then run
+  `python3 scripts/renumber.py` (renames folders + fixes every link).
 - One problem = one folder, ever. Before creating, search the repo for the
   number. If it exists, only update its `lists` tag.
 - All four files are mandatory: README.md, solution.cpp, solution.py, solution.go.
@@ -95,8 +99,19 @@ From inside the problem folder:
 All approaches must print the expected outputs. Fix until they do. Never
 report a problem as done if verification failed.
 
+## Learning Order
+Each topic README's "## Problems" section is the learning path and the source
+of truth for folder order:
+- A numbered list of steps, each `N. **what it teaches** (Difficulty): NNNN, NNNN`.
+- A table `| Step | # | Problem | Difficulty | Pattern | Status |` in study order.
+- Order: all Easy, then Medium, then Hard (LeetCode label). Within a label,
+  genuinely easier first, and each problem reuses an idea from the one before
+  it where possible. A step = 1-4 problems of about the same level; a step
+  never mixes labels.
+
 ## After Each Problem
-1. Root README.md: set status ✅ and link the folder.
+1. Topic README: insert the problem's row (and step) where it belongs in the
+   learning order, then run `python3 scripts/renumber.py`.
 2. cheatsheets/patterns.md: add the signal -> pattern line if new.
 3. cheatsheets/syntax.md: add any idiom used that isn't there yet.
 4. Backfill: search the repo for "(not added yet)" mentions of this problem's

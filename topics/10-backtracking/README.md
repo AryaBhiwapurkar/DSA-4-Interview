@@ -99,24 +99,38 @@ def dfs(r, c, i):
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0017 | [Letter Combinations of a Phone Number](0017-letter-combinations-of-a-phone-number/) | Medium | Backtrack over digit map | ✅ |
-| 0039 | [Combination Sum](0039-combination-sum/) | Medium | Backtrack with reuse | ✅ |
-| 0040 | [Combination Sum II](0040-combination-sum-ii/) | Medium | Sort + skip duplicates, no reuse | ✅ |
-| 0046 | [Permutations](0046-permutations/) | Medium | Backtrack with used[] | ✅ |
-| 0047 | [Permutations II](0047-permutations-ii/) | Medium | Sort + used[] + skip duplicates | ✅ |
-| 0077 | [Combinations](0077-combinations/) | Medium | Backtrack choose k | ✅ |
-| 0078 | [Subsets](0078-subsets/) | Medium | Include/exclude | ✅ |
-| 0079 | [Word Search](0079-word-search/) | Medium | Grid DFS backtracking | ✅ |
-| 0090 | [Subsets II](0090-subsets-ii/) | Medium | Sort + skip duplicates | ✅ |
-| 0093 | [Restore IP Addresses](0093-restore-ip-addresses/) | Medium | Partition into 4 valid segments | ✅ |
-| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/) | Medium | Backtrack on cut points | ✅ |
-| 0216 | [Combination Sum III](0216-combination-sum-iii/) | Medium | Choose increasing digits, prune | ✅ |
-| 0291 | [Word Pattern II](0291-word-pattern-ii/) | Medium | Backtrack a bijection (map + used set) | ✅ |
-| 0698 | [Partition to K Equal Sum Subsets](0698-partition-to-k-equal-sum-subsets/) | Medium | Bitmask DP / bucket backtracking | ✅ |
-| 0037 | [Sudoku Solver](0037-sudoku-solver/) | Hard | Backtrack with row/col/box bitmasks | ✅ |
-| 0051 | [N-Queens](0051-n-queens/) | Hard | Backtrack with col/diag sets | ✅ |
-| 0052 | [N-Queens II](0052-n-queens-ii/) | Hard | Backtrack with col/diag sets (count) | ✅ |
-| 0301 | [Remove Invalid Parentheses](0301-remove-invalid-parentheses/) | Hard | DFS with removal budgets | ✅ |
-| 0980 | [Unique Paths III](0980-unique-paths-iii/) | Hard | Grid DFS covering all cells | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Include/exclude and choose-k basics** (Medium): 0078, 0077
+2. **Build full arrangements, one choice per slot** (Medium): 0046, 0017
+3. **Hit a target sum, prune when over** (Medium): 0039, 0216
+4. **Sort and skip duplicates at the same depth** (Medium): 0090, 0040, 0047
+5. **Backtrack on cut points of a string** (Medium): 0131, 0093
+6. **Grid DFS with mark and undo** (Medium): 0079
+7. **Richer state: bijection maps, k buckets** (Medium): 0291, 0698
+8. **Constraint sets for columns and diagonals** (Hard): 0051, 0052
+9. **Bitmask constraints, fill the most constrained cell** (Hard): 0037
+10. **Grid DFS that must cover every cell** (Hard): 0980
+11. **Prune with exact removal budgets** (Hard): 0301
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0078 | [Subsets](01-0078-subsets/) | Medium | Include/exclude | ✅ |
+| 1 | 0077 | [Combinations](02-0077-combinations/) | Medium | Backtrack choose k | ✅ |
+| 2 | 0046 | [Permutations](03-0046-permutations/) | Medium | Backtrack with used[] | ✅ |
+| 2 | 0017 | [Letter Combinations of a Phone Number](04-0017-letter-combinations-of-a-phone-number/) | Medium | Backtrack over digit map | ✅ |
+| 3 | 0039 | [Combination Sum](05-0039-combination-sum/) | Medium | Backtrack with reuse | ✅ |
+| 3 | 0216 | [Combination Sum III](06-0216-combination-sum-iii/) | Medium | Choose increasing digits, prune | ✅ |
+| 4 | 0090 | [Subsets II](07-0090-subsets-ii/) | Medium | Sort + skip duplicates | ✅ |
+| 4 | 0040 | [Combination Sum II](08-0040-combination-sum-ii/) | Medium | Sort + skip duplicates, no reuse | ✅ |
+| 4 | 0047 | [Permutations II](09-0047-permutations-ii/) | Medium | Sort + used[] + skip duplicates | ✅ |
+| 5 | 0131 | [Palindrome Partitioning](10-0131-palindrome-partitioning/) | Medium | Backtrack on cut points | ✅ |
+| 5 | 0093 | [Restore IP Addresses](11-0093-restore-ip-addresses/) | Medium | Partition into 4 valid segments | ✅ |
+| 6 | 0079 | [Word Search](12-0079-word-search/) | Medium | Grid DFS backtracking | ✅ |
+| 7 | 0291 | [Word Pattern II](13-0291-word-pattern-ii/) | Medium | Backtrack a bijection (map + used set) | ✅ |
+| 7 | 0698 | [Partition to K Equal Sum Subsets](14-0698-partition-to-k-equal-sum-subsets/) | Medium | Bitmask DP / bucket backtracking | ✅ |
+| 8 | 0051 | [N-Queens](15-0051-n-queens/) | Hard | Backtrack with col/diag sets | ✅ |
+| 8 | 0052 | [N-Queens II](16-0052-n-queens-ii/) | Hard | Backtrack with col/diag sets (count) | ✅ |
+| 9 | 0037 | [Sudoku Solver](17-0037-sudoku-solver/) | Hard | Backtrack with row/col/box bitmasks | ✅ |
+| 10 | 0980 | [Unique Paths III](18-0980-unique-paths-iii/) | Hard | Grid DFS covering all cells | ✅ |
+| 11 | 0301 | [Remove Invalid Parentheses](19-0301-remove-invalid-parentheses/) | Hard | DFS with removal budgets | ✅ |

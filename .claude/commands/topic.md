@@ -10,8 +10,9 @@ Create or update topics/$ARGUMENTS/README.md with these sections:
    runnable as snippets)
 4. Common Variations
 5. ⚠️ Pitfalls for this topic
-6. Problems: a table easy -> hard, taken from the root README. Link existing
-   folders; mark the rest ⬜.
+6. Problems: the learning path described in CLAUDE.md ("Learning Order"):
+   numbered steps with what each teaches, then the Step table in study order.
+   Link existing folders; mark the rest ⬜. Then run scripts/renumber.py.
 
 Also add this topic's signals to cheatsheets/patterns.md.
 This is a refresher, not a tutorial: keep each section short and scannable.

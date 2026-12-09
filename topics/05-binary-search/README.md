@@ -139,28 +139,44 @@ for lo <= hi {
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0035 | [Search Insert Position](0035-search-insert-position/) | Easy | Lower bound | ✅ |
-| 0069 | [Sqrt(x)](0069-sqrtx/) | Easy | Binary search on answer | ✅ |
-| 0278 | [First Bad Version](0278-first-bad-version/) | Easy | First true of a predicate | ✅ |
-| 0367 | [Valid Perfect Square](0367-valid-perfect-square/) | Easy | Binary search on the root | ✅ |
-| 0704 | [Binary Search](0704-binary-search/) | Easy | Classic binary search | ✅ |
-| 0033 | [Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array/) | Medium | Find the sorted half | ✅ |
-| 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium | Lower & upper bound | ✅ |
-| 0074 | [Search a 2D Matrix](0074-search-a-2d-matrix/) | Medium | Treat as flat sorted array | ✅ |
-| 0081 | [Search in Rotated Sorted Array II](0081-search-in-rotated-sorted-array-ii/) | Medium | Sorted half + shrink ends on ties | ✅ |
-| 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/) | Medium | Compare mid with right | ✅ |
-| 0162 | [Find Peak Element](0162-find-peak-element/) | Medium | Binary search on slope | ✅ |
-| 0240 | [Search a 2D Matrix II](0240-search-a-2d-matrix-ii/) | Medium | Staircase from top-right | ✅ |
-| 0275 | [H-Index II](0275-h-index-ii/) | Medium | First i with c[i] ≥ n − i | ✅ |
-| 0702 | [Search in a Sorted Array of Unknown Size](0702-search-in-a-sorted-array-of-unknown-size/) | Medium | Exponential bound + binary search | ✅ |
-| 0852 | [Peak Index in a Mountain Array](0852-peak-index-in-a-mountain-array/) | Medium | Binary search on slope | ✅ |
-| 0875 | [Koko Eating Bananas](0875-koko-eating-bananas/) | Medium | Binary search on answer | ✅ |
-| 0981 | [Time Based Key-Value Store](0981-time-based-key-value-store/) | Medium | Hashmap + binary search on time | ✅ |
-| 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/) | Medium | Binary search on answer + greedy days | ✅ |
-| 1283 | [Find the Smallest Divisor Given a Threshold](1283-find-the-smallest-divisor-given-a-threshold/) | Medium | Binary search on answer (sum of ceilings) | ✅ |
-| 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/) | Hard | Binary search on partition | ✅ |
-| 0154 | [Find Minimum in Rotated Sorted Array II](0154-find-minimum-in-rotated-sorted-array-ii/) | Hard | Compare mid with right, hi−− on ties | ✅ |
-| 0410 | [Split Array Largest Sum](0410-split-array-largest-sum/) | Hard | Binary search on answer + greedy pieces | ✅ |
-| 0719 | [Find K-th Smallest Pair Distance](0719-find-k-th-smallest-pair-distance/) | Hard | Binary search on value + two-pointer count | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Classic search on a sorted array** (Easy): 0704
+2. **Lower bound / first true of predicate** (Easy): 0035, 0278
+3. **Search an answer range, integer roots** (Easy): 0069, 0367
+4. **Lower and upper bound together** (Medium): 0034, 0074
+5. **Find bounds first, then search** (Medium): 0702, 0981
+6. **Binary search on slope, not values** (Medium): 0852, 0162
+7. **Rotated arrays: find the sorted half** (Medium): 0153, 0033, 0081
+8. **Staircase elimination in a 2-D matrix** (Medium): 0240, 0275
+9. **Binary search on the answer with a feasibility check** (Medium): 0875, 1283, 1011
+10. **Rotated minimum with duplicates** (Hard): 0154
+11. **Answer search + greedy partition** (Hard): 0410
+12. **Search on value, count pairs with two pointers** (Hard): 0719
+13. **Partition two arrays at the median** (Hard): 0004
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0704 | [Binary Search](01-0704-binary-search/) | Easy | Classic binary search | ✅ |
+| 2 | 0035 | [Search Insert Position](02-0035-search-insert-position/) | Easy | Lower bound | ✅ |
+| 2 | 0278 | [First Bad Version](03-0278-first-bad-version/) | Easy | First true of a predicate | ✅ |
+| 3 | 0069 | [Sqrt(x)](04-0069-sqrtx/) | Easy | Binary search on answer | ✅ |
+| 3 | 0367 | [Valid Perfect Square](05-0367-valid-perfect-square/) | Easy | Binary search on the root | ✅ |
+| 4 | 0034 | [Find First and Last Position of Element in Sorted Array](06-0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium | Lower & upper bound | ✅ |
+| 4 | 0074 | [Search a 2D Matrix](07-0074-search-a-2d-matrix/) | Medium | Treat as flat sorted array | ✅ |
+| 5 | 0702 | [Search in a Sorted Array of Unknown Size](08-0702-search-in-a-sorted-array-of-unknown-size/) | Medium | Exponential bound + binary search | ✅ |
+| 5 | 0981 | [Time Based Key-Value Store](09-0981-time-based-key-value-store/) | Medium | Hashmap + binary search on time | ✅ |
+| 6 | 0852 | [Peak Index in a Mountain Array](10-0852-peak-index-in-a-mountain-array/) | Medium | Binary search on slope | ✅ |
+| 6 | 0162 | [Find Peak Element](11-0162-find-peak-element/) | Medium | Binary search on slope | ✅ |
+| 7 | 0153 | [Find Minimum in Rotated Sorted Array](12-0153-find-minimum-in-rotated-sorted-array/) | Medium | Compare mid with right | ✅ |
+| 7 | 0033 | [Search in Rotated Sorted Array](13-0033-search-in-rotated-sorted-array/) | Medium | Find the sorted half | ✅ |
+| 7 | 0081 | [Search in Rotated Sorted Array II](14-0081-search-in-rotated-sorted-array-ii/) | Medium | Sorted half + shrink ends on ties | ✅ |
+| 8 | 0240 | [Search a 2D Matrix II](15-0240-search-a-2d-matrix-ii/) | Medium | Staircase from top-right | ✅ |
+| 8 | 0275 | [H-Index II](16-0275-h-index-ii/) | Medium | First i with c[i] ≥ n − i | ✅ |
+| 9 | 0875 | [Koko Eating Bananas](17-0875-koko-eating-bananas/) | Medium | Binary search on answer | ✅ |
+| 9 | 1283 | [Find the Smallest Divisor Given a Threshold](18-1283-find-the-smallest-divisor-given-a-threshold/) | Medium | Binary search on answer (sum of ceilings) | ✅ |
+| 9 | 1011 | [Capacity To Ship Packages Within D Days](19-1011-capacity-to-ship-packages-within-d-days/) | Medium | Binary search on answer + greedy days | ✅ |
+| 10 | 0154 | [Find Minimum in Rotated Sorted Array II](20-0154-find-minimum-in-rotated-sorted-array-ii/) | Hard | Compare mid with right, hi−− on ties | ✅ |
+| 11 | 0410 | [Split Array Largest Sum](21-0410-split-array-largest-sum/) | Hard | Binary search on answer + greedy pieces | ✅ |
+| 12 | 0719 | [Find K-th Smallest Pair Distance](22-0719-find-k-th-smallest-pair-distance/) | Hard | Binary search on value + two-pointer count | ✅ |
+| 13 | 0004 | [Median of Two Sorted Arrays](23-0004-median-of-two-sorted-arrays/) | Hard | Binary search on partition | ✅ |

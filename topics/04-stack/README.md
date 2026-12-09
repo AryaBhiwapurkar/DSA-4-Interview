@@ -127,26 +127,44 @@ if c == '(' {
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0020 | [Valid Parentheses](0020-valid-parentheses/) | Easy | Stack matching | ✅ |
-| 0496 | [Next Greater Element I](0496-next-greater-element-i/) | Easy | Monotonic stack + map | ✅ |
-| 0022 | [Generate Parentheses](0022-generate-parentheses/) | Medium | Backtracking on open/close counts | ✅ |
-| 0071 | [Simplify Path](0071-simplify-path/) | Medium | Stack of directory names | ✅ |
-| 0150 | [Evaluate Reverse Polish Notation](0150-evaluate-reverse-polish-notation/) | Medium | Operand stack | ✅ |
-| 0155 | [Min Stack](0155-min-stack/) | Medium | Stack of (val, min) | ✅ |
-| 0227 | [Basic Calculator II](0227-basic-calculator-ii/) | Medium | Stack of terms, apply * / immediately | ✅ |
-| 0316 | [Remove Duplicate Letters](0316-remove-duplicate-letters/) | Medium | Monotonic stack + last occurrence | ✅ |
-| 0402 | [Remove K Digits](0402-remove-k-digits/) | Medium | Monotonic increasing stack | ✅ |
-| 0503 | [Next Greater Element II](0503-next-greater-element-ii/) | Medium | Monotonic stack, two passes (circular) | ✅ |
-| 0739 | [Daily Temperatures](0739-daily-temperatures/) | Medium | Monotonic decreasing stack | ✅ |
-| 0853 | [Car Fleet](0853-car-fleet/) | Medium | Sort by position + stack of arrival times | ✅ |
-| 0901 | [Online Stock Span](0901-online-stock-span/) | Medium | Monotonic stack with spans | ✅ |
-| 0907 | [Sum of Subarray Minimums](0907-sum-of-subarray-minimums/) | Medium | Monotonic stack, contribution counting | ✅ |
-| 0921 | [Minimum Add to Make Parentheses Valid](0921-minimum-add-to-make-parentheses-valid/) | Medium | Balance counter | ✅ |
-| 1249 | [Minimum Remove to Make Valid Parentheses](1249-minimum-remove-to-make-valid-parentheses/) | Medium | Stack of unmatched indices | ✅ |
-| 0032 | [Longest Valid Parentheses](0032-longest-valid-parentheses/) | Hard | Stack of indices with base | ✅ |
-| 0084 | [Largest Rectangle in Histogram](0084-largest-rectangle-in-histogram/) | Hard | Monotonic increasing stack | ✅ |
-| 0085 | [Maximal Rectangle](0085-maximal-rectangle/) | Hard | Histogram per row + largest rectangle | ✅ |
-| 0224 | [Basic Calculator](0224-basic-calculator/) | Hard | Stack for sign/paren context | ✅ |
-| 0772 | [Basic Calculator III](0772-basic-calculator-iii/) | Hard | Recursive previous-operator stack | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Push opens, pop on matching close** (Easy): 0020
+2. **First monotonic stack: next greater element** (Easy): 0496
+3. **Parentheses balance with a counter, no stack** (Medium): 0921, 1249
+4. **Augment the stack with extra state** (Medium): 0155, 0150
+5. **Stack as a path/token processor** (Medium): 0071
+6. **Monotonic stack: wait for a bigger value** (Medium): 0739, 0503, 0901
+7. **Greedy pops for the smallest result** (Medium): 0402, 0316
+8. **Sort first, then stack collapses fleets** (Medium): 0853
+9. **Generate valid strings by open/close counts** (Medium): 0022
+10. **Operator precedence without parentheses** (Medium): 0227
+11. **Contribution counting via previous/next smaller** (Medium): 0907
+12. **Stack of indices with a base marker** (Hard): 0032
+13. **Largest rectangle: pop computes width** (Hard): 0084
+14. **Reduce 2-D to histogram per row** (Hard): 0085
+15. **Parentheses and signs in an expression** (Hard): 0224, 0772
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0020 | [Valid Parentheses](01-0020-valid-parentheses/) | Easy | Stack matching | ✅ |
+| 2 | 0496 | [Next Greater Element I](02-0496-next-greater-element-i/) | Easy | Monotonic stack + map | ✅ |
+| 3 | 0921 | [Minimum Add to Make Parentheses Valid](03-0921-minimum-add-to-make-parentheses-valid/) | Medium | Balance counter | ✅ |
+| 3 | 1249 | [Minimum Remove to Make Valid Parentheses](04-1249-minimum-remove-to-make-valid-parentheses/) | Medium | Stack of unmatched indices | ✅ |
+| 4 | 0155 | [Min Stack](05-0155-min-stack/) | Medium | Stack of (val, min) | ✅ |
+| 4 | 0150 | [Evaluate Reverse Polish Notation](06-0150-evaluate-reverse-polish-notation/) | Medium | Operand stack | ✅ |
+| 5 | 0071 | [Simplify Path](07-0071-simplify-path/) | Medium | Stack of directory names | ✅ |
+| 6 | 0739 | [Daily Temperatures](08-0739-daily-temperatures/) | Medium | Monotonic decreasing stack | ✅ |
+| 6 | 0503 | [Next Greater Element II](09-0503-next-greater-element-ii/) | Medium | Monotonic stack, two passes (circular) | ✅ |
+| 6 | 0901 | [Online Stock Span](10-0901-online-stock-span/) | Medium | Monotonic stack with spans | ✅ |
+| 7 | 0402 | [Remove K Digits](11-0402-remove-k-digits/) | Medium | Monotonic increasing stack | ✅ |
+| 7 | 0316 | [Remove Duplicate Letters](12-0316-remove-duplicate-letters/) | Medium | Monotonic stack + last occurrence | ✅ |
+| 8 | 0853 | [Car Fleet](13-0853-car-fleet/) | Medium | Sort by position + stack of arrival times | ✅ |
+| 9 | 0022 | [Generate Parentheses](14-0022-generate-parentheses/) | Medium | Backtracking on open/close counts | ✅ |
+| 10 | 0227 | [Basic Calculator II](15-0227-basic-calculator-ii/) | Medium | Stack of terms, apply * / immediately | ✅ |
+| 11 | 0907 | [Sum of Subarray Minimums](16-0907-sum-of-subarray-minimums/) | Medium | Monotonic stack, contribution counting | ✅ |
+| 12 | 0032 | [Longest Valid Parentheses](17-0032-longest-valid-parentheses/) | Hard | Stack of indices with base | ✅ |
+| 13 | 0084 | [Largest Rectangle in Histogram](18-0084-largest-rectangle-in-histogram/) | Hard | Monotonic increasing stack | ✅ |
+| 14 | 0085 | [Maximal Rectangle](19-0085-maximal-rectangle/) | Hard | Histogram per row + largest rectangle | ✅ |
+| 15 | 0224 | [Basic Calculator](20-0224-basic-calculator/) | Hard | Stack for sign/paren context | ✅ |
+| 15 | 0772 | [Basic Calculator III](21-0772-basic-calculator-iii/) | Hard | Recursive previous-operator stack | ✅ |

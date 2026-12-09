@@ -167,23 +167,38 @@ for i, x := range a {
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/) | Easy | Running min | ✅ |
-| 0219 | [Contains Duplicate II](0219-contains-duplicate-ii/) | Easy | Fixed window + set | ✅ |
-| 0003 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/) | Medium | Variable window + last-seen map | ✅ |
-| 0209 | [Minimum Size Subarray Sum](0209-minimum-size-subarray-sum/) | Medium | Variable window, shrink while valid | ✅ |
-| 0340 | [Longest Substring with At Most K Distinct Characters](0340-longest-substring-with-at-most-k-distinct-characters/) | Medium | Window + char counts | ✅ |
-| 0424 | [Longest Repeating Character Replacement](0424-longest-repeating-character-replacement/) | Medium | Variable window + max freq | ✅ |
-| 0438 | [Find All Anagrams in a String](0438-find-all-anagrams-in-a-string/) | Medium | Fixed window + count match | ✅ |
-| 0567 | [Permutation in String](0567-permutation-in-string/) | Medium | Fixed window + counts | ✅ |
-| 0713 | [Subarray Product Less Than K](0713-subarray-product-less-than-k/) | Medium | Window, count ending at r | ✅ |
-| 0904 | [Fruit Into Baskets](0904-fruit-into-baskets/) | Medium | Window, at most 2 distinct | ✅ |
-| 1004 | [Max Consecutive Ones III](1004-max-consecutive-ones-iii/) | Medium | Window with at most k zeros | ✅ |
-| 0030 | [Substring with Concatenation of All Words](0030-substring-with-concatenation-of-all-words/) | Hard | Fixed window per offset + counts | ✅ |
-| 0076 | [Minimum Window Substring](0076-minimum-window-substring/) | Hard | Variable window + need/have | ✅ |
-| 0220 | [Contains Duplicate III](0220-contains-duplicate-iii/) | Hard | Window + buckets / ordered set | ✅ |
-| 0239 | [Sliding Window Maximum](0239-sliding-window-maximum/) | Hard | Monotonic deque | ✅ |
-| 0727 | [Minimum Window Subsequence](0727-minimum-window-subsequence/) | Hard | Forward scan + backward shrink | ✅ |
-| 0862 | [Shortest Subarray with Sum at Least K](0862-shortest-subarray-with-sum-at-least-k/) | Hard | Prefix sums + monotonic deque | ✅ |
-| 0992 | [Subarrays with K Different Integers](0992-subarrays-with-k-different-integers/) | Hard | atMost(k) - atMost(k-1) | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Running minimum over a scan** (Easy): 0121
+2. **Fixed-size window with a set** (Easy): 0219
+3. **Variable window with a last-seen map** (Medium): 0003
+4. **Shrink while the window is invalid** (Medium): 0209, 0713
+5. **Window with a budget of mistakes** (Medium): 1004, 0424
+6. **At most k distinct in the window** (Medium): 0904, 0340
+7. **Fixed window with matching counts** (Medium): 0567, 0438
+8. **Minimum window covering a target** (Hard): 0076, 0727
+9. **Fixed window per offset, word counts** (Hard): 0030
+10. **Exactly k = atMost(k) − atMost(k−1)** (Hard): 0992
+11. **Monotonic deque for window extremes** (Hard): 0239, 0862
+12. **Bucketing values inside a window** (Hard): 0220
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0121 | [Best Time to Buy and Sell Stock](01-0121-best-time-to-buy-and-sell-stock/) | Easy | Running min | ✅ |
+| 2 | 0219 | [Contains Duplicate II](02-0219-contains-duplicate-ii/) | Easy | Fixed window + set | ✅ |
+| 3 | 0003 | [Longest Substring Without Repeating Characters](03-0003-longest-substring-without-repeating-characters/) | Medium | Variable window + last-seen map | ✅ |
+| 4 | 0209 | [Minimum Size Subarray Sum](04-0209-minimum-size-subarray-sum/) | Medium | Variable window, shrink while valid | ✅ |
+| 4 | 0713 | [Subarray Product Less Than K](05-0713-subarray-product-less-than-k/) | Medium | Window, count ending at r | ✅ |
+| 5 | 1004 | [Max Consecutive Ones III](06-1004-max-consecutive-ones-iii/) | Medium | Window with at most k zeros | ✅ |
+| 5 | 0424 | [Longest Repeating Character Replacement](07-0424-longest-repeating-character-replacement/) | Medium | Variable window + max freq | ✅ |
+| 6 | 0904 | [Fruit Into Baskets](08-0904-fruit-into-baskets/) | Medium | Window, at most 2 distinct | ✅ |
+| 6 | 0340 | [Longest Substring with At Most K Distinct Characters](09-0340-longest-substring-with-at-most-k-distinct-characters/) | Medium | Window + char counts | ✅ |
+| 7 | 0567 | [Permutation in String](10-0567-permutation-in-string/) | Medium | Fixed window + counts | ✅ |
+| 7 | 0438 | [Find All Anagrams in a String](11-0438-find-all-anagrams-in-a-string/) | Medium | Fixed window + count match | ✅ |
+| 8 | 0076 | [Minimum Window Substring](12-0076-minimum-window-substring/) | Hard | Variable window + need/have | ✅ |
+| 8 | 0727 | [Minimum Window Subsequence](13-0727-minimum-window-subsequence/) | Hard | Forward scan + backward shrink | ✅ |
+| 9 | 0030 | [Substring with Concatenation of All Words](14-0030-substring-with-concatenation-of-all-words/) | Hard | Fixed window per offset + counts | ✅ |
+| 10 | 0992 | [Subarrays with K Different Integers](15-0992-subarrays-with-k-different-integers/) | Hard | atMost(k) - atMost(k-1) | ✅ |
+| 11 | 0239 | [Sliding Window Maximum](16-0239-sliding-window-maximum/) | Hard | Monotonic deque | ✅ |
+| 11 | 0862 | [Shortest Subarray with Sum at Least K](17-0862-shortest-subarray-with-sum-at-least-k/) | Hard | Prefix sums + monotonic deque | ✅ |
+| 12 | 0220 | [Contains Duplicate III](18-0220-contains-duplicate-iii/) | Hard | Window + buckets / ordered set | ✅ |

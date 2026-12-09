@@ -4,6 +4,7 @@ a problem is done if topics/<topic>/<NNNN>-*/ exists.
 Usage: python3 scripts/gen_readme.py
 """
 
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -35,12 +36,27 @@ TOPICS = [
 
 
 def find_done() -> dict[int, str]:
-    """LC number -> relative folder path, for every problem folder on disk."""
+    """LC number -> relative folder path, for every problem folder on disk.
+    Folders are named `<pos>-<NNNN>-<slug>` (pos = place in the topic's learning order)."""
     done: dict[int, str] = {}
-    for d in sorted((ROOT / "topics").glob("*/[0-9][0-9][0-9][0-9]-*")):
-        if (d / "README.md").is_file():  # empty placeholder folders don't count
-            done[int(d.name[:4])] = d.relative_to(ROOT).as_posix() + "/"
+    for d in sorted((ROOT / "topics").glob("*/*")):
+        m = re.match(r"^(?:\d{2}-)?(\d{4})-", d.name)
+        if m and d.is_dir() and (d / "README.md").is_file():  # empty placeholder folders don't count
+            done[int(m.group(1))] = d.relative_to(ROOT).as_posix() + "/"
     return done
+
+
+def learning_order(folder: str) -> dict[int, tuple[int, str]]:
+    """LC number -> (row index, step) from the topic README's Problems table."""
+    readme = ROOT / "topics" / folder / "README.md"
+    order: dict[int, tuple[int, str]] = {}
+    if not readme.is_file():
+        return order
+    for line in readme.read_text().split("\n"):
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) >= 6 and cells[0].isdigit() and re.fullmatch(r"\d{4}", cells[1]):
+            order[int(cells[1])] = (len(order), cells[0])
+    return order
 
 
 DONE = find_done()
@@ -495,13 +511,15 @@ def topic_link(folder, name):
     return f"[{label}](topics/{folder}/)" if (ROOT / "topics" / folder).is_dir() else label
 
 
-def table(tr):
-    lines = ["| # | Problem | Difficulty | Pattern | Lists | Status |",
-             "|---|---------|------------|---------|-------|--------|"]
-    for _, num, title, d, pat, lists in sorted(tr, key=lambda r: (DORDER[r[3]], r[1])):
+def table(tr, order):
+    lines = ["| Step | # | Problem | Difficulty | Pattern | Lists | Status |",
+             "|-----:|---|---------|------------|---------|-------|--------|"]
+    key = lambda r: (order[r[1]][0], 0) if r[1] in order else (10**6 + DORDER[r[3]], r[1])
+    for _, num, title, d, pat, lists in sorted(tr, key=key):
         prob = f"[{title}]({DONE[num]})" if num in DONE else title
         status = "✅" if num in DONE else "⬜"
-        lines.append(f"| {num:04d} | {prob} | {DIFF[d]} | {pat} | {lists_str(lists)} | {status} |")
+        step = order[num][1] if num in order else "–"
+        lines.append(f"| {step} | {num:04d} | {prob} | {DIFF[d]} | {pat} | {lists_str(lists)} | {status} |")
     return lines
 
 
@@ -524,14 +542,14 @@ for i, (folder, name) in enumerate(TOPICS, 1):
     te, tm, th = counts(tr)
     out.append(f"| {topic_link(folder, name)} | {len(tr)} | {te} | {tm} | {th} | {sum(r[1] in DONE for r in tr)} |")
 out.append("")
-out.append("Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Easy → Hard, then by number.\n")
+out.append("Status: ✅ done · ⬜ not added yet. Each table is in learning order: Easy → Medium → Hard, and within each level from genuinely easier to harder; a step groups problems of about the same level. Each topic README says what every step teaches.\n")
 
 for i, (folder, name) in enumerate(TOPICS, 1):
     tr = [r for r in rows if r[0] == i]
     te, tm, th = counts(tr)
     out.append(f"## {folder[:2]}. {name}\n")
     out.append(f"**{sum(r[1] in DONE for r in tr)}/{len(tr)} done** · {te} Easy · {tm} Medium · {th} Hard\n")
-    out += table(tr)
+    out += table(tr, learning_order(folder))
     out.append("")
 
 (ROOT / "README.md").write_text("\n".join(out))

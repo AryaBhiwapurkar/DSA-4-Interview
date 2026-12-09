@@ -79,19 +79,34 @@ for q, qi in sorted((q, k) for k, q in enumerate(queries)):
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0228 | [Summary Ranges](0228-summary-ranges/) | Easy | Linear scan of runs | ✅ |
-| 0252 | [Meeting Rooms](0252-meeting-rooms/) | Easy | Sort + check overlap | ✅ |
-| 0056 | [Merge Intervals](0056-merge-intervals/) | Medium | Sort by start + merge | ✅ |
-| 0057 | [Insert Interval](0057-insert-interval/) | Medium | Merge on the fly | ✅ |
-| 0253 | [Meeting Rooms II](0253-meeting-rooms-ii/) | Medium | Sorted starts/ends or min-heap | ✅ |
-| 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/) | Medium | Sort by end, greedy | ✅ |
-| 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/) | Medium | Sort by end, greedy | ✅ |
-| 0646 | [Maximum Length of Pair Chain](0646-maximum-length-of-pair-chain/) | Medium | Sort by end, greedy (strict) | ✅ |
-| 0729 | [My Calendar I](0729-my-calendar-i/) | Medium | Sorted map, check both neighbours | ✅ |
-| 0986 | [Interval List Intersections](0986-interval-list-intersections/) | Medium | Two pointers, advance the earlier end | ✅ |
-| 1094 | [Car Pooling](1094-car-pooling/) | Medium | Difference array / sweep line | ✅ |
-| 0218 | [The Skyline Problem](0218-the-skyline-problem/) | Hard | Sweep + max-heap, lazy removal | ✅ |
-| 0352 | [Data Stream as Disjoint Intervals](0352-data-stream-as-disjoint-intervals/) | Hard | Sorted map, merge with neighbours | ✅ |
-| 1851 | [Minimum Interval to Include Each Query](1851-minimum-interval-to-include-each-query/) | Hard | Sort queries + min-heap | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Scan consecutive runs into ranges** (Easy): 0228
+2. **Sort by start, compare neighbours** (Easy): 0252
+3. **Sort by start and merge overlaps** (Medium): 0056
+4. **Insert in three phases without re-sorting** (Medium): 0057
+5. **Two pointers over two sorted lists** (Medium): 0986
+6. **Sort by end, greedily keep earliest finishers** (Medium): 0435, 0452, 0646
+7. **Count concurrent intervals with sorted ends** (Medium): 0253
+8. **Difference array for load over time** (Medium): 1094
+9. **Sorted map: check predecessor and successor** (Medium): 0729
+10. **Sorted map: merge with neighbours on insert** (Hard): 0352
+11. **Offline queries sorted, min-heap of sizes** (Hard): 1851
+12. **Sweep edges with a lazy max-heap** (Hard): 0218
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0228 | [Summary Ranges](01-0228-summary-ranges/) | Easy | Linear scan of runs | ✅ |
+| 2 | 0252 | [Meeting Rooms](02-0252-meeting-rooms/) | Easy | Sort + check overlap | ✅ |
+| 3 | 0056 | [Merge Intervals](03-0056-merge-intervals/) | Medium | Sort by start + merge | ✅ |
+| 4 | 0057 | [Insert Interval](04-0057-insert-interval/) | Medium | Merge on the fly | ✅ |
+| 5 | 0986 | [Interval List Intersections](05-0986-interval-list-intersections/) | Medium | Two pointers, advance the earlier end | ✅ |
+| 6 | 0435 | [Non-overlapping Intervals](06-0435-non-overlapping-intervals/) | Medium | Sort by end, greedy | ✅ |
+| 6 | 0452 | [Minimum Number of Arrows to Burst Balloons](07-0452-minimum-number-of-arrows-to-burst-balloons/) | Medium | Sort by end, greedy | ✅ |
+| 6 | 0646 | [Maximum Length of Pair Chain](08-0646-maximum-length-of-pair-chain/) | Medium | Sort by end, greedy (strict) | ✅ |
+| 7 | 0253 | [Meeting Rooms II](09-0253-meeting-rooms-ii/) | Medium | Sorted starts/ends or min-heap | ✅ |
+| 8 | 1094 | [Car Pooling](10-1094-car-pooling/) | Medium | Difference array / sweep line | ✅ |
+| 9 | 0729 | [My Calendar I](11-0729-my-calendar-i/) | Medium | Sorted map, check both neighbours | ✅ |
+| 10 | 0352 | [Data Stream as Disjoint Intervals](12-0352-data-stream-as-disjoint-intervals/) | Hard | Sorted map, merge with neighbours | ✅ |
+| 11 | 1851 | [Minimum Interval to Include Each Query](13-1851-minimum-interval-to-include-each-query/) | Hard | Sort queries + min-heap | ✅ |
+| 12 | 0218 | [The Skyline Problem](14-0218-the-skyline-problem/) | Hard | Sweep + max-heap, lazy removal | ✅ |

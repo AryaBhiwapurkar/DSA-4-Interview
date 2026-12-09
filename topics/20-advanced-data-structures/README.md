@@ -106,10 +106,17 @@ if (it != iv.begin() && prev(it)->second >= l) --it; // previous one may overlap
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0307 | [Range Sum Query - Mutable](0307-range-sum-query-mutable/) | Medium | Fenwick tree / segment tree | ✅ |
-| 0315 | [Count of Smaller Numbers After Self](0315-count-of-smaller-numbers-after-self/) | Hard | BIT over ranks / merge sort | ✅ |
-| 0493 | [Reverse Pairs](0493-reverse-pairs/) | Hard | Merge sort counting | ✅ |
-| 0715 | [Range Module](0715-range-module/) | Hard | Ordered map of disjoint intervals | ✅ |
-| 0732 | [My Calendar III](0732-my-calendar-iii/) | Hard | Difference map sweep / dynamic segment tree | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Fenwick and segment trees for range sums** (Medium): 0307
+2. **Count inversions with BIT or merge sort** (Hard): 0315, 0493
+3. **Sweep a difference map for max overlap** (Hard): 0732
+4. **Maintain disjoint intervals in an ordered map** (Hard): 0715
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0307 | [Range Sum Query - Mutable](01-0307-range-sum-query-mutable/) | Medium | Fenwick tree / segment tree | ✅ |
+| 2 | 0315 | [Count of Smaller Numbers After Self](02-0315-count-of-smaller-numbers-after-self/) | Hard | BIT over ranks / merge sort | ✅ |
+| 2 | 0493 | [Reverse Pairs](03-0493-reverse-pairs/) | Hard | Merge sort counting | ✅ |
+| 3 | 0732 | [My Calendar III](04-0732-my-calendar-iii/) | Hard | Difference map sweep / dynamic segment tree | ✅ |
+| 4 | 0715 | [Range Module](05-0715-range-module/) | Hard | Ordered map of disjoint intervals | ✅ |

@@ -97,24 +97,40 @@ def median():
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/) | Easy | Min-heap of size k | ✅ |
-| 1046 | [Last Stone Weight](1046-last-stone-weight/) | Easy | Max-heap simulation | ✅ |
-| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/) | Medium | Min-heap of size k / quickselect | ✅ |
-| 0355 | [Design Twitter](0355-design-twitter/) | Medium | Heap merge of k feeds | ✅ |
-| 0373 | [Find K Pairs with Smallest Sums](0373-find-k-pairs-with-smallest-sums/) | Medium | Min-heap frontier | ✅ |
-| 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/) | Medium | Binary search on value / k-way merge | ✅ |
-| 0621 | [Task Scheduler](0621-task-scheduler/) | Medium | Greedy counting / max-heap | ✅ |
-| 0658 | [Find K Closest Elements](0658-find-k-closest-elements/) | Medium | Binary search window start / size-k heap | ✅ |
-| 0692 | [Top K Frequent Words](0692-top-k-frequent-words/) | Medium | Size-k heap, inverted tie-break | ✅ |
-| 0767 | [Reorganize String](0767-reorganize-string/) | Medium | Max-heap, place two most frequent | ✅ |
-| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/) | Medium | Max-heap of size k | ✅ |
-| 1834 | [Single-Threaded CPU](1834-single-threaded-cpu/) | Medium | Sort by arrival + min-heap | ✅ |
-| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/) | Hard | Two heaps | ✅ |
-| 0358 | [Rearrange String k Distance Apart](0358-rearrange-string-k-distance-apart/) | Hard | Max-heap + cooldown queue | ✅ |
-| 0407 | [Trapping Rain Water II](0407-trapping-rain-water-ii/) | Hard | Min-heap flood fill from border | ✅ |
-| 0480 | [Sliding Window Median](0480-sliding-window-median/) | Hard | Two heaps + lazy deletion | ✅ |
-| 0502 | [IPO](0502-ipo/) | Hard | Sort by capital + max-heap | ✅ |
-| 0632 | [Smallest Range Covering Elements from K Lists](0632-smallest-range-covering-elements-from-k-lists/) | Hard | Min-heap of heads + running max | ✅ |
-| 0857 | [Minimum Cost to Hire K Workers](0857-minimum-cost-to-hire-k-workers/) | Hard | Sort by ratio + max-heap | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Heap basics: max-heap and size-k min-heap** (Easy): 1046, 0703
+2. **Top-k with a bounded heap** (Medium): 0215, 0973
+3. **Top-k with custom tie-breaks and closeness** (Medium): 0692, 0658
+4. **K-way merge with a heap frontier** (Medium): 0373, 0378
+5. **Merge k sorted feeds in a design** (Medium): 0355
+6. **Frequency greedy with a max-heap** (Medium): 0621, 0767
+7. **Event simulation: sort plus min-heap** (Medium): 1834
+8. **Two heaps for a running median** (Hard): 0295
+9. **Two heaps with lazy deletion** (Hard): 0480
+10. **Max-heap plus cooldown queue** (Hard): 0358
+11. **Sort, then pick the best with a heap** (Hard): 0502, 0857
+12. **K-way merge tracking the running max** (Hard): 0632
+13. **Heap-driven flood fill from the border** (Hard): 0407
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 1046 | [Last Stone Weight](01-1046-last-stone-weight/) | Easy | Max-heap simulation | ✅ |
+| 1 | 0703 | [Kth Largest Element in a Stream](02-0703-kth-largest-element-in-a-stream/) | Easy | Min-heap of size k | ✅ |
+| 2 | 0215 | [Kth Largest Element in an Array](03-0215-kth-largest-element-in-an-array/) | Medium | Min-heap of size k / quickselect | ✅ |
+| 2 | 0973 | [K Closest Points to Origin](04-0973-k-closest-points-to-origin/) | Medium | Max-heap of size k | ✅ |
+| 3 | 0692 | [Top K Frequent Words](05-0692-top-k-frequent-words/) | Medium | Size-k heap, inverted tie-break | ✅ |
+| 3 | 0658 | [Find K Closest Elements](06-0658-find-k-closest-elements/) | Medium | Binary search window start / size-k heap | ✅ |
+| 4 | 0373 | [Find K Pairs with Smallest Sums](07-0373-find-k-pairs-with-smallest-sums/) | Medium | Min-heap frontier | ✅ |
+| 4 | 0378 | [Kth Smallest Element in a Sorted Matrix](08-0378-kth-smallest-element-in-a-sorted-matrix/) | Medium | Binary search on value / k-way merge | ✅ |
+| 5 | 0355 | [Design Twitter](09-0355-design-twitter/) | Medium | Heap merge of k feeds | ✅ |
+| 6 | 0621 | [Task Scheduler](10-0621-task-scheduler/) | Medium | Greedy counting / max-heap | ✅ |
+| 6 | 0767 | [Reorganize String](11-0767-reorganize-string/) | Medium | Max-heap, place two most frequent | ✅ |
+| 7 | 1834 | [Single-Threaded CPU](12-1834-single-threaded-cpu/) | Medium | Sort by arrival + min-heap | ✅ |
+| 8 | 0295 | [Find Median from Data Stream](13-0295-find-median-from-data-stream/) | Hard | Two heaps | ✅ |
+| 9 | 0480 | [Sliding Window Median](14-0480-sliding-window-median/) | Hard | Two heaps + lazy deletion | ✅ |
+| 10 | 0358 | [Rearrange String k Distance Apart](15-0358-rearrange-string-k-distance-apart/) | Hard | Max-heap + cooldown queue | ✅ |
+| 11 | 0502 | [IPO](16-0502-ipo/) | Hard | Sort by capital + max-heap | ✅ |
+| 11 | 0857 | [Minimum Cost to Hire K Workers](17-0857-minimum-cost-to-hire-k-workers/) | Hard | Sort by ratio + max-heap | ✅ |
+| 12 | 0632 | [Smallest Range Covering Elements from K Lists](18-0632-smallest-range-covering-elements-from-k-lists/) | Hard | Min-heap of heads + running max | ✅ |
+| 13 | 0407 | [Trapping Rain Water II](19-0407-trapping-rain-water-ii/) | Hard | Min-heap flood fill from border | ✅ |

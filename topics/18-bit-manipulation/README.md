@@ -69,19 +69,33 @@ r = r * 10 + d;
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0067 | [Add Binary](0067-add-binary/) | Easy | Carry addition | ✅ |
-| 0136 | [Single Number](0136-single-number/) | Easy | XOR | ✅ |
-| 0190 | [Reverse Bits](0190-reverse-bits/) | Easy | Shift and build | ✅ |
-| 0191 | [Number of 1 Bits](0191-number-of-1-bits/) | Easy | n & (n-1) | ✅ |
-| 0231 | [Power of Two](0231-power-of-two/) | Easy | n > 0 && n & (n-1) == 0 | ✅ |
-| 0268 | [Missing Number](0268-missing-number/) | Easy | XOR / sum formula | ✅ |
-| 0338 | [Counting Bits](0338-counting-bits/) | Easy | DP on bits | ✅ |
-| 0461 | [Hamming Distance](0461-hamming-distance/) | Easy | popcount(x ^ y) | ✅ |
-| 0007 | [Reverse Integer](0007-reverse-integer/) | Medium | Digit pop with overflow check | ✅ |
-| 0137 | [Single Number II](0137-single-number-ii/) | Medium | Bit counting mod 3 | ✅ |
-| 0201 | [Bitwise AND of Numbers Range](0201-bitwise-and-of-numbers-range/) | Medium | Common prefix | ✅ |
-| 0260 | [Single Number III](0260-single-number-iii/) | Medium | XOR all, split by lowest set bit | ✅ |
-| 0371 | [Sum of Two Integers](0371-sum-of-two-integers/) | Medium | XOR + carry | ✅ |
-| 0477 | [Total Hamming Distance](0477-total-hamming-distance/) | Medium | Per-bit ones × zeros | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **XOR cancels pairs** (Easy): 0136, 0268
+2. **n & (n-1) clears the lowest set bit** (Easy): 0191, 0231, 0461
+3. **Reuse smaller answers: bits of i >> 1** (Easy): 0338
+4. **Shift bits out and build the result** (Easy): 0190
+5. **Binary addition with carry** (Easy): 0067
+6. **Digit reversal with overflow checks** (Medium): 0007
+7. **Add with XOR and shifted AND carry** (Medium): 0371
+8. **Split by the lowest differing bit** (Medium): 0260
+9. **Count each bit position mod 3** (Medium): 0137
+10. **Per-bit counting across all pairs** (Medium): 0477
+11. **Common binary prefix of a range** (Medium): 0201
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0136 | [Single Number](01-0136-single-number/) | Easy | XOR | ✅ |
+| 1 | 0268 | [Missing Number](02-0268-missing-number/) | Easy | XOR / sum formula | ✅ |
+| 2 | 0191 | [Number of 1 Bits](03-0191-number-of-1-bits/) | Easy | n & (n-1) | ✅ |
+| 2 | 0231 | [Power of Two](04-0231-power-of-two/) | Easy | n > 0 && n & (n-1) == 0 | ✅ |
+| 2 | 0461 | [Hamming Distance](05-0461-hamming-distance/) | Easy | popcount(x ^ y) | ✅ |
+| 3 | 0338 | [Counting Bits](06-0338-counting-bits/) | Easy | DP on bits | ✅ |
+| 4 | 0190 | [Reverse Bits](07-0190-reverse-bits/) | Easy | Shift and build | ✅ |
+| 5 | 0067 | [Add Binary](08-0067-add-binary/) | Easy | Carry addition | ✅ |
+| 6 | 0007 | [Reverse Integer](09-0007-reverse-integer/) | Medium | Digit pop with overflow check | ✅ |
+| 7 | 0371 | [Sum of Two Integers](10-0371-sum-of-two-integers/) | Medium | XOR + carry | ✅ |
+| 8 | 0260 | [Single Number III](11-0260-single-number-iii/) | Medium | XOR all, split by lowest set bit | ✅ |
+| 9 | 0137 | [Single Number II](12-0137-single-number-ii/) | Medium | Bit counting mod 3 | ✅ |
+| 10 | 0477 | [Total Hamming Distance](13-0477-total-hamming-distance/) | Medium | Per-bit ones × zeros | ✅ |
+| 11 | 0201 | [Bitwise AND of Numbers Range](14-0201-bitwise-and-of-numbers-range/) | Medium | Common prefix | ✅ |

@@ -2,7 +2,9 @@
 
 Parked ideas, not started. The current work plan is [PLAN-wave2.md](PLAN-wave2.md).
 
-## 1. Learning path per topic ("the journey")
+## 1. Learning path per topic ("the journey") ✅ Done (2026-12-09)
+Implemented: each topic README's Problems section is the learning path, and folders carry a position prefix (`scripts/renumber.py`). Original notes below.
+
 **Who it's for:** someone who knows a topic's basics and now wants to master its folder.
 **Problem:** each topic's problem table is sorted Easy → Medium → Hard, then by number. Inside "Medium" the actual difficulty varies a lot, so number order isn't a good study order.
 

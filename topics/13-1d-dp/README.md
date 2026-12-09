@@ -95,28 +95,46 @@ return len(tails)
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0070 | [Climbing Stairs](0070-climbing-stairs/) | Easy | Fibonacci DP | ✅ |
-| 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/) | Easy | Linear DP | ✅ |
-| 0005 | [Longest Palindromic Substring](0005-longest-palindromic-substring/) | Medium | Expand around center | ✅ |
-| 0091 | [Decode Ways](0091-decode-ways/) | Medium | Linear DP on 1/2 digits | ✅ |
-| 0139 | [Word Break](0139-word-break/) | Medium | Prefix DP + dictionary | ✅ |
-| 0152 | [Maximum Product Subarray](0152-maximum-product-subarray/) | Medium | Track max & min | ✅ |
-| 0198 | [House Robber](0198-house-robber/) | Medium | Take/skip DP | ✅ |
-| 0213 | [House Robber II](0213-house-robber-ii/) | Medium | Two passes of House Robber | ✅ |
-| 0279 | [Perfect Squares](0279-perfect-squares/) | Medium | Unbounded knapsack over squares | ✅ |
-| 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/) | Medium | DP / patience sort + binary search | ✅ |
-| 0322 | [Coin Change](0322-coin-change/) | Medium | Unbounded knapsack (min) | ✅ |
-| 0337 | [House Robber III](0337-house-robber-iii/) | Medium | Tree DP returning (rob, skip) | ✅ |
-| 0377 | [Combination Sum IV](0377-combination-sum-iv/) | Medium | Ordered counting DP (target outer loop) | ✅ |
-| 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/) | Medium | 0/1 knapsack subset sum | ✅ |
-| 0647 | [Palindromic Substrings](0647-palindromic-substrings/) | Medium | Expand around center | ✅ |
-| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/) | Medium | LIS DP with (len, cnt) | ✅ |
-| 0740 | [Delete and Earn](0740-delete-and-earn/) | Medium | Value buckets + House Robber | ✅ |
-| 1049 | [Last Stone Weight II](1049-last-stone-weight-ii/) | Medium | Min-difference partition, 0/1 knapsack | ✅ |
-| 0132 | [Palindrome Partitioning II](0132-palindrome-partitioning-ii/) | Hard | Palindrome table + min-cuts DP | ✅ |
-| 0140 | [Word Break II](0140-word-break-ii/) | Hard | Memoized DFS returning sentences per suffix | ✅ |
-| 0354 | [Russian Doll Envelopes](0354-russian-doll-envelopes/) | Hard | Sort (w asc, h desc) + LIS binary search | ✅ |
-| 0472 | [Concatenated Words](0472-concatenated-words/) | Hard | Sort by length + Word Break per word | ✅ |
-| 0639 | [Decode Ways II](0639-decode-ways-ii/) | Hard | Decode Ways DP with '*' case multipliers | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Fibonacci recurrence: dp[i] from the two previous states** (Easy): 0070, 0746
+2. **Take or skip: best sum of non-adjacent picks** (Medium): 0198, 0213
+3. **Reduce new shapes to House Robber: values, trees** (Medium): 0740, 0337
+4. **Count ways with validity-gated transitions** (Medium): 0091
+5. **Unbounded knapsack: fewest items reaching a total** (Medium): 0322, 0279
+6. **Count ordered sequences: target loop outside** (Medium): 0377
+7. **0/1 knapsack subset sum, sweeping sums backwards** (Medium): 0416, 1049
+8. **Prefix DP: can the string split into words** (Medium): 0139
+9. **Palindromes: expand around every center** (Medium): 0647, 0005
+10. **Track both max and min when signs flip** (Medium): 0152
+11. **LIS: O(n²) DP, then patience sort, then counting** (Medium): 0300, 0673
+12. **Decode Ways with wildcard case multipliers** (Hard): 0639
+13. **Word Break extended: all sentences, concatenated words** (Hard): 0140, 0472
+14. **Palindrome table plus min-cuts DP over prefixes** (Hard): 0132
+15. **2-D nesting: sort trick reduces to LIS** (Hard): 0354
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0070 | [Climbing Stairs](01-0070-climbing-stairs/) | Easy | Fibonacci DP | ✅ |
+| 1 | 0746 | [Min Cost Climbing Stairs](02-0746-min-cost-climbing-stairs/) | Easy | Linear DP | ✅ |
+| 2 | 0198 | [House Robber](03-0198-house-robber/) | Medium | Take/skip DP | ✅ |
+| 2 | 0213 | [House Robber II](04-0213-house-robber-ii/) | Medium | Two passes of House Robber | ✅ |
+| 3 | 0740 | [Delete and Earn](05-0740-delete-and-earn/) | Medium | Value buckets + House Robber | ✅ |
+| 3 | 0337 | [House Robber III](06-0337-house-robber-iii/) | Medium | Tree DP returning (rob, skip) | ✅ |
+| 4 | 0091 | [Decode Ways](07-0091-decode-ways/) | Medium | Linear DP on 1/2 digits | ✅ |
+| 5 | 0322 | [Coin Change](08-0322-coin-change/) | Medium | Unbounded knapsack (min) | ✅ |
+| 5 | 0279 | [Perfect Squares](09-0279-perfect-squares/) | Medium | Unbounded knapsack over squares | ✅ |
+| 6 | 0377 | [Combination Sum IV](10-0377-combination-sum-iv/) | Medium | Ordered counting DP (target outer loop) | ✅ |
+| 7 | 0416 | [Partition Equal Subset Sum](11-0416-partition-equal-subset-sum/) | Medium | 0/1 knapsack subset sum | ✅ |
+| 7 | 1049 | [Last Stone Weight II](12-1049-last-stone-weight-ii/) | Medium | Min-difference partition, 0/1 knapsack | ✅ |
+| 8 | 0139 | [Word Break](13-0139-word-break/) | Medium | Prefix DP + dictionary | ✅ |
+| 9 | 0647 | [Palindromic Substrings](14-0647-palindromic-substrings/) | Medium | Expand around center | ✅ |
+| 9 | 0005 | [Longest Palindromic Substring](15-0005-longest-palindromic-substring/) | Medium | Expand around center | ✅ |
+| 10 | 0152 | [Maximum Product Subarray](16-0152-maximum-product-subarray/) | Medium | Track max & min | ✅ |
+| 11 | 0300 | [Longest Increasing Subsequence](17-0300-longest-increasing-subsequence/) | Medium | DP / patience sort + binary search | ✅ |
+| 11 | 0673 | [Number of Longest Increasing Subsequence](18-0673-number-of-longest-increasing-subsequence/) | Medium | LIS DP with (len, cnt) | ✅ |
+| 12 | 0639 | [Decode Ways II](19-0639-decode-ways-ii/) | Hard | Decode Ways DP with '*' case multipliers | ✅ |
+| 13 | 0140 | [Word Break II](20-0140-word-break-ii/) | Hard | Memoized DFS returning sentences per suffix | ✅ |
+| 13 | 0472 | [Concatenated Words](21-0472-concatenated-words/) | Hard | Sort by length + Word Break per word | ✅ |
+| 14 | 0132 | [Palindrome Partitioning II](22-0132-palindrome-partitioning-ii/) | Hard | Palindrome table + min-cuts DP | ✅ |
+| 15 | 0354 | [Russian Doll Envelopes](23-0354-russian-doll-envelopes/) | Hard | Sort (w asc, h desc) + LIS binary search | ✅ |

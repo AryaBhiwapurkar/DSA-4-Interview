@@ -82,25 +82,44 @@ if dx < 0 or (dx == 0 and dy < 0): dx, dy = -dx, -dy
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0009 | [Palindrome Number](0009-palindrome-number/) | Easy | Reverse half the number | ✅ |
-| 0066 | [Plus One](0066-plus-one/) | Easy | Carry from the end | ✅ |
-| 0168 | [Excel Sheet Column Title](0168-excel-sheet-column-title/) | Easy | Bijective base 26 (n-1 first) | ✅ |
-| 0202 | [Happy Number](0202-happy-number/) | Easy | Cycle detection (fast/slow) | ✅ |
-| 0415 | [Add Strings](0415-add-strings/) | Easy | Right-to-left digits with carry | ✅ |
-| 0867 | [Transpose Matrix](0867-transpose-matrix/) | Easy | New n × m matrix | ✅ |
-| 0029 | [Divide Two Integers](0029-divide-two-integers/) | Medium | Bit-shift long division | ✅ |
-| 0043 | [Multiply Strings](0043-multiply-strings/) | Medium | Grade-school multiplication | ✅ |
-| 0048 | [Rotate Image](0048-rotate-image/) | Medium | Transpose + reverse rows | ✅ |
-| 0050 | [Pow(x, n)](0050-powx-n/) | Medium | Fast exponentiation | ✅ |
-| 0054 | [Spiral Matrix](0054-spiral-matrix/) | Medium | Shrinking boundaries | ✅ |
-| 0059 | [Spiral Matrix II](0059-spiral-matrix-ii/) | Medium | Shrinking boundaries (fill) | ✅ |
-| 0073 | [Set Matrix Zeroes](0073-set-matrix-zeroes/) | Medium | First row/col as markers | ✅ |
-| 0172 | [Factorial Trailing Zeroes](0172-factorial-trailing-zeroes/) | Medium | Count factors of 5 | ✅ |
-| 0204 | [Count Primes](0204-count-primes/) | Medium | Sieve of Eratosthenes | ✅ |
-| 0289 | [Game of Life](0289-game-of-life/) | Medium | In-place state encoding | ✅ |
-| 0372 | [Super Pow](0372-super-pow/) | Medium | Modular power, exponent digit by digit | ✅ |
-| 0939 | [Minimum Area Rectangle](0939-minimum-area-rectangle/) | Medium | Diagonal pairs + point set | ✅ |
-| 2013 | [Detect Squares](2013-detect-squares/) | Medium | Point counts + diagonal | ✅ |
-| 0149 | [Max Points on a Line](0149-max-points-on-a-line/) | Hard | Slope hashmap (gcd) | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Peel digits with % and /** (Easy): 0009
+2. **Add with carry from the right** (Easy): 0066, 0415
+3. **Bijective base-26 conversion** (Easy): 0168
+4. **Detect cycles in repeated transforms** (Easy): 0202
+5. **Index mapping in a matrix** (Easy): 0867
+6. **Rotate = transpose plus reverse** (Medium): 0048
+7. **Spiral walk with four shrinking bounds** (Medium): 0054, 0059
+8. **Reuse the matrix itself as marker storage** (Medium): 0073, 0289
+9. **Count factors instead of computing the factorial** (Medium): 0172
+10. **Sieve multiples starting from p squared** (Medium): 0204
+11. **Exponentiation by squaring** (Medium): 0050
+12. **Modular power over a digit-array exponent** (Medium): 0372
+13. **Grade-school multiplication on strings** (Medium): 0043
+14. **Long division with bit shifts, overflow care** (Medium): 0029
+15. **Diagonal corners from point counts** (Medium): 2013, 0939
+16. **Slopes as reduced fractions in a hashmap** (Hard): 0149
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0009 | [Palindrome Number](01-0009-palindrome-number/) | Easy | Reverse half the number | ✅ |
+| 2 | 0066 | [Plus One](02-0066-plus-one/) | Easy | Carry from the end | ✅ |
+| 2 | 0415 | [Add Strings](03-0415-add-strings/) | Easy | Right-to-left digits with carry | ✅ |
+| 3 | 0168 | [Excel Sheet Column Title](04-0168-excel-sheet-column-title/) | Easy | Bijective base 26 (n-1 first) | ✅ |
+| 4 | 0202 | [Happy Number](05-0202-happy-number/) | Easy | Cycle detection (fast/slow) | ✅ |
+| 5 | 0867 | [Transpose Matrix](06-0867-transpose-matrix/) | Easy | New n × m matrix | ✅ |
+| 6 | 0048 | [Rotate Image](07-0048-rotate-image/) | Medium | Transpose + reverse rows | ✅ |
+| 7 | 0054 | [Spiral Matrix](08-0054-spiral-matrix/) | Medium | Shrinking boundaries | ✅ |
+| 7 | 0059 | [Spiral Matrix II](09-0059-spiral-matrix-ii/) | Medium | Shrinking boundaries (fill) | ✅ |
+| 8 | 0073 | [Set Matrix Zeroes](10-0073-set-matrix-zeroes/) | Medium | First row/col as markers | ✅ |
+| 8 | 0289 | [Game of Life](11-0289-game-of-life/) | Medium | In-place state encoding | ✅ |
+| 9 | 0172 | [Factorial Trailing Zeroes](12-0172-factorial-trailing-zeroes/) | Medium | Count factors of 5 | ✅ |
+| 10 | 0204 | [Count Primes](13-0204-count-primes/) | Medium | Sieve of Eratosthenes | ✅ |
+| 11 | 0050 | [Pow(x, n)](14-0050-powx-n/) | Medium | Fast exponentiation | ✅ |
+| 12 | 0372 | [Super Pow](15-0372-super-pow/) | Medium | Modular power, exponent digit by digit | ✅ |
+| 13 | 0043 | [Multiply Strings](16-0043-multiply-strings/) | Medium | Grade-school multiplication | ✅ |
+| 14 | 0029 | [Divide Two Integers](17-0029-divide-two-integers/) | Medium | Bit-shift long division | ✅ |
+| 15 | 2013 | [Detect Squares](18-2013-detect-squares/) | Medium | Point counts + diagonal | ✅ |
+| 15 | 0939 | [Minimum Area Rectangle](19-0939-minimum-area-rectangle/) | Medium | Diagonal pairs + point set | ✅ |
+| 16 | 0149 | [Max Points on a Line](20-0149-max-points-on-a-line/) | Hard | Slope hashmap (gcd) | ✅ |

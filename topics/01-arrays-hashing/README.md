@@ -156,45 +156,72 @@ for x in nums:
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Status |
-|---|---------|------------|---------|--------|
-| 0001 | [Two Sum](0001-two-sum/) | Easy | Hashmap complement lookup | ✅ |
-| 0013 | [Roman to Integer](0013-roman-to-integer/) | Easy | Hashmap, subtractive rule | ✅ |
-| 0014 | [Longest Common Prefix](0014-longest-common-prefix/) | Easy | Vertical scan | ✅ |
-| 0028 | [Find the Index of the First Occurrence in a String](0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | String matching (KMP optional) | ✅ |
-| 0058 | [Length of Last Word](0058-length-of-last-word/) | Easy | Reverse scan | ✅ |
-| 0169 | [Majority Element](0169-majority-element/) | Easy | Boyer-Moore voting | ✅ |
-| 0205 | [Isomorphic Strings](0205-isomorphic-strings/) | Easy | Two-way mapping | ✅ |
-| 0217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Hash set | ✅ |
-| 0242 | [Valid Anagram](0242-valid-anagram/) | Easy | Frequency count | ✅ |
-| 0290 | [Word Pattern](0290-word-pattern/) | Easy | Two-way mapping | ✅ |
-| 0303 | [Range Sum Query - Immutable](0303-range-sum-query-immutable/) | Easy | Prefix sums | ✅ |
-| 0383 | [Ransom Note](0383-ransom-note/) | Easy | Frequency count | ✅ |
-| 0448 | [Find All Numbers Disappeared in an Array](0448-find-all-numbers-disappeared-in-an-array/) | Easy | Sign marking (index as hash) | ✅ |
-| 0459 | [Repeated Substring Pattern](0459-repeated-substring-pattern/) | Easy | Divisor check / KMP period | ✅ |
-| 0557 | [Reverse Words in a String III](0557-reverse-words-in-a-string-iii/) | Easy | Reverse each word in place | ✅ |
-| 0006 | [Zigzag Conversion](0006-zigzag-conversion/) | Medium | Row simulation | ✅ |
-| 0012 | [Integer to Roman](0012-integer-to-roman/) | Medium | Greedy over value table | ✅ |
-| 0031 | [Next Permutation](0031-next-permutation/) | Medium | Pivot, swap, reverse suffix | ✅ |
-| 0036 | [Valid Sudoku](0036-valid-sudoku/) | Medium | Hash sets per row/col/box | ✅ |
-| 0049 | [Group Anagrams](0049-group-anagrams/) | Medium | Hashmap with canonical key | ✅ |
-| 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/) | Medium | Hash set, start-of-run | ✅ |
-| 0151 | [Reverse Words in a String](0151-reverse-words-in-a-string/) | Medium | Split + reverse | ✅ |
-| 0187 | [Repeated DNA Sequences](0187-repeated-dna-sequences/) | Medium | Fixed window + set / 2-bit rolling | ✅ |
-| 0189 | [Rotate Array](0189-rotate-array/) | Medium | Reverse in place | ✅ |
-| 0229 | [Majority Element II](0229-majority-element-ii/) | Medium | Boyer-Moore, two candidates | ✅ |
-| 0238 | [Product of Array Except Self](0238-product-of-array-except-self/) | Medium | Prefix & suffix products | ✅ |
-| 0249 | [Group Shifted Strings](0249-group-shifted-strings/) | Medium | Canonical gap key | ✅ |
-| 0271 | [Encode and Decode Strings](0271-encode-and-decode-strings/) | Medium | Length-prefix encoding | ✅ |
-| 0274 | [H-Index](0274-h-index/) | Medium | Sort / counting | ✅ |
-| 0304 | [Range Sum Query 2D - Immutable](0304-range-sum-query-2d-immutable/) | Medium | 2-D prefix sums | ✅ |
-| 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/) | Medium | Bucket sort / heap | ✅ |
-| 0380 | [Insert Delete GetRandom O(1)](0380-insert-delete-getrandom-o1/) | Medium | Hashmap + array, swap-delete | ✅ |
-| 0418 | [Sentence Screen Fitting](0418-sentence-screen-fitting/) | Medium | Joined-sentence pointer | ✅ |
-| 0525 | [Contiguous Array](0525-contiguous-array/) | Medium | Prefix balance + first-index map | ✅ |
-| 0560 | [Subarray Sum Equals K](0560-subarray-sum-equals-k/) | Medium | Prefix sum + count map | ✅ |
-| 0890 | [Find and Replace Pattern](0890-find-and-replace-pattern/) | Medium | Bijection, two maps | ✅ |
-| 0974 | [Subarray Sums Divisible by K](0974-subarray-sums-divisible-by-k/) | Medium | Prefix remainder counts | ✅ |
-| 0041 | [First Missing Positive](0041-first-missing-positive/) | Hard | Cyclic placement (index as hash) | ✅ |
-| 0068 | [Text Justification](0068-text-justification/) | Hard | Greedy line packing | ✅ |
-| 0214 | [Shortest Palindrome](0214-shortest-palindrome/) | Hard | KMP on s + # + reverse(s) | ✅ |
+Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
+
+1. **Hash set membership and frequency counting basics** (Easy): 0217, 0242, 0383
+2. **Hashmap complement lookup in one pass** (Easy): 0001
+3. **Two-way character mappings** (Easy): 0205, 0290
+4. **Simple string scans** (Easy): 0058, 0014, 0557
+5. **Table lookup with a look-ahead rule** (Easy): 0013
+6. **Boyer-Moore majority voting** (Easy): 0169
+7. **Prefix sums for O(1) range queries** (Easy): 0303
+8. **Use the array itself as a hash** (Easy): 0448
+9. **Substring matching and string periods** (Easy): 0028, 0459
+10. **Bijection check with two maps** (Medium): 0890
+11. **Canonical keys to group strings** (Medium): 0049, 0249
+12. **Counting plus bucket sort** (Medium): 0347, 0274
+13. **Hash sets for validation and runs** (Medium): 0036, 0128
+14. **String and table simulation** (Medium): 0012, 0006, 0151
+15. **In-place reversal tricks** (Medium): 0189, 0031
+16. **Prefix/suffix products and 2-D prefix sums** (Medium): 0238, 0304
+17. **Prefix sum plus hashmap of counts** (Medium): 0560, 0974, 0525
+18. **String hashing and encoding** (Medium): 0187, 0271
+19. **Boyer-Moore with two candidates** (Medium): 0229
+20. **Hashmap plus array for O(1) operations** (Medium): 0380
+21. **Pointer over a joined sentence** (Medium): 0418
+22. **Cyclic placement, index as hash** (Hard): 0041
+23. **KMP failure function on s + # + reverse** (Hard): 0214
+24. **Greedy line packing with careful spacing** (Hard): 0068
+
+| Step | # | Problem | Difficulty | Pattern | Status |
+|-----:|---|---------|------------|---------|--------|
+| 1 | 0217 | [Contains Duplicate](01-0217-contains-duplicate/) | Easy | Hash set | ✅ |
+| 1 | 0242 | [Valid Anagram](02-0242-valid-anagram/) | Easy | Frequency count | ✅ |
+| 1 | 0383 | [Ransom Note](03-0383-ransom-note/) | Easy | Frequency count | ✅ |
+| 2 | 0001 | [Two Sum](04-0001-two-sum/) | Easy | Hashmap complement lookup | ✅ |
+| 3 | 0205 | [Isomorphic Strings](05-0205-isomorphic-strings/) | Easy | Two-way mapping | ✅ |
+| 3 | 0290 | [Word Pattern](06-0290-word-pattern/) | Easy | Two-way mapping | ✅ |
+| 4 | 0058 | [Length of Last Word](07-0058-length-of-last-word/) | Easy | Reverse scan | ✅ |
+| 4 | 0014 | [Longest Common Prefix](08-0014-longest-common-prefix/) | Easy | Vertical scan | ✅ |
+| 4 | 0557 | [Reverse Words in a String III](09-0557-reverse-words-in-a-string-iii/) | Easy | Reverse each word in place | ✅ |
+| 5 | 0013 | [Roman to Integer](10-0013-roman-to-integer/) | Easy | Hashmap, subtractive rule | ✅ |
+| 6 | 0169 | [Majority Element](11-0169-majority-element/) | Easy | Boyer-Moore voting | ✅ |
+| 7 | 0303 | [Range Sum Query - Immutable](12-0303-range-sum-query-immutable/) | Easy | Prefix sums | ✅ |
+| 8 | 0448 | [Find All Numbers Disappeared in an Array](13-0448-find-all-numbers-disappeared-in-an-array/) | Easy | Sign marking (index as hash) | ✅ |
+| 9 | 0028 | [Find the Index of the First Occurrence in a String](14-0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | String matching (KMP optional) | ✅ |
+| 9 | 0459 | [Repeated Substring Pattern](15-0459-repeated-substring-pattern/) | Easy | Divisor check / KMP period | ✅ |
+| 10 | 0890 | [Find and Replace Pattern](16-0890-find-and-replace-pattern/) | Medium | Bijection, two maps | ✅ |
+| 11 | 0049 | [Group Anagrams](17-0049-group-anagrams/) | Medium | Hashmap with canonical key | ✅ |
+| 11 | 0249 | [Group Shifted Strings](18-0249-group-shifted-strings/) | Medium | Canonical gap key | ✅ |
+| 12 | 0347 | [Top K Frequent Elements](19-0347-top-k-frequent-elements/) | Medium | Bucket sort / heap | ✅ |
+| 12 | 0274 | [H-Index](20-0274-h-index/) | Medium | Sort / counting | ✅ |
+| 13 | 0036 | [Valid Sudoku](21-0036-valid-sudoku/) | Medium | Hash sets per row/col/box | ✅ |
+| 13 | 0128 | [Longest Consecutive Sequence](22-0128-longest-consecutive-sequence/) | Medium | Hash set, start-of-run | ✅ |
+| 14 | 0012 | [Integer to Roman](23-0012-integer-to-roman/) | Medium | Greedy over value table | ✅ |
+| 14 | 0006 | [Zigzag Conversion](24-0006-zigzag-conversion/) | Medium | Row simulation | ✅ |
+| 14 | 0151 | [Reverse Words in a String](25-0151-reverse-words-in-a-string/) | Medium | Split + reverse | ✅ |
+| 15 | 0189 | [Rotate Array](26-0189-rotate-array/) | Medium | Reverse in place | ✅ |
+| 15 | 0031 | [Next Permutation](27-0031-next-permutation/) | Medium | Pivot, swap, reverse suffix | ✅ |
+| 16 | 0238 | [Product of Array Except Self](28-0238-product-of-array-except-self/) | Medium | Prefix & suffix products | ✅ |
+| 16 | 0304 | [Range Sum Query 2D - Immutable](29-0304-range-sum-query-2d-immutable/) | Medium | 2-D prefix sums | ✅ |
+| 17 | 0560 | [Subarray Sum Equals K](30-0560-subarray-sum-equals-k/) | Medium | Prefix sum + count map | ✅ |
+| 17 | 0974 | [Subarray Sums Divisible by K](31-0974-subarray-sums-divisible-by-k/) | Medium | Prefix remainder counts | ✅ |
+| 17 | 0525 | [Contiguous Array](32-0525-contiguous-array/) | Medium | Prefix balance + first-index map | ✅ |
+| 18 | 0187 | [Repeated DNA Sequences](33-0187-repeated-dna-sequences/) | Medium | Fixed window + set / 2-bit rolling | ✅ |
+| 18 | 0271 | [Encode and Decode Strings](34-0271-encode-and-decode-strings/) | Medium | Length-prefix encoding | ✅ |
+| 19 | 0229 | [Majority Element II](35-0229-majority-element-ii/) | Medium | Boyer-Moore, two candidates | ✅ |
+| 20 | 0380 | [Insert Delete GetRandom O(1)](36-0380-insert-delete-getrandom-o1/) | Medium | Hashmap + array, swap-delete | ✅ |
+| 21 | 0418 | [Sentence Screen Fitting](37-0418-sentence-screen-fitting/) | Medium | Joined-sentence pointer | ✅ |
+| 22 | 0041 | [First Missing Positive](38-0041-first-missing-positive/) | Hard | Cyclic placement (index as hash) | ✅ |
+| 23 | 0214 | [Shortest Palindrome](39-0214-shortest-palindrome/) | Hard | KMP on s + # + reverse(s) | ✅ |
+| 24 | 0068 | [Text Justification](40-0068-text-justification/) | Hard | Greedy line packing | ✅ |
