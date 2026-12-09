@@ -81,7 +81,9 @@ def dfs(n, i):
 - **Store the word at the end node** instead of a flag, so a DFS can report it without rebuilding strings (0212).
 - **Prefix counts per node** for "how many words start with P".
 - **Pruning:** delete branches whose words were all found (0212).
-- **Bitwise trie:** 0/1 children over bits for maximum XOR pair problems.
+- **Bitwise trie:** 0/1 children over bits for maximum XOR pair problems; walk greedily toward the opposite bit from the top (0421).
+- **Shortest-prefix lookup:** stop at the first end-of-word mark while walking a word (0648).
+- **Cache answers in nodes:** keep the top-3 words per node for autocomplete; or skip the trie and binary search a sorted list (1268).
 
 ## ⚠️ Pitfalls
 - **search vs startsWith:** search must check the end flag; a path alone only proves a prefix.
@@ -95,4 +97,7 @@ def dfs(n, i):
 |---|---------|------------|---------|--------|
 | 0208 | [Implement Trie (Prefix Tree)](0208-implement-trie-prefix-tree/) | Medium | Trie | ✅ |
 | 0211 | [Design Add and Search Words Data Structure](0211-design-add-and-search-words-data-structure/) | Medium | Trie + DFS on wildcard | ✅ |
+| 0421 | [Maximum XOR of Two Numbers in an Array](0421-maximum-xor-of-two-numbers-in-an-array/) | Medium | Binary trie, greedy opposite bit | ✅ |
+| 0648 | [Replace Words](0648-replace-words/) | Medium | Trie shortest-prefix lookup | ✅ |
+| 1268 | [Search Suggestions System](1268-search-suggestions-system/) | Medium | Sort + binary search / trie top-3 | ✅ |
 | 0212 | [Word Search II](0212-word-search-ii/) | Hard | Trie + grid backtracking | ✅ |
