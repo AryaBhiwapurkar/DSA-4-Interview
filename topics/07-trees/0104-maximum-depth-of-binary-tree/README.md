@@ -84,6 +84,6 @@ Process the queue level by level and count levels. No recursion, so no stack-dep
 - O(h) space, worst case O(n) for a skewed tree.
 
 ## Follow-ups
-- **Minimum depth (to the nearest leaf):** careful with one-child nodes: LC 0111 Minimum Depth of Binary Tree (not added yet)
+- **Minimum depth (to the nearest leaf):** careful with one-child nodes: [LC 0111 Minimum Depth of Binary Tree](../0111-minimum-depth-of-binary-tree/)
 - **Balanced check using heights:** [LC 0110 Balanced Binary Tree](../0110-balanced-binary-tree/)
 - **Longest path between any two nodes:** [LC 0543 Diameter of Binary Tree](../0543-diameter-of-binary-tree/)

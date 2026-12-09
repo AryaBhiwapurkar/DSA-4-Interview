@@ -90,6 +90,6 @@ One pass; -1 propagates up immediately.
 - A clean sentinel or (balanced, height) pair return.
 
 ## Follow-ups
-- **Rebalance a BST:** inorder to an array, rebuild from the middle: LC 1382 Balance a Binary Search Tree (not added yet)
+- **Rebalance a BST:** inorder to an array, rebuild from the middle: [LC 1382 Balance a Binary Search Tree](../1382-balance-a-binary-search-tree/)
 - **Heights only:** [LC 0104 Maximum Depth of Binary Tree](../0104-maximum-depth-of-binary-tree/)
 - **Same bottom-up shape, different metric:** [LC 0543 Diameter of Binary Tree](../0543-diameter-of-binary-tree/)

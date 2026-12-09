@@ -88,4 +88,4 @@ Walk the left spine and the right spine. Equal → 2^h - 1. Else 1 + count(left)
 
 ## Follow-ups
 - **Binary search on the last level:** check whether leaf index k exists by following bits; also O(log² n).
-- **Check completeness:** BFS until the first null, then no more nodes: LC 0958 Check Completeness of a Binary Tree (not added yet)
+- **Check completeness:** BFS until the first null, then no more nodes: [LC 0958 Check Completeness of a Binary Tree](../0958-check-completeness-of-a-binary-tree/)

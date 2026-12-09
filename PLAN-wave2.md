@@ -1,6 +1,6 @@
 # Wave 2 Plan: Interview Problems Beyond NC150 / TI150
 
-Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-3 done (2026-11-12).
+Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-4 done (2026-12-09).
 
 ## Decisions
 - One list: the old Tier 1 and Tier 2 are merged. Rare and near-duplicate problems (old Tier 3) are **left out** and stay as "(not added yet)" mentions.
@@ -17,7 +17,7 @@ Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batch
 | 1 ✅ | 01 Arrays & Hashing, 02 Two Pointers | 23 |
 | 2 ✅ | 03 Sliding Window, 04 Stack | 21 |
 | 3 ✅ | 05 Binary Search, 06 Linked List | 22 |
-| 4 | 07 Trees | 24 |
+| 4 ✅ | 07 Trees | 24 |
 | 5 | 08 Tries, 09 Heap, 10 Backtracking | 21 |
 | 6 | 11 Graphs, 12 Advanced Graphs | 17 |
 | 7 | 13 1-D DP, 14 2-D DP | 24 |
@@ -116,30 +116,30 @@ Each batch gets one commit per topic, then one "index, cheatsheets, backfill" co
 ## Batch 4
 
 ### 07 Trees (24)
-- [ ] 0863 All Nodes Distance K in Binary Tree *
-- [ ] 0113 Path Sum II
-- [ ] 0437 Path Sum III
-- [ ] 0111 Minimum Depth of Binary Tree
-- [ ] 0257 Binary Tree Paths
-- [ ] 0116 Populating Next Right Pointers in Each Node
-- [ ] 0450 Delete Node in a BST *
-- [ ] 0662 Maximum Width of Binary Tree *
-- [ ] 0987 Vertical Order Traversal of a Binary Tree *
-- [ ] 0958 Check Completeness of a Binary Tree
-- [ ] 0652 Find Duplicate Subtrees
-- [ ] 0449 Serialize and Deserialize BST
-- [ ] 0107 Binary Tree Level Order Traversal II
-- [ ] 0109 Convert Sorted List to Binary Search Tree
-- [ ] 0515 Find Largest Value in Each Tree Row
-- [ ] 0687 Longest Univalue Path
-- [ ] 0783 Minimum Distance Between BST Nodes
-- [ ] 0889 Construct Binary Tree from Preorder and Postorder Traversal
-- [ ] 0897 Increasing Order Search Tree
-- [ ] 1022 Sum of Root To Leaf Binary Numbers
-- [ ] 1123 Lowest Common Ancestor of Deepest Leaves
-- [ ] 1382 Balance a Binary Search Tree
-- [ ] 0298 Binary Tree Longest Consecutive Sequence (P)
-- [ ] 1650 Lowest Common Ancestor of a Binary Tree III (P)
+- [x] 0863 All Nodes Distance K in Binary Tree *
+- [x] 0113 Path Sum II
+- [x] 0437 Path Sum III
+- [x] 0111 Minimum Depth of Binary Tree
+- [x] 0257 Binary Tree Paths
+- [x] 0116 Populating Next Right Pointers in Each Node
+- [x] 0450 Delete Node in a BST *
+- [x] 0662 Maximum Width of Binary Tree *
+- [x] 0987 Vertical Order Traversal of a Binary Tree *
+- [x] 0958 Check Completeness of a Binary Tree
+- [x] 0652 Find Duplicate Subtrees
+- [x] 0449 Serialize and Deserialize BST
+- [x] 0107 Binary Tree Level Order Traversal II
+- [x] 0109 Convert Sorted List to Binary Search Tree
+- [x] 0515 Find Largest Value in Each Tree Row
+- [x] 0687 Longest Univalue Path
+- [x] 0783 Minimum Distance Between BST Nodes
+- [x] 0889 Construct Binary Tree from Preorder and Postorder Traversal
+- [x] 0897 Increasing Order Search Tree
+- [x] 1022 Sum of Root To Leaf Binary Numbers
+- [x] 1123 Lowest Common Ancestor of Deepest Leaves
+- [x] 1382 Balance a Binary Search Tree
+- [x] 0298 Binary Tree Longest Consecutive Sequence (P)
+- [x] 1650 Lowest Common Ancestor of a Binary Tree III (P)
 
 ## Batch 5
 

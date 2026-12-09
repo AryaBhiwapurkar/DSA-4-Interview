@@ -90,5 +90,5 @@ pos = {9:0, 3:1, 15:2, 20:3, 7:4}
 
 ## Follow-ups
 - **Inorder + postorder:** [LC 0106 Construct Binary Tree from Inorder and Postorder Traversal](../0106-construct-binary-tree-from-inorder-and-postorder-traversal/)
-- **Preorder + postorder (ambiguous in general):** LC 0889 Construct Binary Tree from Preorder and Postorder Traversal (not added yet)
+- **Preorder + postorder (ambiguous in general):** [LC 0889 Construct Binary Tree from Preorder and Postorder Traversal](../0889-construct-binary-tree-from-preorder-and-postorder-traversal/)
 - **Single traversal with null markers is enough:** [LC 0297 Serialize and Deserialize Binary Tree](../0297-serialize-and-deserialize-binary-tree/)

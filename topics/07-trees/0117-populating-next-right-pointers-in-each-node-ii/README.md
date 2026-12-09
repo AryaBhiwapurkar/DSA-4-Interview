@@ -86,5 +86,5 @@ Level-size loop; set `node.next = q.front()` for all but the last node of each l
 - The dummy-node chain-building trick.
 
 ## Follow-ups
-- **Perfect binary tree:** simpler O(1) linking: LC 0116 Populating Next Right Pointers in Each Node (not added yet)
+- **Perfect binary tree:** simpler O(1) linking: [LC 0116 Populating Next Right Pointers in Each Node](../0116-populating-next-right-pointers-in-each-node/)
 - **Right side view:** the last node of each linked level: [LC 0199 Binary Tree Right Side View](../0199-binary-tree-right-side-view/)

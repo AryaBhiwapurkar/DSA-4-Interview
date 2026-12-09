@@ -82,6 +82,6 @@ Same idea iteratively; add the number when a leaf is popped.
 - Correct leaf vs null handling.
 
 ## Follow-ups
-- **List the paths as strings:** LC 0257 Binary Tree Paths (not added yet)
-- **Binary digits:** cur·2 + val: LC 1022 Sum of Root To Leaf Binary Numbers (not added yet)
+- **List the paths as strings:** [LC 0257 Binary Tree Paths](../0257-binary-tree-paths/)
+- **Binary digits:** cur·2 + val: [LC 1022 Sum of Root To Leaf Binary Numbers](../1022-sum-of-root-to-leaf-binary-numbers/)
 - **Target sum instead:** [LC 0112 Path Sum](../0112-path-sum/)

@@ -100,5 +100,5 @@ Example 1. A's private nodes a0 = 4, a1 = 1; B's private nodes b0 = 5, b1 = 6, b
 
 ## Follow-ups
 - **Turn it into cycle detection:** [LC 0142 Linked List Cycle II](../0142-linked-list-cycle-ii/)
-- **Same trick with parent pointers in a tree:** LC 1650 Lowest Common Ancestor of a Binary Tree III (not added yet)
+- **Same trick with parent pointers in a tree:** [LC 1650 Lowest Common Ancestor of a Binary Tree III](../../07-trees/1650-lowest-common-ancestor-of-a-binary-tree-iii/)
 - **Plain cycle detection:** [LC 0141 Linked List Cycle](../0141-linked-list-cycle/)

@@ -88,5 +88,5 @@ BFS/DFS to record each node's parent; walk up from p into a set; walk up from q 
 
 ## Follow-ups
 - **BST version:** [LC 0235 Lowest Common Ancestor of a Binary Search Tree](../0235-lowest-common-ancestor-of-a-binary-search-tree/)
-- **Nodes with parent pointers:** two-pointer walk like linked-list intersection: LC 1650 Lowest Common Ancestor of a Binary Tree III (not added yet)
-- **LCA of the deepest leaves:** return (depth, lca) pairs: LC 1123 Lowest Common Ancestor of Deepest Leaves (not added yet)
+- **Nodes with parent pointers:** two-pointer walk like linked-list intersection: [LC 1650 Lowest Common Ancestor of a Binary Tree III](../1650-lowest-common-ancestor-of-a-binary-tree-iii/)
+- **LCA of the deepest leaves:** return (depth, lca) pairs: [LC 1123 Lowest Common Ancestor of Deepest Leaves](../1123-lowest-common-ancestor-of-deepest-leaves/)

@@ -92,6 +92,6 @@ tokens `1,2,#,#,3,4,#,#,5,#,#`
 - Discuss trade-offs: preorder (recursive, compact) vs. BFS (iterative, LeetCode-style).
 
 ## Follow-ups
-- **BST only, more compact:** preorder without markers, use bounds to decode: LC 0449 Serialize and Deserialize BST (not added yet)
+- **BST only, more compact:** preorder without markers, use bounds to decode: [LC 0449 Serialize and Deserialize BST](../0449-serialize-and-deserialize-bst/)
 - **Rebuild from two traversals instead:** [LC 0105 Construct Binary Tree from Preorder and Inorder Traversal](../0105-construct-binary-tree-from-preorder-and-inorder-traversal/)
 - **Compare subtrees by serialization:** [LC 0572 Subtree of Another Tree](../0572-subtree-of-another-tree/)

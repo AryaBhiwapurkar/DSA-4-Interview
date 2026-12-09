@@ -84,4 +84,4 @@ pos = {9:0, 3:1, 15:2, 20:3, 7:4}
 
 ## Follow-ups
 - **Preorder + inorder:** [LC 0105 Construct Binary Tree from Preorder and Inorder Traversal](../0105-construct-binary-tree-from-preorder-and-inorder-traversal/)
-- **Preorder + postorder:** LC 0889 Construct Binary Tree from Preorder and Postorder Traversal (not added yet)
+- **Preorder + postorder:** [LC 0889 Construct Binary Tree from Preorder and Postorder Traversal](../0889-construct-binary-tree-from-preorder-and-postorder-traversal/)

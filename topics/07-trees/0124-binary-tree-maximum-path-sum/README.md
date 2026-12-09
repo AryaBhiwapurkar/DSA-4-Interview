@@ -85,5 +85,5 @@ For each node, compute the best downward gains of its children with a separate D
 
 ## Follow-ups
 - **Unweighted version (edges):** [LC 0543 Diameter of Binary Tree](../0543-diameter-of-binary-tree/)
-- **Longest path with equal values:** LC 0687 Longest Univalue Path (not added yet)
+- **Longest path with equal values:** [LC 0687 Longest Univalue Path](../0687-longest-univalue-path/)
 - **Root-to-leaf sums only:** [LC 0112 Path Sum](../0112-path-sum/)

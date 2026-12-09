@@ -89,5 +89,5 @@ A simple while loop.
 
 ## Follow-ups
 - **General binary tree (no ordering):** [LC 0236 Lowest Common Ancestor of a Binary Tree](../0236-lowest-common-ancestor-of-a-binary-tree/)
-- **Nodes have parent pointers:** like intersecting two linked lists: LC 1650 Lowest Common Ancestor of a Binary Tree III (not added yet)
+- **Nodes have parent pointers:** like intersecting two linked lists: [LC 1650 Lowest Common Ancestor of a Binary Tree III](../1650-lowest-common-ancestor-of-a-binary-tree-iii/)
 - **Many queries:** binary lifting / Euler tour + RMQ.

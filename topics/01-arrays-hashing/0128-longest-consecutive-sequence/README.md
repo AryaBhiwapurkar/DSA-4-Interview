@@ -106,4 +106,4 @@ Put everything in a set. For each value that has no predecessor, count up while 
 ## Follow-ups
 - **Return the sequence itself:** remember the start of the best run.
 - **Union-Find alternative:** union x with x+1 when both are present; answer = largest component. Same O(n·α(n)).
-- **Longest consecutive path in a binary tree:** LC 0298 Binary Tree Longest Consecutive Sequence (not added yet)
+- **Longest consecutive path in a binary tree:** [LC 0298 Binary Tree Longest Consecutive Sequence](../../07-trees/0298-binary-tree-longest-consecutive-sequence/)

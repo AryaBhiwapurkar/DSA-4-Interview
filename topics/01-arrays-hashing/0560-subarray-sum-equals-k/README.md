@@ -92,5 +92,5 @@ For every start, extend the end and keep a running sum. Correct, and the natural
 ## Follow-ups
 - **Divisible by k instead of equal:** [LC 0974 Subarray Sums Divisible by K](../0974-subarray-sums-divisible-by-k/)
 - **Longest instead of count (equal 0s and 1s):** [LC 0525 Contiguous Array](../0525-contiguous-array/)
-- **Same idea on tree paths:** LC 0437 Path Sum III (not added yet)
+- **Same idea on tree paths:** [LC 0437 Path Sum III](../../07-trees/0437-path-sum-iii/)
 - **All positive numbers, shortest window:** [LC 0209 Minimum Size Subarray Sum](../../03-sliding-window/0209-minimum-size-subarray-sum/)

@@ -161,6 +161,11 @@ func (h *IntHeap) Pop() any {
 | Both children | `for (auto c : {n->left, n->right})` | `for c in (n.left, n.right):` | `for _, c := range []*TreeNode{n.Left, n.Right}` |
 | Type alias | `using TreeNode = Node;` | `TreeNode = Node` | `type TreeNode = Node` |
 | "No bound yet" | `LLONG_MIN` / `LLONG_MAX` | `float("-inf")` / `float("inf")` | nil pointer bound (`*TreeNode`) |
+| Return two values from DFS | `pair<int, TreeNode*>` + `auto [h, n] = dfs(c);` | `return h, n` / `h, n = dfs(c)` | `func dfs(n *TreeNode) (int, *TreeNode)` |
+| Iterative inorder | push left spine on `stack`, pop, go right | same with a list as stack | same with a slice as stack |
+| Node with parent pointer | `Node *left = nullptr, *right = nullptr, *parent = nullptr;` | `self.parent: Optional["Node"] = None` | `Parent *Node` field |
+| Backtrack a path | `path.push_back(v); dfs(...); path.pop_back();` | `path.append(v); dfs(...); path.pop()` | `path = append(path, v); dfs(...); path = path[:len(path)-1]` |
+| Append a binary digit | `(cur << 1) \| bit` (parenthesise) | `cur << 1 \| bit` | `cur<<1 \| bit` |
 
 ## Sort with Comparator
 

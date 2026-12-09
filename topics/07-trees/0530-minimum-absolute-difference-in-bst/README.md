@@ -83,6 +83,6 @@ Inorder; keep the previous value; best = min(best, val - prev).
 - O(h) space with a running prev.
 
 ## Follow-ups
-- **Same problem, different number:** LC 0783 Minimum Distance Between BST Nodes (not added yet)
+- **Same problem, different number:** [LC 0783 Minimum Distance Between BST Nodes](../0783-minimum-distance-between-bst-nodes/)
 - **Not a BST:** sort all values first, O(n log n).
 - **Inorder template:** [LC 0230 Kth Smallest Element in a BST](../0230-kth-smallest-element-in-a-bst/)

@@ -9,8 +9,8 @@ Personal DSA interview revision repo. Each problem has an interview-style README
 | NeetCode 150 (NC150) | 150 | 150 |
 | LeetCode Top Interview 150 (TI150) | 150 | 150 |
 | In both lists | 77 | 77 |
-| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 66 |
-| **Unique total** | **408** | **289** |
+| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 90 |
+| **Unique total** | **408** | **313** |
 
 Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.md)
 
@@ -24,7 +24,7 @@ Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.
 | [04. Stack](topics/04-stack/) | 9 | 9 | 12 | 12 |
 | [05. Binary Search](topics/05-binary-search/) | 11 | 11 | 12 | 12 |
 | [06. Linked List](topics/06-linked-list/) | 16 | 16 | 10 | 10 |
-| [07. Trees](topics/07-trees/) | 29 | 29 | 24 | 0 |
+| [07. Trees](topics/07-trees/) | 29 | 29 | 24 | 24 |
 | [08. Tries](topics/08-tries/) | 3 | 3 | 3 | 0 |
 | [09. Heap / Priority Queue](topics/09-heap-priority-queue/) | 9 | 9 | 10 | 0 |
 | [10. Backtracking](topics/10-backtracking/) | 11 | 11 | 8 | 0 |
@@ -294,34 +294,34 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0124 | [Binary Tree Maximum Path Sum](topics/07-trees/0124-binary-tree-maximum-path-sum/) | Hard | DFS gain, update global | NC150, TI150 | ✅ |
 | 0297 | [Serialize and Deserialize Binary Tree](topics/07-trees/0297-serialize-and-deserialize-binary-tree/) | Hard | Preorder with null markers | NC150 | ✅ |
 
-**Wave 2 extras:** 0/24 done
+**Wave 2 extras:** 24/24 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0111 | Minimum Depth of Binary Tree | Easy | BFS to first leaf | Extra | ⬜ |
-| 0257 | Binary Tree Paths | Easy | DFS building paths | Extra | ⬜ |
-| 0783 | Minimum Distance Between BST Nodes | Easy | Inorder, adjacent difference | Extra | ⬜ |
-| 0897 | Increasing Order Search Tree | Easy | Inorder relink | Extra | ⬜ |
-| 1022 | Sum of Root To Leaf Binary Numbers | Easy | DFS carrying value | Extra | ⬜ |
-| 0107 | Binary Tree Level Order Traversal II | Medium | BFS, reverse levels | Extra | ⬜ |
-| 0109 | Convert Sorted List to Binary Search Tree | Medium | Inorder simulation / middle split | Extra | ⬜ |
-| 0113 | Path Sum II | Medium | DFS with path backtracking | Extra | ⬜ |
-| 0116 | Populating Next Right Pointers in Each Node | Medium | Level links using next pointers | Extra | ⬜ |
-| 0298 | Binary Tree Longest Consecutive Sequence | Medium | DFS carrying run length | Extra | ⬜ |
-| 0437 | Path Sum III | Medium | Prefix sums on root paths | Extra | ⬜ |
-| 0449 | Serialize and Deserialize BST | Medium | Preorder + bounds | Extra | ⬜ |
-| 0450 | Delete Node in a BST | Medium | BST delete with successor | Extra | ⬜ |
-| 0515 | Find Largest Value in Each Tree Row | Medium | BFS level max | Extra | ⬜ |
-| 0652 | Find Duplicate Subtrees | Medium | Subtree serialization + map | Extra | ⬜ |
-| 0662 | Maximum Width of Binary Tree | Medium | BFS with position indices | Extra | ⬜ |
-| 0687 | Longest Univalue Path | Medium | Post-order arm lengths | Extra | ⬜ |
-| 0863 | All Nodes Distance K in Binary Tree | Medium | Parent map + BFS | Extra | ⬜ |
-| 0889 | Construct Binary Tree from Preorder and Postorder Traversal | Medium | Recursive split by root's left child | Extra | ⬜ |
-| 0958 | Check Completeness of a Binary Tree | Medium | BFS, no node after a gap | Extra | ⬜ |
-| 1123 | Lowest Common Ancestor of Deepest Leaves | Medium | Post-order (depth, node) | Extra | ⬜ |
-| 1382 | Balance a Binary Search Tree | Medium | Inorder to array, rebuild | Extra | ⬜ |
-| 1650 | Lowest Common Ancestor of a Binary Tree III | Medium | Parent pointers, two-pointer switch | Extra | ⬜ |
-| 0987 | Vertical Order Traversal of a Binary Tree | Hard | DFS with (col, row, val) sort | Extra | ⬜ |
+| 0111 | [Minimum Depth of Binary Tree](topics/07-trees/0111-minimum-depth-of-binary-tree/) | Easy | BFS to first leaf | Extra | ✅ |
+| 0257 | [Binary Tree Paths](topics/07-trees/0257-binary-tree-paths/) | Easy | DFS building paths | Extra | ✅ |
+| 0783 | [Minimum Distance Between BST Nodes](topics/07-trees/0783-minimum-distance-between-bst-nodes/) | Easy | Inorder, adjacent difference | Extra | ✅ |
+| 0897 | [Increasing Order Search Tree](topics/07-trees/0897-increasing-order-search-tree/) | Easy | Inorder relink | Extra | ✅ |
+| 1022 | [Sum of Root To Leaf Binary Numbers](topics/07-trees/1022-sum-of-root-to-leaf-binary-numbers/) | Easy | DFS carrying value | Extra | ✅ |
+| 0107 | [Binary Tree Level Order Traversal II](topics/07-trees/0107-binary-tree-level-order-traversal-ii/) | Medium | BFS, reverse levels | Extra | ✅ |
+| 0109 | [Convert Sorted List to Binary Search Tree](topics/07-trees/0109-convert-sorted-list-to-binary-search-tree/) | Medium | Inorder simulation / middle split | Extra | ✅ |
+| 0113 | [Path Sum II](topics/07-trees/0113-path-sum-ii/) | Medium | DFS with path backtracking | Extra | ✅ |
+| 0116 | [Populating Next Right Pointers in Each Node](topics/07-trees/0116-populating-next-right-pointers-in-each-node/) | Medium | Level links using next pointers | Extra | ✅ |
+| 0298 | [Binary Tree Longest Consecutive Sequence](topics/07-trees/0298-binary-tree-longest-consecutive-sequence/) | Medium | DFS carrying run length | Extra | ✅ |
+| 0437 | [Path Sum III](topics/07-trees/0437-path-sum-iii/) | Medium | Prefix sums on root paths | Extra | ✅ |
+| 0449 | [Serialize and Deserialize BST](topics/07-trees/0449-serialize-and-deserialize-bst/) | Medium | Preorder + bounds | Extra | ✅ |
+| 0450 | [Delete Node in a BST](topics/07-trees/0450-delete-node-in-a-bst/) | Medium | BST delete with successor | Extra | ✅ |
+| 0515 | [Find Largest Value in Each Tree Row](topics/07-trees/0515-find-largest-value-in-each-tree-row/) | Medium | BFS level max | Extra | ✅ |
+| 0652 | [Find Duplicate Subtrees](topics/07-trees/0652-find-duplicate-subtrees/) | Medium | Subtree serialization + map | Extra | ✅ |
+| 0662 | [Maximum Width of Binary Tree](topics/07-trees/0662-maximum-width-of-binary-tree/) | Medium | BFS with position indices | Extra | ✅ |
+| 0687 | [Longest Univalue Path](topics/07-trees/0687-longest-univalue-path/) | Medium | Post-order arm lengths | Extra | ✅ |
+| 0863 | [All Nodes Distance K in Binary Tree](topics/07-trees/0863-all-nodes-distance-k-in-binary-tree/) | Medium | Parent map + BFS | Extra | ✅ |
+| 0889 | [Construct Binary Tree from Preorder and Postorder Traversal](topics/07-trees/0889-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium | Recursive split by root's left child | Extra | ✅ |
+| 0958 | [Check Completeness of a Binary Tree](topics/07-trees/0958-check-completeness-of-a-binary-tree/) | Medium | BFS, no node after a gap | Extra | ✅ |
+| 1123 | [Lowest Common Ancestor of Deepest Leaves](topics/07-trees/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium | Post-order (depth, node) | Extra | ✅ |
+| 1382 | [Balance a Binary Search Tree](topics/07-trees/1382-balance-a-binary-search-tree/) | Medium | Inorder to array, rebuild | Extra | ✅ |
+| 1650 | [Lowest Common Ancestor of a Binary Tree III](topics/07-trees/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium | Parent pointers, two-pointer switch | Extra | ✅ |
+| 0987 | [Vertical Order Traversal of a Binary Tree](topics/07-trees/0987-vertical-order-traversal-of-a-binary-tree/) | Hard | DFS with (col, row, val) sort | Extra | ✅ |
 
 ## 08. Tries
 

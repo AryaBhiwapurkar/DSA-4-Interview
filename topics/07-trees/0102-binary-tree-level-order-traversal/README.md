@@ -87,7 +87,7 @@ Preorder DFS passing depth; append to `res[depth]` (create it when depth == len(
 - Mention the DFS-with-depth alternative.
 
 ## Follow-ups
-- **Bottom-up order:** reverse the result: LC 0107 Binary Tree Level Order Traversal II (not added yet)
+- **Bottom-up order:** reverse the result: [LC 0107 Binary Tree Level Order Traversal II](../0107-binary-tree-level-order-traversal-ii/)
 - **Zigzag:** [LC 0103 Binary Tree Zigzag Level Order Traversal](../0103-binary-tree-zigzag-level-order-traversal/)
 - **Last node per level:** [LC 0199 Binary Tree Right Side View](../0199-binary-tree-right-side-view/)
 - **Average per level:** [LC 0637 Average of Levels in Binary Tree](../0637-average-of-levels-in-binary-tree/)
