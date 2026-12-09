@@ -99,6 +99,6 @@ Keep a decreasing stack of indices; when a taller bar arrives, pop and fill the 
 - Bonus: mention the stack approach.
 
 ## Follow-ups
-- **2-D elevation map:** min-heap from the border inward: LC 0407 Trapping Rain Water II (not added yet)
+- **2-D elevation map:** min-heap from the border inward: [LC 0407 Trapping Rain Water II](../../09-heap-priority-queue/0407-trapping-rain-water-ii/)
 - **Only two walls count, no bars in between:** [LC 0011 Container With Most Water](../0011-container-with-most-water/)
 - **Same prefix/suffix idea with products:** [LC 0238 Product of Array Except Self](../../01-arrays-hashing/0238-product-of-array-except-self/)

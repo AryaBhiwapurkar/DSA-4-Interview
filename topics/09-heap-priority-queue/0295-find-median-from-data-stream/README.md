@@ -81,6 +81,6 @@ adds -1, -2, -3
 - Follow-up answers: values in [0, 100] → counting array with a running count, O(100) median; 99% in range → counts for the range plus small heaps / lists for outliers.
 
 ## Follow-ups
-- **Median of a sliding window:** two heaps with lazy deletion, or a balanced BST: LC 0480 Sliding Window Median (not added yet)
+- **Median of a sliding window:** two heaps with lazy deletion, or a balanced BST: [LC 0480 Sliding Window Median](../0480-sliding-window-median/)
 - **k-th largest instead:** [LC 0703 Kth Largest Element in a Stream](../0703-kth-largest-element-in-a-stream/)
 - **Median of two sorted arrays:** [LC 0004 Median of Two Sorted Arrays](../../05-binary-search/0004-median-of-two-sorted-arrays/)

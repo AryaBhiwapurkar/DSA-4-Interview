@@ -96,4 +96,4 @@ One row, seeded with row[0] = 1, and a single uniform update for every cell.
 ## Follow-ups
 - **No obstacles, closed form:** [LC 0062 Unique Paths](../0062-unique-paths/)
 - **Minimise the sum along the path:** [LC 0064 Minimum Path Sum](../0064-minimum-path-sum/)
-- **Visit every empty cell exactly once:** LC 0980 Unique Paths III (not added yet). Backtracking.
+- **Visit every empty cell exactly once:** [LC 0980 Unique Paths III](../../10-backtracking/0980-unique-paths-iii/). Backtracking.

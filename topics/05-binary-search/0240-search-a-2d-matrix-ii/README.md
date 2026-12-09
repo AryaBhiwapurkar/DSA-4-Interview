@@ -97,5 +97,5 @@ target = 20.
 
 ## Follow-ups
 - **Rows chain into each other:** [LC 0074 Search a 2D Matrix](../0074-search-a-2d-matrix/)
-- **k-th smallest in this kind of matrix:** binary search on value plus a staircase count: LC 0378 Kth Smallest Element in a Sorted Matrix (not added yet)
+- **k-th smallest in this kind of matrix:** binary search on value plus a staircase count: [LC 0378 Kth Smallest Element in a Sorted Matrix](../../09-heap-priority-queue/0378-kth-smallest-element-in-a-sorted-matrix/)
 - **Count cells below a value with the same walk:** LC 1351 Count Negative Numbers in a Sorted Matrix (not added yet)

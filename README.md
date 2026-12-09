@@ -9,8 +9,8 @@ Personal DSA interview revision repo. Each problem has an interview-style README
 | NeetCode 150 (NC150) | 150 | 150 |
 | LeetCode Top Interview 150 (TI150) | 150 | 150 |
 | In both lists | 77 | 77 |
-| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 90 |
-| **Unique total** | **408** | **313** |
+| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 111 |
+| **Unique total** | **408** | **334** |
 
 Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.md)
 
@@ -25,9 +25,9 @@ Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.
 | [05. Binary Search](topics/05-binary-search/) | 11 | 11 | 12 | 12 |
 | [06. Linked List](topics/06-linked-list/) | 16 | 16 | 10 | 10 |
 | [07. Trees](topics/07-trees/) | 29 | 29 | 24 | 24 |
-| [08. Tries](topics/08-tries/) | 3 | 3 | 3 | 0 |
-| [09. Heap / Priority Queue](topics/09-heap-priority-queue/) | 9 | 9 | 10 | 0 |
-| [10. Backtracking](topics/10-backtracking/) | 11 | 11 | 8 | 0 |
+| [08. Tries](topics/08-tries/) | 3 | 3 | 3 | 3 |
+| [09. Heap / Priority Queue](topics/09-heap-priority-queue/) | 9 | 9 | 10 | 10 |
+| [10. Backtracking](topics/10-backtracking/) | 11 | 11 | 8 | 8 |
 | [11. Graphs](topics/11-graphs/) | 16 | 16 | 13 | 0 |
 | [12. Advanced Graphs](topics/12-advanced-graphs/) | 6 | 6 | 4 | 0 |
 | [13. 1-D Dynamic Programming](topics/13-1d-dp/) | 12 | 12 | 11 | 0 |
@@ -333,13 +333,13 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0211 | [Design Add and Search Words Data Structure](topics/08-tries/0211-design-add-and-search-words-data-structure/) | Medium | Trie + DFS on wildcard | NC150, TI150 | ✅ |
 | 0212 | [Word Search II](topics/08-tries/0212-word-search-ii/) | Hard | Trie + grid backtracking | NC150, TI150 | ✅ |
 
-**Wave 2 extras:** 0/3 done
+**Wave 2 extras:** 3/3 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0421 | Maximum XOR of Two Numbers in an Array | Medium | Binary trie, greedy opposite bit | Extra | ⬜ |
-| 0648 | Replace Words | Medium | Trie of roots, shortest prefix | Extra | ⬜ |
-| 1268 | Search Suggestions System | Medium | Trie / sort + binary search | Extra | ⬜ |
+| 0421 | [Maximum XOR of Two Numbers in an Array](topics/08-tries/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium | Binary trie, greedy opposite bit | Extra | ✅ |
+| 0648 | [Replace Words](topics/08-tries/0648-replace-words/) | Medium | Trie of roots, shortest prefix | Extra | ✅ |
+| 1268 | [Search Suggestions System](topics/08-tries/1268-search-suggestions-system/) | Medium | Trie / sort + binary search | Extra | ✅ |
 
 ## 09. Heap / Priority Queue
 
@@ -357,20 +357,20 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0295 | [Find Median from Data Stream](topics/09-heap-priority-queue/0295-find-median-from-data-stream/) | Hard | Two heaps | NC150, TI150 | ✅ |
 | 0502 | [IPO](topics/09-heap-priority-queue/0502-ipo/) | Hard | Sort by capital + max-heap | TI150 | ✅ |
 
-**Wave 2 extras:** 0/10 done
+**Wave 2 extras:** 10/10 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0378 | Kth Smallest Element in a Sorted Matrix | Medium | Min-heap of rows / binary search on value | Extra | ⬜ |
-| 0658 | Find K Closest Elements | Medium | Binary search window / heap | Extra | ⬜ |
-| 0692 | Top K Frequent Words | Medium | Count + heap with custom order | Extra | ⬜ |
-| 0767 | Reorganize String | Medium | Max-heap, place most frequent | Extra | ⬜ |
-| 1834 | Single-Threaded CPU | Medium | Sort by time + min-heap | Extra | ⬜ |
-| 0358 | Rearrange String k Distance Apart | Hard | Max-heap + cooldown queue | Extra | ⬜ |
-| 0407 | Trapping Rain Water II | Hard | Min-heap from the border (Dijkstra-like) | Extra | ⬜ |
-| 0480 | Sliding Window Median | Hard | Two heaps + lazy deletion | Extra | ⬜ |
-| 0632 | Smallest Range Covering Elements from K Lists | Hard | K-way merge heap + running max | Extra | ⬜ |
-| 0857 | Minimum Cost to Hire K Workers | Hard | Sort by ratio + max-heap of quality | Extra | ⬜ |
+| 0378 | [Kth Smallest Element in a Sorted Matrix](topics/09-heap-priority-queue/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium | Min-heap of rows / binary search on value | Extra | ✅ |
+| 0658 | [Find K Closest Elements](topics/09-heap-priority-queue/0658-find-k-closest-elements/) | Medium | Binary search window / heap | Extra | ✅ |
+| 0692 | [Top K Frequent Words](topics/09-heap-priority-queue/0692-top-k-frequent-words/) | Medium | Count + heap with custom order | Extra | ✅ |
+| 0767 | [Reorganize String](topics/09-heap-priority-queue/0767-reorganize-string/) | Medium | Max-heap, place most frequent | Extra | ✅ |
+| 1834 | [Single-Threaded CPU](topics/09-heap-priority-queue/1834-single-threaded-cpu/) | Medium | Sort by time + min-heap | Extra | ✅ |
+| 0358 | [Rearrange String k Distance Apart](topics/09-heap-priority-queue/0358-rearrange-string-k-distance-apart/) | Hard | Max-heap + cooldown queue | Extra | ✅ |
+| 0407 | [Trapping Rain Water II](topics/09-heap-priority-queue/0407-trapping-rain-water-ii/) | Hard | Min-heap from the border (Dijkstra-like) | Extra | ✅ |
+| 0480 | [Sliding Window Median](topics/09-heap-priority-queue/0480-sliding-window-median/) | Hard | Two heaps + lazy deletion | Extra | ✅ |
+| 0632 | [Smallest Range Covering Elements from K Lists](topics/09-heap-priority-queue/0632-smallest-range-covering-elements-from-k-lists/) | Hard | K-way merge heap + running max | Extra | ✅ |
+| 0857 | [Minimum Cost to Hire K Workers](topics/09-heap-priority-queue/0857-minimum-cost-to-hire-k-workers/) | Hard | Sort by ratio + max-heap of quality | Extra | ✅ |
 
 ## 10. Backtracking
 
@@ -390,18 +390,18 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0051 | [N-Queens](topics/10-backtracking/0051-n-queens/) | Hard | Backtrack with col/diag sets | NC150 | ✅ |
 | 0052 | [N-Queens II](topics/10-backtracking/0052-n-queens-ii/) | Hard | Backtrack with col/diag sets (count) | TI150 | ✅ |
 
-**Wave 2 extras:** 0/8 done
+**Wave 2 extras:** 8/8 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0047 | Permutations II | Medium | Backtracking, skip equal siblings | Extra | ⬜ |
-| 0093 | Restore IP Addresses | Medium | Backtracking over 4 segments | Extra | ⬜ |
-| 0216 | Combination Sum III | Medium | Backtracking with count and sum | Extra | ⬜ |
-| 0291 | Word Pattern II | Medium | Backtracking with bijection maps | Extra | ⬜ |
-| 0698 | Partition to K Equal Sum Subsets | Medium | Backtracking buckets / bitmask DP | Extra | ⬜ |
-| 0037 | Sudoku Solver | Hard | Backtracking with row/col/box sets | Extra | ⬜ |
-| 0301 | Remove Invalid Parentheses | Hard | BFS by removals / DFS with counts | Extra | ⬜ |
-| 0980 | Unique Paths III | Hard | DFS covering every cell | Extra | ⬜ |
+| 0047 | [Permutations II](topics/10-backtracking/0047-permutations-ii/) | Medium | Backtracking, skip equal siblings | Extra | ✅ |
+| 0093 | [Restore IP Addresses](topics/10-backtracking/0093-restore-ip-addresses/) | Medium | Backtracking over 4 segments | Extra | ✅ |
+| 0216 | [Combination Sum III](topics/10-backtracking/0216-combination-sum-iii/) | Medium | Backtracking with count and sum | Extra | ✅ |
+| 0291 | [Word Pattern II](topics/10-backtracking/0291-word-pattern-ii/) | Medium | Backtracking with bijection maps | Extra | ✅ |
+| 0698 | [Partition to K Equal Sum Subsets](topics/10-backtracking/0698-partition-to-k-equal-sum-subsets/) | Medium | Backtracking buckets / bitmask DP | Extra | ✅ |
+| 0037 | [Sudoku Solver](topics/10-backtracking/0037-sudoku-solver/) | Hard | Backtracking with row/col/box sets | Extra | ✅ |
+| 0301 | [Remove Invalid Parentheses](topics/10-backtracking/0301-remove-invalid-parentheses/) | Hard | BFS by removals / DFS with counts | Extra | ✅ |
+| 0980 | [Unique Paths III](topics/10-backtracking/0980-unique-paths-iii/) | Hard | DFS covering every cell | Extra | ✅ |
 
 ## 11. Graphs
 

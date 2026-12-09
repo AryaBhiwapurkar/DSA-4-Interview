@@ -87,4 +87,4 @@ Sort all points by x² + y², take the first k.
 ## Follow-ups
 - **Quickselect on distances:** partition until the first k are the closest, O(n) average.
 - **k-th largest number:** [LC 0215 Kth Largest Element in an Array](../0215-kth-largest-element-in-an-array/)
-- **Closest to a value in a sorted array:** binary search + window: LC 0658 Find K Closest Elements (not added yet)
+- **Closest to a value in a sorted array:** binary search + window: [LC 0658 Find K Closest Elements](../0658-find-k-closest-elements/)

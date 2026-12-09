@@ -95,7 +95,7 @@ Generate, sort, find the current one, return the next. Only worth mentioning to 
 - Duplicates and the wrap-around case handled.
 
 ## Follow-ups
-- **All permutations:** [LC 0046 Permutations](../../10-backtracking/0046-permutations/), LC 0047 Permutations II (not added yet)
+- **All permutations:** [LC 0046 Permutations](../../10-backtracking/0046-permutations/), [LC 0047 Permutations II](../../10-backtracking/0047-permutations-ii/)
 - **k-th permutation directly:** LC 0060 Permutation Sequence (not added yet). Factorial number system.
 - **Next larger number with the same digits:** LC 0556 Next Greater Element III (not added yet). This algorithm on digits, plus an overflow check.
 - **Previous permutation:** mirror every comparison.

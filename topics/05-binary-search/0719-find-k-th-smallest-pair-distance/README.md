@@ -95,6 +95,6 @@ W = max − min ≤ 10⁶, so about 20 counting passes.
 - The argument that the answer is a real distance.
 
 ## Follow-ups
-- **Same idea on a sorted matrix:** LC 0378 Kth Smallest Element in a Sorted Matrix (not added yet)
+- **Same idea on a sorted matrix:** [LC 0378 Kth Smallest Element in a Sorted Matrix](../../09-heap-priority-queue/0378-kth-smallest-element-in-a-sorted-matrix/)
 - **Same idea on a multiplication table:** LC 0668 Kth Smallest Number in Multiplication Table (not added yet)
 - **Binary search on the answer with a greedy check:** [LC 0410 Split Array Largest Sum](../0410-split-array-largest-sum/)

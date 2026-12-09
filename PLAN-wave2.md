@@ -1,6 +1,6 @@
 # Wave 2 Plan: Interview Problems Beyond NC150 / TI150
 
-Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-4 done (2026-12-09).
+Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-5 done (2026-12-09).
 
 ## Decisions
 - One list: the old Tier 1 and Tier 2 are merged. Rare and near-duplicate problems (old Tier 3) are **left out** and stay as "(not added yet)" mentions.
@@ -18,7 +18,7 @@ Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batch
 | 2 ✅ | 03 Sliding Window, 04 Stack | 21 |
 | 3 ✅ | 05 Binary Search, 06 Linked List | 22 |
 | 4 ✅ | 07 Trees | 24 |
-| 5 | 08 Tries, 09 Heap, 10 Backtracking | 21 |
+| 5 ✅ | 08 Tries, 09 Heap, 10 Backtracking | 21 |
 | 6 | 11 Graphs, 12 Advanced Graphs | 17 |
 | 7 | 13 1-D DP, 14 2-D DP | 24 |
 | 8 | 15 Greedy, 16 Intervals, 17 Math & Geometry, 18 Bit Manipulation | 22 |
@@ -144,31 +144,31 @@ Each batch gets one commit per topic, then one "index, cheatsheets, backfill" co
 ## Batch 5
 
 ### 08 Tries (3)
-- [ ] 1268 Search Suggestions System
-- [ ] 0421 Maximum XOR of Two Numbers in an Array *
-- [ ] 0648 Replace Words *
+- [x] 1268 Search Suggestions System
+- [x] 0421 Maximum XOR of Two Numbers in an Array *
+- [x] 0648 Replace Words *
 
 ### 09 Heap / Priority Queue (10)
-- [ ] 0767 Reorganize String
-- [ ] 0658 Find K Closest Elements
-- [ ] 0378 Kth Smallest Element in a Sorted Matrix
-- [ ] 0480 Sliding Window Median
-- [ ] 1834 Single-Threaded CPU
-- [ ] 0632 Smallest Range Covering Elements from K Lists *
-- [ ] 0692 Top K Frequent Words
-- [ ] 0407 Trapping Rain Water II
-- [ ] 0857 Minimum Cost to Hire K Workers
-- [ ] 0358 Rearrange String k Distance Apart (P)
+- [x] 0767 Reorganize String
+- [x] 0658 Find K Closest Elements
+- [x] 0378 Kth Smallest Element in a Sorted Matrix
+- [x] 0480 Sliding Window Median
+- [x] 1834 Single-Threaded CPU
+- [x] 0632 Smallest Range Covering Elements from K Lists *
+- [x] 0692 Top K Frequent Words
+- [x] 0407 Trapping Rain Water II
+- [x] 0857 Minimum Cost to Hire K Workers
+- [x] 0358 Rearrange String k Distance Apart (P)
 
 ### 10 Backtracking (8)
-- [ ] 0047 Permutations II
-- [ ] 0216 Combination Sum III
-- [ ] 0037 Sudoku Solver
-- [ ] 0093 Restore IP Addresses
-- [ ] 0301 Remove Invalid Parentheses
-- [ ] 0698 Partition to K Equal Sum Subsets
-- [ ] 0980 Unique Paths III
-- [ ] 0291 Word Pattern II (P)
+- [x] 0047 Permutations II
+- [x] 0216 Combination Sum III
+- [x] 0037 Sudoku Solver
+- [x] 0093 Restore IP Addresses
+- [x] 0301 Remove Invalid Parentheses
+- [x] 0698 Partition to K Equal Sum Subsets
+- [x] 0980 Unique Paths III
+- [x] 0291 Word Pattern II (P)
 
 ## Batch 6
 

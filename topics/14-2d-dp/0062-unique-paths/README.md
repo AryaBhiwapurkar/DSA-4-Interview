@@ -101,4 +101,4 @@ Row 3, c = 2: old row[2] = 3 (above) + new row[1] = 3 (left) = 6.
 - **Obstacles in the grid:** [LC 0063 Unique Paths II](../0063-unique-paths-ii/)
 - **Minimise a cost instead of counting:** [LC 0064 Minimum Path Sum](../0064-minimum-path-sum/)
 - **One dimension instead of two:** [LC 0070 Climbing Stairs](../../13-1d-dp/0070-climbing-stairs/)
-- **Must visit every empty cell:** LC 0980 Unique Paths III (not added yet). Backtracking, not DP.
+- **Must visit every empty cell:** [LC 0980 Unique Paths III](../../10-backtracking/0980-unique-paths-iii/). Backtracking, not DP.

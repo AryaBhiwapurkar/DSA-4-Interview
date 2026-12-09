@@ -90,6 +90,6 @@ Each time unit: run the most frequent available task (pop the heap, decrement, p
 - Complexity in terms of T and the 26-letter alphabet.
 
 ## Follow-ups
-- **Output an actual arrangement with k distance:** heap + queue: LC 0358 Rearrange String k Distance Apart (not added yet)
-- **No two adjacent equal (n = 1), return the string:** LC 0767 Reorganize String (not added yet)
+- **Output an actual arrangement with k distance:** heap + queue: [LC 0358 Rearrange String k Distance Apart](../0358-rearrange-string-k-distance-apart/)
+- **No two adjacent equal (n = 1), return the string:** [LC 0767 Reorganize String](../0767-reorganize-string/)
 - **Tasks in fixed order:** a hashmap of next allowed time.

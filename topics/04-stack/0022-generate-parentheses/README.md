@@ -97,6 +97,6 @@ n = 2
 
 ## Follow-ups
 - **Check one string:** [LC 0020 Valid Parentheses](../0020-valid-parentheses/)
-- **Remove the fewest chars to make valid, all results:** BFS/backtracking: LC 0301 Remove Invalid Parentheses (not added yet)
+- **Remove the fewest chars to make valid, all results:** BFS/backtracking: [LC 0301 Remove Invalid Parentheses](../../10-backtracking/0301-remove-invalid-parentheses/)
 - **Count only (not list):** the nth Catalan number, C(2n, n)/(n+1), or DP.
 - **Multiple bracket types:** add a stack of open types to the state.

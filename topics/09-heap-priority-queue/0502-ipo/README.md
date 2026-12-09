@@ -86,5 +86,5 @@ Each round, scan all unused projects for the best affordable profit.
 
 ## Follow-ups
 - **Deadline scheduling with a heap:** LC 0630 Course Schedule III (not added yet)
-- **Process jobs by arrival with a heap:** LC 1834 Single-Threaded CPU (not added yet)
-- **Pick k items minimizing a ratio-based cost:** LC 0857 Minimum Cost to Hire K Workers (not added yet)
+- **Process jobs by arrival with a heap:** [LC 1834 Single-Threaded CPU](../1834-single-threaded-cpu/)
+- **Pick k items minimizing a ratio-based cost:** [LC 0857 Minimum Cost to Hire K Workers](../0857-minimum-cost-to-hire-k-workers/)

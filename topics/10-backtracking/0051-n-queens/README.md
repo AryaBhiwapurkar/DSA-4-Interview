@@ -98,5 +98,5 @@ The search continues and finds the mirror [2,0,3,1].
 
 ## Follow-ups
 - **Count only:** [LC 0052 N-Queens II](../0052-n-queens-ii/), a bitmask version is the fastest.
-- **Constraint-satisfaction on a grid:** LC 0037 Sudoku Solver (not added yet)
+- **Constraint-satisfaction on a grid:** [LC 0037 Sudoku Solver](../0037-sudoku-solver/)
 - **Validate an existing placement:** like [LC 0036 Valid Sudoku](../../01-arrays-hashing/0036-valid-sudoku/), sets per row/col/diagonal.

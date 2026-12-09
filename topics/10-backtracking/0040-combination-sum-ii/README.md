@@ -97,4 +97,4 @@ Sorted `[1,1,2,5,6,7,10]`, target 8
 ## Follow-ups
 - **Reuse allowed, distinct input:** [LC 0039 Combination Sum](../0039-combination-sum/)
 - **All unique subsets, no target:** [LC 0090 Subsets II](../0090-subsets-ii/)
-- **Unique permutations with duplicates:** LC 0047 Permutations II (not added yet)
+- **Unique permutations with duplicates:** [LC 0047 Permutations II](../0047-permutations-ii/)

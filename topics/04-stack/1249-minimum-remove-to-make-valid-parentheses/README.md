@@ -95,5 +95,5 @@ Result **"lee(t(c)o)de"**.
 
 ## Follow-ups
 - **Count additions instead of removals:** [LC 0921 Minimum Add to Make Parentheses Valid](../0921-minimum-add-to-make-parentheses-valid/)
-- **All minimal results, not just one:** LC 0301 Remove Invalid Parentheses (not added yet). BFS or DFS over removals.
+- **All minimal results, not just one:** [LC 0301 Remove Invalid Parentheses](../../10-backtracking/0301-remove-invalid-parentheses/). BFS or DFS over removals.
 - **Longest valid substring:** [LC 0032 Longest Valid Parentheses](../0032-longest-valid-parentheses/)

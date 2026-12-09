@@ -83,6 +83,9 @@ C++17 (`#include <bits/stdc++.h>`), Python 3.10+, Go (stdlib only).
 | Min-heap of fixed arrays | `priority_queue<array<int,3>, vector<array<int,3>>, greater<>> pq;` | push `(t, r, c)` tuples | struct `{t, r, c int}` + `Less` on `t` |
 | Two heaps (median) | `priority_queue<int>` + `greater<int>` version | `low` stores negatives, `high` plain | one min-heap type, negate values for the max side |
 | Pop min and push in one step | `pq.pop(); pq.push(x);` | `heapq.heapreplace(h, x)` | `(*h)[0] = x; heap.Fix(h, 0)` |
+| Custom order on objects (Python) | comparator lambda | class with `def __lt__(self, o): ...` (heapq uses `<`) | `Less` method |
+| Max-heap keeping a smaller tie first | `pq.push({cnt, -ch})` | `heappush(h, (-cnt, ch))` | `Less`: count desc, then char asc |
+| Lazy deletion | `unordered_map<int,int> delayed;` pop while `delayed[top] > 0` | `defaultdict(int)`, same loop | `map[int]int`, same loop |
 | Heap of pointers (min by field) | `auto cmp = [](Node* a, Node* b){ return a->val > b->val; };` | `(node.val, i, node)`: unique `i` so nodes are never compared | `type nodeHeap []*Node` with `Less: h[i].Val < h[j].Val` |
 
 C++ comparator is "inverted": returning `a > b` gives a **min**-heap.
@@ -179,6 +182,7 @@ func (h *IntHeap) Pop() any {
 | Binary search | `lower_bound(a.begin(), a.end(), x) - a.begin()` | `bisect.bisect_left(a, x)` | `sort.SearchInts(a, x)` |
 | First > x (upper bound) | `upper_bound(a.begin(), a.end(), x)` | `bisect.bisect_right(a, x)` | `sort.SearchInts(a, x+1)` (ints) |
 | Search a sub-range | `lower_bound(a.begin()+lo, a.end(), x)` | `bisect_left(a, x, lo)` | `lo + sort.SearchInts(a[lo:], x)` |
+| Insert keeping sorted | `v.insert(upper_bound(v.begin(), v.end(), x), x);` (O(n) shift) | `bisect.insort(v, x)` | `i := sort.SearchInts(v, x); v = slices.Insert(v, i, x)` |
 | First index where pred is true | `partition_point(b, e, notPred)` or hand-written | `bisect_left(range(n), True, key=pred)` (3.10+) | `sort.Search(n, pred)` |
 | Both bounds at once | `auto [lo, hi] = equal_range(b, e, x);` | `bisect_left`, `bisect_right` | `sort.SearchInts(a, x)`, `sort.SearchInts(a, x+1)` |
 | Found + index | `binary_search(b, e, x)` (bool only) | `i < len(a) and a[i] == x` | `i, ok := slices.BinarySearch(a, x)` |

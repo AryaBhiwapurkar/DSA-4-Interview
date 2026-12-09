@@ -89,5 +89,5 @@ Loop over candidates ≥ start, but stop early once there aren't enough numbers 
 
 ## Follow-ups
 - **All sizes at once:** [LC 0078 Subsets](../0078-subsets/)
-- **k numbers from 1-9 summing to n:** LC 0216 Combination Sum III (not added yet)
+- **k numbers from 1-9 summing to n:** [LC 0216 Combination Sum III](../0216-combination-sum-iii/)
 - **Lexicographic next combination iteratively:** Gosper's hack on bitmasks.

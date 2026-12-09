@@ -165,6 +165,9 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Prefix queries / many words against one grid or stream** -> Trie (0208, 0212)
 - **Dictionary search with '.' wildcards** -> Trie + DFS branching only on '.' (0211)
 - **Find many words on a grid** -> Trie of words + one backtracking DFS per cell, prune found branches (0212)
+- **Maximum XOR of a pair** -> Binary trie over bits, greedy opposite bit from the top (0421)
+- **Replace each word by its shortest root** -> Trie with end marks, stop at the first mark (0648)
+- **Autocomplete top 3 per typed prefix** -> Sort + lower_bound(prefix), or trie storing top 3 per node (1268)
 
 ## Heap / Priority Queue
 - **Kth largest/smallest, top k** -> Heap of size k (0215, 0973)
@@ -177,6 +180,15 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Latest 10 across many timelines** -> Heap merge of per-user lists (0355)
 - **Greedy best affordable option as budget grows** -> Sort by requirement + max-heap (0502)
 - **k smallest pair sums from two sorted arrays** -> Heap frontier over rows (0373)
+- **No two equal letters adjacent / k apart** -> Max-heap of counts, pop two (0767); + cooldown queue of length k (0358)
+- **k closest values in a sorted array** -> Binary search the start of the length-k window (0658)
+- **k-th smallest in a row+column sorted matrix** -> Binary search on value with a staircase count (0378); heap merge as baseline
+- **Median of every sliding window** -> Two heaps + lazy deletion (0480)
+- **Single machine picks the shortest ready job** -> Sort by arrival + min-heap, jump the clock when idle (1834)
+- **Smallest range with one element from each of k lists** -> Min-heap of heads + running max (0632)
+- **Top k words by frequency, ties alphabetical** -> Size-k heap with an inverted tie-break (0692)
+- **Trapped water on a 2-D height map** -> Min-heap flood fill from the border (0407)
+- **Group cost = max ratio × sum of qualities** -> Sort by ratio + max-heap keeping the k smallest (0857)
 
 ## Backtracking
 - **All subsets / permutations / combinations** -> Backtracking with choose/explore/unchoose (0078, 0046, 0039)
@@ -188,6 +200,14 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Trace a word through adjacent grid cells** -> DFS with in-place mark/unmark (0079)
 - **Split a string into valid pieces** -> Backtrack over the next cut end (0131)
 - **Place items with row/col/diagonal conflicts** -> Row-by-row + sets for c, r-c, r+c (or bitmasks) (0051, 0052)
+- **Distinct permutations with duplicates** -> Sort + used[] + skip equal neighbour whose twin is unused (0047)
+- **k distinct digits summing to n** -> Increasing digits, break once a digit exceeds the remainder (0216)
+- **Fill a sudoku** -> Backtrack empty cells with row/col/box bitmasks (0037)
+- **Split a string into 4 IP segments** -> Try lengths 1-3, prune when the rest can't fit (0093)
+- **Minimum removals for valid parentheses, all results** -> Count removals first, DFS with those budgets (0301)
+- **Split into k equal-sum groups (n ≤ 16)** -> Bitmask DP on used set with sum % target (0698)
+- **Walk covering every open grid cell** -> DFS mark/unmark with a cells-left counter (0980)
+- **Pattern letters map to unknown substrings** -> Backtrack with map + used set (0291)
 
 ## Graphs
 - **Grid of islands / connected regions** -> DFS/BFS flood fill (0200)

@@ -95,4 +95,4 @@ Sorted `[1,2,2]`
 ## Follow-ups
 - **No duplicates:** [LC 0078 Subsets](../0078-subsets/)
 - **Same skip with a target sum:** [LC 0040 Combination Sum II](../0040-combination-sum-ii/)
-- **Unique permutations:** LC 0047 Permutations II (not added yet)
+- **Unique permutations:** [LC 0047 Permutations II](../0047-permutations-ii/)
