@@ -90,5 +90,5 @@ Total **2**.
 
 ## Follow-ups
 - **Collinear points instead of squares:** [LC 0149 Max Points on a Line](../0149-max-points-on-a-line/)
-- **Rectangles, minimum area:** LC 0939 Minimum Area Rectangle (not added yet). Fix the diagonal, look up the other two corners in a set.
+- **Rectangles, minimum area:** [LC 0939 Minimum Area Rectangle](../0939-minimum-area-rectangle/). Fix the diagonal, look up the other two corners in a set.
 - **Rotated squares:** fix a side (two points) and compute the other two corners with a 90° rotation of the side vector.

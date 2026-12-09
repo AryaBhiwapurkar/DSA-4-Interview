@@ -89,5 +89,5 @@ Inside a run, value − index is constant, so group by it (Python's `groupby`). 
 
 ## Follow-ups
 - **Ranges missing from [lower, upper]:** LC 0163 Missing Ranges (not added yet). Same scan over the gaps.
-- **Numbers arrive one by one:** LC 0352 Data Stream as Disjoint Intervals (not added yet). Sorted map of intervals.
+- **Numbers arrive one by one:** [LC 0352 Data Stream as Disjoint Intervals](../0352-data-stream-as-disjoint-intervals/). Sorted map of intervals.
 - **Unsorted input, longest run:** [LC 0128 Longest Consecutive Sequence](../../01-arrays-hashing/0128-longest-consecutive-sequence/)

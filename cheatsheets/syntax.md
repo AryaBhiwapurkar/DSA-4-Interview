@@ -37,6 +37,8 @@ C++17 (`#include <bits/stdc++.h>`), Python 3.10+, Go (stdlib only).
 | k-th smallest without a full sort | `nth_element(a.begin(), a.begin() + k, a.end()); a[k]` (avg O(n)) | `heapq.nsmallest(k + 1, a)[-1]` / `sorted(a)[k]` | `slices.Sort(a); a[k]` |
 | Min of three values | `min({a, b, c})` | `min(a, b, c)` | `min(a, b, c)` (Go 1.21+) |
 | Pad with sentinels at both ends | `v.insert(v.begin(), 0); v.push_back(n);` | `[0] + sorted(a) + [n]` | `a = append([]int{0}, a...); a = append(a, n)` |
+| Replace a slice with a different-length list | `a.erase(a.begin()+i, a.begin()+j); a.insert(a.begin()+i, mid.begin(), mid.end());` | `a[i:j] = mid` | `a = slices.Replace(a, i, j, mid...)` |
+| Zip two sequences, pad the shorter | index loop with `k < size ? a[k] : pad` | `itertools.zip_longest(a, b, fillvalue=p)` | index loop with bounds check |
 
 ## Hashmap
 
@@ -68,6 +70,7 @@ C++17 (`#include <bits/stdc++.h>`), Python 3.10+, Go (stdlib only).
 | Build from list | `unordered_set<int> s(a.begin(), a.end());` | `set(a)` | loop over `a` |
 | Bool set (small domain) | `bool seen[256] = {};` | `[False] * 256` | `var seen [256]bool` |
 | Ordered set | `set<int>` (`lower_bound`) | `sorted()` + `bisect` | sorted slice + `sort.SearchInts` |
+| Sorted map: predecessor / successor | `auto it = m.lower_bound(k);` successor = `it`; predecessor = `prev(it)` if `it != m.begin()` | sorted key list + `bisect_left` / `bisect_right` (or `sortedcontainers.SortedDict`) | sorted slice + `sort.SearchInts` |
 | Multiset: remove ONE copy | `ms.erase(ms.find(x));` (`erase(x)` removes all) | `cnt[x] -= 1` on a `Counter` | `cnt[x]--` on a map |
 | Ordered counts, iterate ascending | `map<int,int> cnt;` + `for (auto& [k, c] : cnt)` | `for k in sorted(cnt):` | sort the keys, then loop |
 
@@ -135,6 +138,7 @@ func (h *IntHeap) Pop() any {
 | Push front | `dq.push_front(x);` | `q.appendleft(x)` | `q = append([]int{x}, q...)` (O(n)) |
 | Pop back | `dq.pop_back();` | `q.pop()` | `q = q[:len(q)-1]` |
 | BFS level size | `int sz = q.size();` | `for _ in range(len(q)):` | `for sz := len(q); sz > 0; sz-- {` |
+| Ring buffer index | `a[(head + cnt) % k]`; step back with `(i - 1 + k) % k` | same; Python `%` is never negative | same as C++ (Go `%` can be negative) |
 
 ## Linked List
 
@@ -153,6 +157,7 @@ func (h *IntHeap) Pop() any {
 | Node as map key | `unordered_map<ListNode*, ListNode*>` | `dict[ListNode, ListNode]` / `id(node)` | `map[*ListNode]*ListNode` |
 | Free a removed node | `delete p;` | automatic (GC) | automatic (GC) |
 | Built-in DLL | `list<T>` + `splice` | `collections.OrderedDict` (`move_to_end`) | `container/list` (`MoveToFront`) |
+| Evict oldest from an ordered map | list `back()` + `pop_back()` + erase from map | `od.popitem(last=False)` | `l.Back()` + `l.Remove(e)` |
 
 ## Binary Tree
 
@@ -194,6 +199,7 @@ func (h *IntHeap) Pop() any {
 | Count matching | `count_if(a.begin(), a.end(), pred)` | `sum(pred(x) for x in a)` | loop |
 | Sort indices by another array (offline queries) | `iota(idx.begin(), idx.end(), 0); sort(..., [&](int i, int j){ return q[i] < q[j]; });` | `sorted(range(n), key=q.__getitem__)` or sort `(q, i)` pairs | `slices.SortFunc(idx, func(i, j int) int { return cmp.Compare(q[i], q[j]) })` |
 | Compare without overflow | `a[1] < b[1]` (never `a[1] - b[1] < 0`) | not an issue | `cmp.Compare(a[1], b[1])` |
+| Merge two sorted adjacent halves in place | `inplace_merge(a.begin()+lo, a.begin()+mid, a.begin()+hi)` | `a[lo:hi] = sorted(a[lo:hi])` or `heapq.merge(L, R)` | manual two-pointer loop |
 
 C++ comparators must be strict (`<`, never `<=`) or sort can crash.
 
@@ -253,6 +259,7 @@ Python and Go strings are immutable; C++ `std::string` is mutable.
 | Modular / fast power | squaring loop with `% MOD` in `long long` | `pow(b, e, MOD)` | squaring loop |
 | Negate a possibly-INT_MIN int | `long long N = n; N = -N;` | not needed | `int64(n)` first |
 | Readable big constants | `1'000'000'007` (C++14 digit separators) | `10**9 + 7` or `1_000_000_007` | `1_000_000_007` |
+| Absolute value of INT_MIN | `llabs((long long)x)` (`abs(INT_MIN)` is UB) | `abs(x)` (no overflow) | `int64` cast, then negate |
 
 ## Recursion / Loops
 
@@ -268,6 +275,7 @@ Python and Go strings are immutable; C++ `std::string` is mutable.
 | 4-direction neighbours | `const int DR[4] = {1,-1,0,0}, DC[4] = {0,0,1,-1};` | `DIRS = ((1,0),(-1,0),(0,1),(0,-1))` | `var dirs = [4][2]int{{1,0},{-1,0},{0,1},{0,-1}}` |
 | In-bounds check | `r >= 0 && c >= 0 && r < m && c < n` | `0 <= r < m and 0 <= c < n` | `r >= 0 && c >= 0 && r < m && c < n` |
 | Iterative DFS (no recursion limit) | `vector<int> st{s}; while (!st.empty()) { int u = st.back(); st.pop_back(); ... }` | `st = [s]` + `while st: u = st.pop()` | `st := []int{s}; for len(st) > 0 { u := st[len(st)-1]; st = st[:len(st)-1] }` |
+| Call a method by name (op replay) | if/else chain on the op string | `getattr(obj, op)(*args)` | `switch op { ... }` |
 
 ## DP / Memoization
 
@@ -314,3 +322,4 @@ Python and Go strings are immutable; C++ `std::string` is mutable.
 | 32-bit pattern back to signed | `(int)x` | `x - (1 << 32) if x >> 31 else x` | `int32(x)` |
 | Set bit k safely | `x \| (1u << k)` (`1 << 31` on int overflows) | `x \| (1 << k)` | `x \| (1 << k)` |
 | Parse / print binary | `stoull(s, nullptr, 2)` (≤ 64 bits), `bitset<32>(x).to_string()` | `int(s, 2)`, `bin(x)[2:]` | `strconv.ParseInt(s, 2, 64)`, `strconv.FormatInt(x, 2)` |
+| XOR of a whole list | `for (int v : a) x ^= v;` | `reduce(operator.xor, a, 0)` | `for _, v := range a { x ^= v }` |

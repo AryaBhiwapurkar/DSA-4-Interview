@@ -99,6 +99,6 @@ Correct, but too slow for |n| near 2³¹. Mention it, then optimise.
 
 ## Follow-ups
 - **Inverse problem (integer root):** [LC 0069 Sqrt(x)](../../05-binary-search/0069-sqrtx/)
-- **Modular power with a huge exponent:** LC 0372 Super Pow (not added yet)
-- **Doubling trick without multiplication:** LC 0029 Divide Two Integers (not added yet)
+- **Modular power with a huge exponent:** [LC 0372 Super Pow](../0372-super-pow/)
+- **Doubling trick without multiplication:** [LC 0029 Divide Two Integers](../0029-divide-two-integers/)
 - **Matrix power:** the same loop on 2×2 matrices gives Fibonacci in O(log n).

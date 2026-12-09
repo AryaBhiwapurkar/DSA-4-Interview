@@ -94,5 +94,5 @@ Add `n & 1`, shift right, repeat. Always 32 steps (or up to the top bit).
 
 ## Follow-ups
 - **Counts for every number 0..n:** [LC 0338 Counting Bits](../0338-counting-bits/)
-- **Differing bits between two numbers:** LC 0461 Hamming Distance (not added yet). popcount(x ^ y).
-- **Is n a power of two?** LC 0231 Power of Two (not added yet). n > 0 and n & (n − 1) == 0.
+- **Differing bits between two numbers:** [LC 0461 Hamming Distance](../0461-hamming-distance/). popcount(x ^ y).
+- **Is n a power of two?** [LC 0231 Power of Two](../0231-power-of-two/). n > 0 and n & (n − 1) == 0.

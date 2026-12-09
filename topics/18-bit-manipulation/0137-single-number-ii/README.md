@@ -92,5 +92,5 @@ Count occurrences, return the value with count 1.
 
 ## Follow-ups
 - **Others appear twice:** [LC 0136 Single Number](../0136-single-number/)
-- **Two singles, others twice:** LC 0260 Single Number III (not added yet). Split by a differing bit.
+- **Two singles, others twice:** [LC 0260 Single Number III](../0260-single-number-iii/). Split by a differing bit.
 - **Others appear k times:** same counting with % k.

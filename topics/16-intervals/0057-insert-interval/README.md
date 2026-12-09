@@ -93,5 +93,5 @@ Reuse LC 56. Correct, but it ignores that the input is already sorted.
 
 ## Follow-ups
 - **Unsorted input, merge everything:** [LC 0056 Merge Intervals](../0056-merge-intervals/)
-- **Add/remove/query ranges repeatedly:** LC 0715 Range Module (not added yet). Sorted map of intervals.
+- **Add/remove/query ranges repeatedly:** [LC 0715 Range Module](../../20-advanced-data-structures/0715-range-module/). Sorted map of intervals.
 - **Insert many intervals:** append all, sort once, merge (LC 56).

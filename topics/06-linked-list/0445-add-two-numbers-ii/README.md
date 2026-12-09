@@ -97,4 +97,4 @@ Pad the shorter list with leading zeros (or track the length difference), recurs
 ## Follow-ups
 - **Least significant digit first:** [LC 0002 Add Two Numbers](../0002-add-two-numbers/)
 - **Reverse in place (approach 1's tool):** [LC 0206 Reverse Linked List](../0206-reverse-linked-list/)
-- **Same addition on strings:** LC 0415 Add Strings (not added yet)
+- **Same addition on strings:** [LC 0415 Add Strings](../../17-math-geometry/0415-add-strings/)

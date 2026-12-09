@@ -97,7 +97,7 @@ Ops: push 0, push 1, push 0, getMin, pop, getMin (duplicate min on purpose)
 - Mention the two-stack space optimization and its `<=` subtlety.
 
 ## Follow-ups
-- **Max stack with popMax:** needs a sorted structure or heap + lazy deletion: LC 0716 Max Stack (not added yet)
+- **Max stack with popMax:** needs a sorted structure or heap + lazy deletion: [LC 0716 Max Stack](../../19-design/0716-max-stack/)
 - **O(1) extra space trick:** store `2·val - min` encodings when a new min arrives (needs 64-bit to avoid overflow).
 - **Min of a sliding window (queue, not stack):** monotonic deque: [LC 0239 Sliding Window Maximum](../../03-sliding-window/0239-sliding-window-maximum/)
 - **Queue with O(1) min:** two min-stacks (an input and an output stack).

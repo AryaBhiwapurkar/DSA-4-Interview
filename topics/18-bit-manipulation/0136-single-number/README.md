@@ -97,5 +97,5 @@ After sorting, pairs sit at (0,1), (2,3), …; the first mismatched pair starts 
 
 ## Follow-ups
 - **Others appear three times:** [LC 0137 Single Number II](../0137-single-number-ii/)
-- **Two singles:** LC 0260 Single Number III (not added yet). XOR all, split by the lowest set bit.
+- **Two singles:** [LC 0260 Single Number III](../0260-single-number-iii/). XOR all, split by the lowest set bit.
 - **Missing number in 0..n:** [LC 0268 Missing Number](../0268-missing-number/)

@@ -96,7 +96,7 @@ Strip the leading 0 → **"56088"**.
 - Clean code with no big-integer shortcuts.
 
 ## Follow-ups
-- **Addition version:** LC 0415 Add Strings (not added yet)
+- **Addition version:** [LC 0415 Add Strings](../0415-add-strings/)
 - **Add one to a digit array:** [LC 0066 Plus One](../0066-plus-one/)
 - **Binary strings:** [LC 0067 Add Binary](../../18-bit-manipulation/0067-add-binary/)
 - **Very large inputs:** Karatsuba (O(n^1.585)) or FFT multiplication. Name them only.

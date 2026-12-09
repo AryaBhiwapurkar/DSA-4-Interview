@@ -92,4 +92,4 @@ Length **3** (e.g. [1,3] → [3,5] → [6,7]).
 ## Follow-ups
 - **The 1-D building block:** [LC 0300 Longest Increasing Subsequence](../0300-longest-increasing-subsequence/)
 - **Count the longest chains:** [LC 0673 Number of Longest Increasing Subsequence](../0673-number-of-longest-increasing-subsequence/)
-- **Pairs chained by a < c (greedy):** LC 0646 Maximum Length of Pair Chain (not added yet)
+- **Pairs chained by a < c (greedy):** [LC 0646 Maximum Length of Pair Chain](../../16-intervals/0646-maximum-length-of-pair-chain/)

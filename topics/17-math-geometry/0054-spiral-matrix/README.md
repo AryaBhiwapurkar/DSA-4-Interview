@@ -94,6 +94,6 @@ The loop ends → **[1,2,3,4,8,12,11,10,9,5,6,7]**.
 - O(1) extra space beyond the output.
 
 ## Follow-ups
-- **Fill 1..n² in spiral order:** LC 0059 Spiral Matrix II (not added yet). Same loop, writing instead of reading.
+- **Fill 1..n² in spiral order:** [LC 0059 Spiral Matrix II](../0059-spiral-matrix-ii/). Same loop, writing instead of reading.
 - **Spiral outward from a start cell:** LC 0885 Spiral Matrix III (not added yet)
 - **Another ring-by-ring matrix problem:** [LC 0048 Rotate Image](../0048-rotate-image/)

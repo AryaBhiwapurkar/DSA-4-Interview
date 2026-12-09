@@ -91,5 +91,5 @@ Scan once; each time you finish a level, add a jump and move the boundary to the
 
 ## Follow-ups
 - **Just reachability:** [LC 0055 Jump Game](../0055-jump-game/)
-- **Same greedy on intervals:** LC 1024 Video Stitching (not added yet), LC 1326 Minimum Number of Taps to Open to Water a Garden (not added yet)
+- **Same greedy on intervals:** [LC 1024 Video Stitching](../1024-video-stitching/), [LC 1326 Minimum Number of Taps to Open to Water a Garden](../1326-minimum-number-of-taps-to-open-to-water-a-garden/)
 - **Not always reachable:** return -1 if `farthest` doesn't grow past `end` at a level boundary.

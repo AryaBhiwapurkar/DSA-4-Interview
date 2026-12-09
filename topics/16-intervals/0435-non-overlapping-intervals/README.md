@@ -94,5 +94,5 @@ Sort by start; keep[i] = 1 + max keep[j] over j with end_j ≤ start_i (LIS-styl
 
 ## Follow-ups
 - **Same greedy, overlapping groups share one arrow:** [LC 0452 Minimum Number of Arrows to Burst Balloons](../0452-minimum-number-of-arrows-to-burst-balloons/)
-- **Longest chain where b must start strictly after a ends:** LC 0646 Maximum Length of Pair Chain (not added yet)
+- **Longest chain where b must start strictly after a ends:** [LC 0646 Maximum Length of Pair Chain](../0646-maximum-length-of-pair-chain/)
 - **Weighted intervals (maximise total value):** DP + binary search, the greedy no longer works.

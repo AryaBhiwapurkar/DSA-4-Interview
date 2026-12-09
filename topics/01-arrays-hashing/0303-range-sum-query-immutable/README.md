@@ -85,5 +85,5 @@ P = [0, -2, -2, 1, -4, -2, -3]
 
 ## Follow-ups
 - **2-D version:** [LC 0304 Range Sum Query 2D - Immutable](../0304-range-sum-query-2d-immutable/)
-- **With point updates:** LC 0307 Range Sum Query - Mutable (not added yet). Fenwick tree, O(log n) both ways.
+- **With point updates:** [LC 0307 Range Sum Query - Mutable](../../20-advanced-data-structures/0307-range-sum-query-mutable/). Fenwick tree, O(log n) both ways.
 - **Count subarrays with a given sum:** [LC 0560 Subarray Sum Equals K](../0560-subarray-sum-equals-k/)

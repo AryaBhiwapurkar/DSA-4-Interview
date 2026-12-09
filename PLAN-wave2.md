@@ -1,6 +1,6 @@
 # Wave 2 Plan: Interview Problems Beyond NC150 / TI150
 
-Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-7 done (2026-12-09).
+Status: **done (2026-12-09).** 185 problems in 9 batches, worked topic by topic.
 
 ## Decisions
 - One list: the old Tier 1 and Tier 2 are merged. Rare and near-duplicate problems (old Tier 3) are **left out** and stay as "(not added yet)" mentions.
@@ -21,8 +21,8 @@ Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batch
 | 5 ✅ | 08 Tries, 09 Heap, 10 Backtracking | 21 |
 | 6 ✅ | 11 Graphs, 12 Advanced Graphs | 17 |
 | 7 ✅ | 13 1-D DP, 14 2-D DP | 24 |
-| 8 | 15 Greedy, 16 Intervals, 17 Math & Geometry, 18 Bit Manipulation | 22 |
-| 9 | 19 Design (new), 20 Advanced Data Structures (new) | 11 |
+| 8 ✅ | 15 Greedy, 16 Intervals, 17 Math & Geometry, 18 Bit Manipulation | 22 |
+| 9 ✅ | 19 Design (new), 20 Advanced Data Structures (new) | 11 |
 | | **Total** | **185** |
 
 Each batch gets one commit per topic, then one "index, cheatsheets, backfill" commit.
@@ -226,51 +226,51 @@ Each batch gets one commit per topic, then one "index, cheatsheets, backfill" co
 ## Batch 8
 
 ### 15 Greedy (4)
-- [ ] 0659 Split Array into Consecutive Subsequences
-- [ ] 1024 Video Stitching
-- [ ] 1326 Minimum Number of Taps to Open to Water a Garden
-- [ ] 1296 Divide Array in Sets of K Consecutive Numbers
+- [x] 0659 Split Array into Consecutive Subsequences
+- [x] 1024 Video Stitching
+- [x] 1326 Minimum Number of Taps to Open to Water a Garden
+- [x] 1296 Divide Array in Sets of K Consecutive Numbers
 
 ### 16 Intervals (6)
-- [ ] 0986 Interval List Intersections *
-- [ ] 1094 Car Pooling
-- [ ] 0646 Maximum Length of Pair Chain
-- [ ] 0729 My Calendar I *
-- [ ] 0352 Data Stream as Disjoint Intervals
-- [ ] 0218 The Skyline Problem
+- [x] 0986 Interval List Intersections *
+- [x] 1094 Car Pooling
+- [x] 0646 Maximum Length of Pair Chain
+- [x] 0729 My Calendar I *
+- [x] 0352 Data Stream as Disjoint Intervals
+- [x] 0218 The Skyline Problem
 
 ### 17 Math & Geometry (8)
-- [ ] 0059 Spiral Matrix II
-- [ ] 0415 Add Strings
-- [ ] 0029 Divide Two Integers
-- [ ] 0204 Count Primes *
-- [ ] 0168 Excel Sheet Column Title *
-- [ ] 0372 Super Pow
-- [ ] 0867 Transpose Matrix
-- [ ] 0939 Minimum Area Rectangle
+- [x] 0059 Spiral Matrix II
+- [x] 0415 Add Strings
+- [x] 0029 Divide Two Integers
+- [x] 0204 Count Primes *
+- [x] 0168 Excel Sheet Column Title *
+- [x] 0372 Super Pow
+- [x] 0867 Transpose Matrix
+- [x] 0939 Minimum Area Rectangle
 
 ### 18 Bit Manipulation (4)
-- [ ] 0231 Power of Two
-- [ ] 0260 Single Number III
-- [ ] 0461 Hamming Distance
-- [ ] 0477 Total Hamming Distance *
+- [x] 0231 Power of Two
+- [x] 0260 Single Number III
+- [x] 0461 Hamming Distance
+- [x] 0477 Total Hamming Distance *
 
 ## Batch 9
 
 ### 19 Design (new folder, 6)
-- [ ] 0460 LFU Cache
-- [ ] 0716 Max Stack (P)
-- [ ] 0362 Design Hit Counter (P) *
-- [ ] 0348 Design Tic-Tac-Toe (P) *
-- [ ] 0622 Design Circular Queue *
-- [ ] 0706 Design HashMap *
+- [x] 0460 LFU Cache
+- [x] 0716 Max Stack (P)
+- [x] 0362 Design Hit Counter (P) *
+- [x] 0348 Design Tic-Tac-Toe (P) *
+- [x] 0622 Design Circular Queue *
+- [x] 0706 Design HashMap *
 
 ### 20 Advanced Data Structures (new folder, 5)
-- [ ] 0307 Range Sum Query - Mutable *
-- [ ] 0315 Count of Smaller Numbers After Self *
-- [ ] 0493 Reverse Pairs *
-- [ ] 0732 My Calendar III
-- [ ] 0715 Range Module
+- [x] 0307 Range Sum Query - Mutable *
+- [x] 0315 Count of Smaller Numbers After Self *
+- [x] 0493 Reverse Pairs *
+- [x] 0732 My Calendar III
+- [x] 0715 Range Module
 
 ---
 

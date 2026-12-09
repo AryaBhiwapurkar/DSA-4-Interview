@@ -95,7 +95,7 @@ capacity 2; list shown head ⇄ … ⇄ tail (MRU first)
 - Correct ordering of steps in `put` (update vs insert vs evict).
 
 ## Follow-ups
-- **Evict least frequently used (ties by recency):** map of freq → DLL: LC 0460 LFU Cache (not added yet)
+- **Evict least frequently used (ties by recency):** map of freq → DLL: [LC 0460 LFU Cache](../../19-design/0460-lfu-cache/)
 - **O(1) insert/delete/random:** another "map + array/list" design: [LC 0380 Insert Delete GetRandom O(1)](../../01-arrays-hashing/0380-insert-delete-getrandom-o1/)
 - **TTL / expiry:** add timestamps, evict expired entries lazily on access.
 - **Concurrent cache:** a mutex around both structures, or sharded caches.

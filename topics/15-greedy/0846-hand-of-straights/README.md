@@ -93,6 +93,6 @@ Every subtraction succeeded → **true**.
 - Complexity, plus awareness of the O(n) "find run starts" variant.
 
 ## Follow-ups
-- **Identical problem:** LC 1296 Divide Array in Sets of K Consecutive Numbers (not added yet)
-- **Runs of length ≥ 3, any length:** LC 0659 Split Array into Consecutive Subsequences (not added yet). Greedy with "groups ending at x" counts.
+- **Identical problem:** [LC 1296 Divide Array in Sets of K Consecutive Numbers](../1296-divide-array-in-sets-of-k-consecutive-numbers/)
+- **Runs of length ≥ 3, any length:** [LC 0659 Split Array into Consecutive Subsequences](../0659-split-array-into-consecutive-subsequences/). Greedy with "groups ending at x" counts.
 - **Avoid sorting:** for each value, walk down while value-1 exists to find run starts, then process each run.

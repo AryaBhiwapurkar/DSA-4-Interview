@@ -67,6 +67,8 @@ return lo == 0
 - **Greedy + sort:** sort first so the "smallest/earliest" choice is cheap to find (0846, intervals).
 - **Two passes:** left-to-right and right-to-left, combined with max/min (0135, also 0042 and 0238).
 - **Greedy vs DP:** when a greedy fails (caps, fees, cooldowns), fall back to a state-machine DP (0122 vs 0309/0188).
+- **Interval cover with the fewest pieces:** `reach[start] = max end`, then the Jump Game II sweep; −1 when reach doesn't move past i (1024, 1326).
+- **Consecutive runs of length ≥ 3:** extend a run ending at x − 1 before starting x, x+1, x+2 (0659); fixed size k → the smallest value starts count[x] groups (0846, 1296).
 
 ## ⚠️ Pitfalls
 - **No proof:** if you can't sketch an exchange argument or invariant, try a small counterexample before coding.
@@ -84,9 +86,13 @@ return lo == 0
 | 0055 | [Jump Game](0055-jump-game/) | Medium | Track farthest reach | ✅ |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/) | Medium | Sum positive deltas | ✅ |
 | 0134 | [Gas Station](0134-gas-station/) | Medium | Reset start on negative tank | ✅ |
+| 0659 | [Split Array into Consecutive Subsequences](0659-split-array-into-consecutive-subsequences/) | Medium | count + tails, extend before starting | ✅ |
 | 0678 | [Valid Parenthesis String](0678-valid-parenthesis-string/) | Medium | Track min/max open count | ✅ |
 | 0763 | [Partition Labels](0763-partition-labels/) | Medium | Last occurrence + window end | ✅ |
 | 0846 | [Hand of Straights](0846-hand-of-straights/) | Medium | Sorted counts, build from min | ✅ |
 | 0918 | [Maximum Sum Circular Subarray](0918-maximum-sum-circular-subarray/) | Medium | Kadane on max & min | ✅ |
+| 1024 | [Video Stitching](1024-video-stitching/) | Medium | Interval cover as Jump Game II | ✅ |
+| 1296 | [Divide Array in Sets of K Consecutive Numbers](1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium | Smallest value starts a group (sorted counts) | ✅ |
 | 1899 | [Merge Triplets to Form Target Triplet](1899-merge-triplets-to-form-target-triplet/) | Medium | Filter valid triplets | ✅ |
 | 0135 | [Candy](0135-candy/) | Hard | Two passes L→R, R→L | ✅ |
+| 1326 | [Minimum Number of Taps to Open to Water a Garden](1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard | Taps → intervals, Jump Game II sweep | ✅ |

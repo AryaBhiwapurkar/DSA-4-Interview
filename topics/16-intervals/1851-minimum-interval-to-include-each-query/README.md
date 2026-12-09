@@ -92,5 +92,5 @@ Example 1. Intervals sorted: [1,4], [2,4], [3,6], [4,4]. Heap entries are (size,
 ## Follow-ups
 - **Max concurrent intervals, same sweep:** [LC 0253 Meeting Rooms II](../0253-meeting-rooms-ii/)
 - **Count intervals covering each query:** LC 2251 Number of Flowers in Full Bloom (not added yet). Binary search on sorted starts/ends.
-- **Heap-driven sweep over heights:** LC 0218 The Skyline Problem (not added yet)
+- **Heap-driven sweep over heights:** [LC 0218 The Skyline Problem](../0218-the-skyline-problem/)
 - **Online queries:** a segment tree over compressed coordinates storing the min size.

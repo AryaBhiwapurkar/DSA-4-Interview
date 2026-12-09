@@ -93,4 +93,4 @@ nums = [1,3,−1,−3,5,3,…], k = 3; after the first window lo = {1, −1}, hi
 ## Follow-ups
 - **Insert-only median:** [LC 0295 Find Median from Data Stream](../0295-find-median-from-data-stream/)
 - **Window max (monotonic deque):** [LC 0239 Sliding Window Maximum](../../03-sliding-window/0239-sliding-window-maximum/)
-- **Lazy deletion in another heap problem:** LC 0218 The Skyline Problem (not added yet)
+- **Lazy deletion in another heap problem:** [LC 0218 The Skyline Problem](../../16-intervals/0218-the-skyline-problem/)

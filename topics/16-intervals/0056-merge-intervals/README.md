@@ -97,4 +97,4 @@ Find any overlapping pair, merge it, repeat until none remain. Shows the idea bu
 - **Insert one interval into a sorted list:** [LC 0057 Insert Interval](../0057-insert-interval/)
 - **Do any overlap at all?** [LC 0252 Meeting Rooms](../0252-meeting-rooms/)
 - **Intervals hidden in a string:** [LC 0763 Partition Labels](../../15-greedy/0763-partition-labels/)
-- **Intervals arrive as a stream:** LC 0352 Data Stream as Disjoint Intervals (not added yet). Keep a sorted map keyed by start.
+- **Intervals arrive as a stream:** [LC 0352 Data Stream as Disjoint Intervals](../0352-data-stream-as-disjoint-intervals/). Keep a sorted map keyed by start.

@@ -9,8 +9,8 @@ Personal DSA interview revision repo. Each problem has an interview-style README
 | NeetCode 150 (NC150) | 150 | 150 |
 | LeetCode Top Interview 150 (TI150) | 150 | 150 |
 | In both lists | 77 | 77 |
-| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 128 |
-| **Unique total** | **408** | **351** |
+| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 185 |
+| **Unique total** | **408** | **408** |
 
 Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.md)
 
@@ -30,14 +30,14 @@ Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.
 | [10. Backtracking](topics/10-backtracking/) | 11 | 11 | 8 | 8 |
 | [11. Graphs](topics/11-graphs/) | 16 | 16 | 13 | 13 |
 | [12. Advanced Graphs](topics/12-advanced-graphs/) | 6 | 6 | 4 | 4 |
-| [13. 1-D Dynamic Programming](topics/13-1d-dp/) | 12 | 12 | 11 | 0 |
-| [14. 2-D Dynamic Programming](topics/14-2d-dp/) | 17 | 17 | 13 | 0 |
-| [15. Greedy](topics/15-greedy/) | 11 | 11 | 4 | 0 |
-| [16. Intervals](topics/16-intervals/) | 8 | 8 | 6 | 0 |
-| [17. Math & Geometry](topics/17-math-geometry/) | 12 | 12 | 8 | 0 |
-| [18. Bit Manipulation](topics/18-bit-manipulation/) | 10 | 10 | 4 | 0 |
-| 19. Design | – | – | 6 | 0 |
-| 20. Advanced Data Structures | – | – | 5 | 0 |
+| [13. 1-D Dynamic Programming](topics/13-1d-dp/) | 12 | 12 | 11 | 11 |
+| [14. 2-D Dynamic Programming](topics/14-2d-dp/) | 17 | 17 | 13 | 13 |
+| [15. Greedy](topics/15-greedy/) | 11 | 11 | 4 | 4 |
+| [16. Intervals](topics/16-intervals/) | 8 | 8 | 6 | 6 |
+| [17. Math & Geometry](topics/17-math-geometry/) | 12 | 12 | 8 | 8 |
+| [18. Bit Manipulation](topics/18-bit-manipulation/) | 10 | 10 | 4 | 4 |
+| [19. Design](topics/19-design/) | – | – | 6 | 6 |
+| [20. Advanced Data Structures](topics/20-advanced-data-structures/) | – | – | 5 | 5 |
 
 Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Easy → Hard, then by number.
 
@@ -485,21 +485,21 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0416 | [Partition Equal Subset Sum](topics/13-1d-dp/0416-partition-equal-subset-sum/) | Medium | 0/1 knapsack subset sum | NC150 | ✅ |
 | 0647 | [Palindromic Substrings](topics/13-1d-dp/0647-palindromic-substrings/) | Medium | Expand around center | NC150 | ✅ |
 
-**Wave 2 extras:** 0/11 done
+**Wave 2 extras:** 11/11 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0279 | Perfect Squares | Medium | Unbounded knapsack DP / BFS | Extra | ⬜ |
-| 0337 | House Robber III | Medium | Tree DP (rob, skip) pairs | Extra | ⬜ |
-| 0377 | Combination Sum IV | Medium | Ordered count DP (amount outer) | Extra | ⬜ |
-| 0673 | Number of Longest Increasing Subsequence | Medium | LIS DP with counts | Extra | ⬜ |
-| 0740 | Delete and Earn | Medium | Bucket sums, then House Robber | Extra | ⬜ |
-| 1049 | Last Stone Weight II | Medium | Subset sum closest to half | Extra | ⬜ |
-| 0132 | Palindrome Partitioning II | Hard | Palindrome table + min cuts DP | Extra | ⬜ |
-| 0140 | Word Break II | Hard | Memoized DFS returning sentences | Extra | ⬜ |
-| 0354 | Russian Doll Envelopes | Hard | Sort (w asc, h desc) + LIS | Extra | ⬜ |
-| 0472 | Concatenated Words | Hard | Word Break per word (shorter words) | Extra | ⬜ |
-| 0639 | Decode Ways II | Hard | Decode Ways DP with * cases | Extra | ⬜ |
+| 0279 | [Perfect Squares](topics/13-1d-dp/0279-perfect-squares/) | Medium | Unbounded knapsack DP / BFS | Extra | ✅ |
+| 0337 | [House Robber III](topics/13-1d-dp/0337-house-robber-iii/) | Medium | Tree DP (rob, skip) pairs | Extra | ✅ |
+| 0377 | [Combination Sum IV](topics/13-1d-dp/0377-combination-sum-iv/) | Medium | Ordered count DP (amount outer) | Extra | ✅ |
+| 0673 | [Number of Longest Increasing Subsequence](topics/13-1d-dp/0673-number-of-longest-increasing-subsequence/) | Medium | LIS DP with counts | Extra | ✅ |
+| 0740 | [Delete and Earn](topics/13-1d-dp/0740-delete-and-earn/) | Medium | Bucket sums, then House Robber | Extra | ✅ |
+| 1049 | [Last Stone Weight II](topics/13-1d-dp/1049-last-stone-weight-ii/) | Medium | Subset sum closest to half | Extra | ✅ |
+| 0132 | [Palindrome Partitioning II](topics/13-1d-dp/0132-palindrome-partitioning-ii/) | Hard | Palindrome table + min cuts DP | Extra | ✅ |
+| 0140 | [Word Break II](topics/13-1d-dp/0140-word-break-ii/) | Hard | Memoized DFS returning sentences | Extra | ✅ |
+| 0354 | [Russian Doll Envelopes](topics/13-1d-dp/0354-russian-doll-envelopes/) | Hard | Sort (w asc, h desc) + LIS | Extra | ✅ |
+| 0472 | [Concatenated Words](topics/13-1d-dp/0472-concatenated-words/) | Hard | Word Break per word (shorter words) | Extra | ✅ |
+| 0639 | [Decode Ways II](topics/13-1d-dp/0639-decode-ways-ii/) | Hard | Decode Ways DP with * cases | Extra | ✅ |
 
 ## 14. 2-D Dynamic Programming
 
@@ -525,23 +525,23 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0312 | [Burst Balloons](topics/14-2d-dp/0312-burst-balloons/) | Hard | Interval DP (last to burst) | NC150 | ✅ |
 | 0329 | [Longest Increasing Path in a Matrix](topics/14-2d-dp/0329-longest-increasing-path-in-a-matrix/) | Hard | DFS + memo | NC150 | ✅ |
 
-**Wave 2 extras:** 0/13 done
+**Wave 2 extras:** 13/13 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0516 | Longest Palindromic Subsequence | Medium | Interval DP / LCS with reverse | Extra | ⬜ |
-| 0583 | Delete Operation for Two Strings | Medium | LCS-based DP | Extra | ⬜ |
-| 0714 | Best Time to Buy and Sell Stock with Transaction Fee | Medium | Hold/cash state machine | Extra | ⬜ |
-| 0931 | Minimum Falling Path Sum | Medium | Grid DP from the row above | Extra | ⬜ |
-| 1039 | Minimum Score Triangulation of Polygon | Medium | Interval DP | Extra | ⬜ |
-| 1277 | Count Square Submatrices with All Ones | Medium | Maximal-square DP, sum of values | Extra | ⬜ |
-| 0044 | Wildcard Matching | Hard | Two-string DP with * | Extra | ⬜ |
-| 0174 | Dungeon Game | Hard | Grid DP from the bottom-right | Extra | ⬜ |
-| 0664 | Strange Printer | Hard | Interval DP, merge equal ends | Extra | ⬜ |
-| 0940 | Distinct Subsequences II | Hard | DP with last-occurrence subtraction | Extra | ⬜ |
-| 1092 | Shortest Common Supersequence | Hard | LCS table + reconstruction | Extra | ⬜ |
-| 1547 | Minimum Cost to Cut a Stick | Hard | Interval DP over cut positions | Extra | ⬜ |
-| 2328 | Number of Increasing Paths in a Grid | Hard | DFS + memo on a DAG | Extra | ⬜ |
+| 0516 | [Longest Palindromic Subsequence](topics/14-2d-dp/0516-longest-palindromic-subsequence/) | Medium | Interval DP / LCS with reverse | Extra | ✅ |
+| 0583 | [Delete Operation for Two Strings](topics/14-2d-dp/0583-delete-operation-for-two-strings/) | Medium | LCS-based DP | Extra | ✅ |
+| 0714 | [Best Time to Buy and Sell Stock with Transaction Fee](topics/14-2d-dp/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium | Hold/cash state machine | Extra | ✅ |
+| 0931 | [Minimum Falling Path Sum](topics/14-2d-dp/0931-minimum-falling-path-sum/) | Medium | Grid DP from the row above | Extra | ✅ |
+| 1039 | [Minimum Score Triangulation of Polygon](topics/14-2d-dp/1039-minimum-score-triangulation-of-polygon/) | Medium | Interval DP | Extra | ✅ |
+| 1277 | [Count Square Submatrices with All Ones](topics/14-2d-dp/1277-count-square-submatrices-with-all-ones/) | Medium | Maximal-square DP, sum of values | Extra | ✅ |
+| 0044 | [Wildcard Matching](topics/14-2d-dp/0044-wildcard-matching/) | Hard | Two-string DP with * | Extra | ✅ |
+| 0174 | [Dungeon Game](topics/14-2d-dp/0174-dungeon-game/) | Hard | Grid DP from the bottom-right | Extra | ✅ |
+| 0664 | [Strange Printer](topics/14-2d-dp/0664-strange-printer/) | Hard | Interval DP, merge equal ends | Extra | ✅ |
+| 0940 | [Distinct Subsequences II](topics/14-2d-dp/0940-distinct-subsequences-ii/) | Hard | DP with last-occurrence subtraction | Extra | ✅ |
+| 1092 | [Shortest Common Supersequence](topics/14-2d-dp/1092-shortest-common-supersequence/) | Hard | LCS table + reconstruction | Extra | ✅ |
+| 1547 | [Minimum Cost to Cut a Stick](topics/14-2d-dp/1547-minimum-cost-to-cut-a-stick/) | Hard | Interval DP over cut positions | Extra | ✅ |
+| 2328 | [Number of Increasing Paths in a Grid](topics/14-2d-dp/2328-number-of-increasing-paths-in-a-grid/) | Hard | DFS + memo on a DAG | Extra | ✅ |
 
 ## 15. Greedy
 
@@ -561,14 +561,14 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 1899 | [Merge Triplets to Form Target Triplet](topics/15-greedy/1899-merge-triplets-to-form-target-triplet/) | Medium | Filter valid triplets | NC150 | ✅ |
 | 0135 | [Candy](topics/15-greedy/0135-candy/) | Hard | Two passes L→R, R→L | TI150 | ✅ |
 
-**Wave 2 extras:** 0/4 done
+**Wave 2 extras:** 4/4 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0659 | Split Array into Consecutive Subsequences | Medium | Greedy with count + "ends at" maps | Extra | ⬜ |
-| 1024 | Video Stitching | Medium | Greedy farthest reach (jump game) | Extra | ⬜ |
-| 1296 | Divide Array in Sets of K Consecutive Numbers | Medium | Sorted counts, build from min | Extra | ⬜ |
-| 1326 | Minimum Number of Taps to Open to Water a Garden | Hard | Intervals to jumps, greedy reach | Extra | ⬜ |
+| 0659 | [Split Array into Consecutive Subsequences](topics/15-greedy/0659-split-array-into-consecutive-subsequences/) | Medium | Greedy with count + "ends at" maps | Extra | ✅ |
+| 1024 | [Video Stitching](topics/15-greedy/1024-video-stitching/) | Medium | Greedy farthest reach (jump game) | Extra | ✅ |
+| 1296 | [Divide Array in Sets of K Consecutive Numbers](topics/15-greedy/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium | Sorted counts, build from min | Extra | ✅ |
+| 1326 | [Minimum Number of Taps to Open to Water a Garden](topics/15-greedy/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard | Intervals to jumps, greedy reach | Extra | ✅ |
 
 ## 16. Intervals
 
@@ -585,16 +585,16 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0452 | [Minimum Number of Arrows to Burst Balloons](topics/16-intervals/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium | Sort by end, greedy | TI150 | ✅ |
 | 1851 | [Minimum Interval to Include Each Query](topics/16-intervals/1851-minimum-interval-to-include-each-query/) | Hard | Sort queries + min-heap | NC150 | ✅ |
 
-**Wave 2 extras:** 0/6 done
+**Wave 2 extras:** 6/6 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0646 | Maximum Length of Pair Chain | Medium | Sort by end, greedy | Extra | ⬜ |
-| 0729 | My Calendar I | Medium | Ordered map, check neighbours | Extra | ⬜ |
-| 0986 | Interval List Intersections | Medium | Two pointers over sorted lists | Extra | ⬜ |
-| 1094 | Car Pooling | Medium | Difference array / sweep | Extra | ⬜ |
-| 0218 | The Skyline Problem | Hard | Sweep line + max-heap | Extra | ⬜ |
-| 0352 | Data Stream as Disjoint Intervals | Hard | Ordered map merge on insert | Extra | ⬜ |
+| 0646 | [Maximum Length of Pair Chain](topics/16-intervals/0646-maximum-length-of-pair-chain/) | Medium | Sort by end, greedy | Extra | ✅ |
+| 0729 | [My Calendar I](topics/16-intervals/0729-my-calendar-i/) | Medium | Ordered map, check neighbours | Extra | ✅ |
+| 0986 | [Interval List Intersections](topics/16-intervals/0986-interval-list-intersections/) | Medium | Two pointers over sorted lists | Extra | ✅ |
+| 1094 | [Car Pooling](topics/16-intervals/1094-car-pooling/) | Medium | Difference array / sweep | Extra | ✅ |
+| 0218 | [The Skyline Problem](topics/16-intervals/0218-the-skyline-problem/) | Hard | Sweep line + max-heap | Extra | ✅ |
+| 0352 | [Data Stream as Disjoint Intervals](topics/16-intervals/0352-data-stream-as-disjoint-intervals/) | Hard | Ordered map merge on insert | Extra | ✅ |
 
 ## 17. Math & Geometry
 
@@ -615,18 +615,18 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 2013 | [Detect Squares](topics/17-math-geometry/2013-detect-squares/) | Medium | Point counts + diagonal | NC150 | ✅ |
 | 0149 | [Max Points on a Line](topics/17-math-geometry/0149-max-points-on-a-line/) | Hard | Slope hashmap (gcd) | TI150 | ✅ |
 
-**Wave 2 extras:** 0/8 done
+**Wave 2 extras:** 8/8 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0168 | Excel Sheet Column Title | Easy | Base-26 with no zero digit | Extra | ⬜ |
-| 0415 | Add Strings | Easy | Right-to-left carry | Extra | ⬜ |
-| 0867 | Transpose Matrix | Easy | Index swap into a new matrix | Extra | ⬜ |
-| 0029 | Divide Two Integers | Medium | Doubling subtraction, overflow care | Extra | ⬜ |
-| 0059 | Spiral Matrix II | Medium | Shrinking boundaries (write) | Extra | ⬜ |
-| 0204 | Count Primes | Medium | Sieve of Eratosthenes | Extra | ⬜ |
-| 0372 | Super Pow | Medium | Modular exponent digit by digit | Extra | ⬜ |
-| 0939 | Minimum Area Rectangle | Medium | Point set, fix the diagonal | Extra | ⬜ |
+| 0168 | [Excel Sheet Column Title](topics/17-math-geometry/0168-excel-sheet-column-title/) | Easy | Base-26 with no zero digit | Extra | ✅ |
+| 0415 | [Add Strings](topics/17-math-geometry/0415-add-strings/) | Easy | Right-to-left carry | Extra | ✅ |
+| 0867 | [Transpose Matrix](topics/17-math-geometry/0867-transpose-matrix/) | Easy | Index swap into a new matrix | Extra | ✅ |
+| 0029 | [Divide Two Integers](topics/17-math-geometry/0029-divide-two-integers/) | Medium | Doubling subtraction, overflow care | Extra | ✅ |
+| 0059 | [Spiral Matrix II](topics/17-math-geometry/0059-spiral-matrix-ii/) | Medium | Shrinking boundaries (write) | Extra | ✅ |
+| 0204 | [Count Primes](topics/17-math-geometry/0204-count-primes/) | Medium | Sieve of Eratosthenes | Extra | ✅ |
+| 0372 | [Super Pow](topics/17-math-geometry/0372-super-pow/) | Medium | Modular exponent digit by digit | Extra | ✅ |
+| 0939 | [Minimum Area Rectangle](topics/17-math-geometry/0939-minimum-area-rectangle/) | Medium | Point set, fix the diagonal | Extra | ✅ |
 
 ## 18. Bit Manipulation
 
@@ -645,36 +645,36 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0201 | [Bitwise AND of Numbers Range](topics/18-bit-manipulation/0201-bitwise-and-of-numbers-range/) | Medium | Common prefix | TI150 | ✅ |
 | 0371 | [Sum of Two Integers](topics/18-bit-manipulation/0371-sum-of-two-integers/) | Medium | XOR + carry | NC150 | ✅ |
 
-**Wave 2 extras:** 0/4 done
+**Wave 2 extras:** 4/4 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0231 | Power of Two | Easy | n & (n - 1) == 0 | Extra | ⬜ |
-| 0461 | Hamming Distance | Easy | popcount(x ^ y) | Extra | ⬜ |
-| 0260 | Single Number III | Medium | XOR all, split by lowest set bit | Extra | ⬜ |
-| 0477 | Total Hamming Distance | Medium | Per-bit ones x zeros | Extra | ⬜ |
+| 0231 | [Power of Two](topics/18-bit-manipulation/0231-power-of-two/) | Easy | n & (n - 1) == 0 | Extra | ✅ |
+| 0461 | [Hamming Distance](topics/18-bit-manipulation/0461-hamming-distance/) | Easy | popcount(x ^ y) | Extra | ✅ |
+| 0260 | [Single Number III](topics/18-bit-manipulation/0260-single-number-iii/) | Medium | XOR all, split by lowest set bit | Extra | ✅ |
+| 0477 | [Total Hamming Distance](topics/18-bit-manipulation/0477-total-hamming-distance/) | Medium | Per-bit ones x zeros | Extra | ✅ |
 
 ## 19. Design
 
-**Wave 2 extras:** 0/6 done
+**Wave 2 extras:** 6/6 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0706 | Design HashMap | Easy | Buckets with chaining | Extra | ⬜ |
-| 0348 | Design Tic-Tac-Toe | Medium | Row/col/diagonal counters | Extra | ⬜ |
-| 0362 | Design Hit Counter | Medium | Queue / circular buckets | Extra | ⬜ |
-| 0622 | Design Circular Queue | Medium | Array ring buffer | Extra | ⬜ |
-| 0460 | LFU Cache | Hard | Key map + frequency lists | Extra | ⬜ |
-| 0716 | Max Stack | Hard | Two stacks / list + ordered map | Extra | ⬜ |
+| 0706 | [Design HashMap](topics/19-design/0706-design-hashmap/) | Easy | Buckets with chaining | Extra | ✅ |
+| 0348 | [Design Tic-Tac-Toe](topics/19-design/0348-design-tic-tac-toe/) | Medium | Row/col/diagonal counters | Extra | ✅ |
+| 0362 | [Design Hit Counter](topics/19-design/0362-design-hit-counter/) | Medium | Queue / circular buckets | Extra | ✅ |
+| 0622 | [Design Circular Queue](topics/19-design/0622-design-circular-queue/) | Medium | Array ring buffer | Extra | ✅ |
+| 0460 | [LFU Cache](topics/19-design/0460-lfu-cache/) | Hard | Key map + frequency lists | Extra | ✅ |
+| 0716 | [Max Stack](topics/19-design/0716-max-stack/) | Hard | Two stacks / list + ordered map | Extra | ✅ |
 
 ## 20. Advanced Data Structures
 
-**Wave 2 extras:** 0/5 done
+**Wave 2 extras:** 5/5 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0307 | Range Sum Query - Mutable | Medium | Fenwick tree / segment tree | Extra | ⬜ |
-| 0315 | Count of Smaller Numbers After Self | Hard | Fenwick over ranks / merge sort | Extra | ⬜ |
-| 0493 | Reverse Pairs | Hard | Merge sort count / Fenwick | Extra | ⬜ |
-| 0715 | Range Module | Hard | Ordered map of disjoint intervals | Extra | ⬜ |
-| 0732 | My Calendar III | Hard | Sweep with ordered map / segment tree | Extra | ⬜ |
+| 0307 | [Range Sum Query - Mutable](topics/20-advanced-data-structures/0307-range-sum-query-mutable/) | Medium | Fenwick tree / segment tree | Extra | ✅ |
+| 0315 | [Count of Smaller Numbers After Self](topics/20-advanced-data-structures/0315-count-of-smaller-numbers-after-self/) | Hard | Fenwick over ranks / merge sort | Extra | ✅ |
+| 0493 | [Reverse Pairs](topics/20-advanced-data-structures/0493-reverse-pairs/) | Hard | Merge sort count / Fenwick | Extra | ✅ |
+| 0715 | [Range Module](topics/20-advanced-data-structures/0715-range-module/) | Hard | Ordered map of disjoint intervals | Extra | ✅ |
+| 0732 | [My Calendar III](topics/20-advanced-data-structures/0732-my-calendar-iii/) | Hard | Sweep with ordered map / segment tree | Extra | ✅ |

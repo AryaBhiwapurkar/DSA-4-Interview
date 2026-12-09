@@ -66,6 +66,9 @@ for q, qi in sorted((q, k) for k, q in enumerate(queries)):
 - **Sweep line with weights:** passengers, flowers in bloom, calendar bookings.
 - **Intervals hidden in data:** first/last occurrence of letters (0763).
 - **Sorted input given:** use it for O(n) (0057) instead of re-sorting.
+- **Intersect two sorted lists:** overlap = `[max starts, min ends]`; advance whichever interval ends first (0986).
+- **Max load or overlap over time:** difference array for small coordinates, else sorted events with ends before starts on ties (1094); max height instead of count → max-heap with lazy removal (0218).
+- **Online intervals:** sorted map start → end; check or merge only the predecessor and successor (0729, 0352).
 
 ## ⚠️ Pitfalls
 - **`<` vs `<=`** for touching intervals: read the statement carefully.
@@ -85,4 +88,10 @@ for q, qi in sorted((q, k) for k, q in enumerate(queries)):
 | 0253 | [Meeting Rooms II](0253-meeting-rooms-ii/) | Medium | Sorted starts/ends or min-heap | ✅ |
 | 0435 | [Non-overlapping Intervals](0435-non-overlapping-intervals/) | Medium | Sort by end, greedy | ✅ |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/) | Medium | Sort by end, greedy | ✅ |
+| 0646 | [Maximum Length of Pair Chain](0646-maximum-length-of-pair-chain/) | Medium | Sort by end, greedy (strict) | ✅ |
+| 0729 | [My Calendar I](0729-my-calendar-i/) | Medium | Sorted map, check both neighbours | ✅ |
+| 0986 | [Interval List Intersections](0986-interval-list-intersections/) | Medium | Two pointers, advance the earlier end | ✅ |
+| 1094 | [Car Pooling](1094-car-pooling/) | Medium | Difference array / sweep line | ✅ |
+| 0218 | [The Skyline Problem](0218-the-skyline-problem/) | Hard | Sweep + max-heap, lazy removal | ✅ |
+| 0352 | [Data Stream as Disjoint Intervals](0352-data-stream-as-disjoint-intervals/) | Hard | Sorted map, merge with neighbours | ✅ |
 | 1851 | [Minimum Interval to Include Each Query](1851-minimum-interval-to-include-each-query/) | Hard | Sort queries + min-heap | ✅ |

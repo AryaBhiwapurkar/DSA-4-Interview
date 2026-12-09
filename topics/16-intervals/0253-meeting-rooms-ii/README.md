@@ -98,5 +98,5 @@ Heap size **4**.
 ## Follow-ups
 - **Can one person attend all?** [LC 0252 Meeting Rooms](../0252-meeting-rooms/)
 - **Return which room each meeting uses:** keep (end, roomId) in the heap.
-- **Capacity instead of count:** LC 1094 Car Pooling (not added yet). Sweep line with weights.
-- **Online bookings, max overlap so far:** LC 0732 My Calendar III (not added yet). Sorted map of +1/−1 counts.
+- **Capacity instead of count:** [LC 1094 Car Pooling](../1094-car-pooling/). Sweep line with weights.
+- **Online bookings, max overlap so far:** [LC 0732 My Calendar III](../../20-advanced-data-structures/0732-my-calendar-iii/). Sorted map of +1/−1 counts.

@@ -56,6 +56,9 @@ r = r * 10 + d;
 - **Two singles:** XOR all, split by the lowest set bit of the XOR (LC 260).
 - **Power of two:** `n > 0 && (n & (n - 1)) == 0`.
 - **Subsets as bitmasks:** iterate `mask` from 0 to 2ⁿ − 1, test bit j with `mask >> j & 1`.
+- **Two singles instead of one:** XOR all, then split on `x & -x` (0260).
+- **Sum over all pairs:** count per bit, k · (n − k) (0477).
+- **Single-bit test:** `n > 0 && (n & (n-1)) == 0` (0231).
 
 ## ⚠️ Pitfalls
 - **Signed right shift** drags the sign bit in C++/Java; use `uint32_t` (or `>>>`).
@@ -72,9 +75,13 @@ r = r * 10 + d;
 | 0136 | [Single Number](0136-single-number/) | Easy | XOR | ✅ |
 | 0190 | [Reverse Bits](0190-reverse-bits/) | Easy | Shift and build | ✅ |
 | 0191 | [Number of 1 Bits](0191-number-of-1-bits/) | Easy | n & (n-1) | ✅ |
+| 0231 | [Power of Two](0231-power-of-two/) | Easy | n > 0 && n & (n-1) == 0 | ✅ |
 | 0268 | [Missing Number](0268-missing-number/) | Easy | XOR / sum formula | ✅ |
 | 0338 | [Counting Bits](0338-counting-bits/) | Easy | DP on bits | ✅ |
+| 0461 | [Hamming Distance](0461-hamming-distance/) | Easy | popcount(x ^ y) | ✅ |
 | 0007 | [Reverse Integer](0007-reverse-integer/) | Medium | Digit pop with overflow check | ✅ |
 | 0137 | [Single Number II](0137-single-number-ii/) | Medium | Bit counting mod 3 | ✅ |
 | 0201 | [Bitwise AND of Numbers Range](0201-bitwise-and-of-numbers-range/) | Medium | Common prefix | ✅ |
+| 0260 | [Single Number III](0260-single-number-iii/) | Medium | XOR all, split by lowest set bit | ✅ |
 | 0371 | [Sum of Two Integers](0371-sum-of-two-integers/) | Medium | XOR + carry | ✅ |
+| 0477 | [Total Hamming Distance](0477-total-hamming-distance/) | Medium | Per-bit ones × zeros | ✅ |

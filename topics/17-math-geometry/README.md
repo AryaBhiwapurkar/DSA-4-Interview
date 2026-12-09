@@ -68,6 +68,10 @@ if dx < 0 or (dx == 0 and dy < 0): dx, dy = -dx, -dy
 - **Counter-clockwise or 180° rotation:** a different pair of reflections.
 - **Infinite Game of Life:** a set of live cells instead of a grid.
 - **Rectangles instead of squares:** fix the diagonal and check the other two corners in a set.
+- **Fill instead of read a spiral:** same four-bound walk, writing 1..n² (0059).
+- **Base conversion with no zero digit:** subtract 1 before each `% 26` (0168).
+- **Huge exponent as digits:** a^(10e+d) = (a^e)^10 · a^d, reduce mod m at every step (0372).
+- **Two points fix an axis-aligned rectangle:** a diagonal pair plus a hash-set lookup of the other two corners (0939).
 
 ## ⚠️ Pitfalls
 - **Overflow:** `-INT_MIN`, `r * 10 + d`, intermediate products. Widen to `long long` or pre-check.
@@ -82,13 +86,21 @@ if dx < 0 or (dx == 0 and dy < 0): dx, dy = -dx, -dy
 |---|---------|------------|---------|--------|
 | 0009 | [Palindrome Number](0009-palindrome-number/) | Easy | Reverse half the number | ✅ |
 | 0066 | [Plus One](0066-plus-one/) | Easy | Carry from the end | ✅ |
+| 0168 | [Excel Sheet Column Title](0168-excel-sheet-column-title/) | Easy | Bijective base 26 (n-1 first) | ✅ |
 | 0202 | [Happy Number](0202-happy-number/) | Easy | Cycle detection (fast/slow) | ✅ |
+| 0415 | [Add Strings](0415-add-strings/) | Easy | Right-to-left digits with carry | ✅ |
+| 0867 | [Transpose Matrix](0867-transpose-matrix/) | Easy | New n × m matrix | ✅ |
+| 0029 | [Divide Two Integers](0029-divide-two-integers/) | Medium | Bit-shift long division | ✅ |
 | 0043 | [Multiply Strings](0043-multiply-strings/) | Medium | Grade-school multiplication | ✅ |
 | 0048 | [Rotate Image](0048-rotate-image/) | Medium | Transpose + reverse rows | ✅ |
 | 0050 | [Pow(x, n)](0050-powx-n/) | Medium | Fast exponentiation | ✅ |
 | 0054 | [Spiral Matrix](0054-spiral-matrix/) | Medium | Shrinking boundaries | ✅ |
+| 0059 | [Spiral Matrix II](0059-spiral-matrix-ii/) | Medium | Shrinking boundaries (fill) | ✅ |
 | 0073 | [Set Matrix Zeroes](0073-set-matrix-zeroes/) | Medium | First row/col as markers | ✅ |
 | 0172 | [Factorial Trailing Zeroes](0172-factorial-trailing-zeroes/) | Medium | Count factors of 5 | ✅ |
+| 0204 | [Count Primes](0204-count-primes/) | Medium | Sieve of Eratosthenes | ✅ |
 | 0289 | [Game of Life](0289-game-of-life/) | Medium | In-place state encoding | ✅ |
+| 0372 | [Super Pow](0372-super-pow/) | Medium | Modular power, exponent digit by digit | ✅ |
+| 0939 | [Minimum Area Rectangle](0939-minimum-area-rectangle/) | Medium | Diagonal pairs + point set | ✅ |
 | 2013 | [Detect Squares](2013-detect-squares/) | Medium | Point counts + diagonal | ✅ |
 | 0149 | [Max Points on a Line](0149-max-points-on-a-line/) | Hard | Slope hashmap (gcd) | ✅ |

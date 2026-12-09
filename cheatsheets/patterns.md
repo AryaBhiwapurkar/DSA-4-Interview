@@ -311,6 +311,9 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Wildcards with several meanings (`*` = ( ) or empty)** -> Track [lo, hi] range of open counts (0678)
 - **Unlimited stock trades** -> Sum every positive day-to-day change (0122)
 - **Constraints toward both neighbours** -> Left pass + right pass, combine with max (0135)
+- **Fewest intervals covering [0, T]** -> reach[start] = max end, then the Jump Game II sweep (1024, 1326)
+- **Split sorted values into consecutive runs of length ≥ 3** -> Extend a run ending at x−1 first, else start x,x+1,x+2 (0659)
+- **Groups of k consecutive values** -> Sorted counts, smallest value starts count[x] groups (0846, 1296)
 
 ## Intervals
 - **Overlapping intervals** -> Sort by start, merge (0056)
@@ -320,6 +323,12 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Max concurrent intervals (rooms)** -> Sorted starts & ends, or min-heap of ends (0253)
 - **Smallest interval containing each query** -> Sort queries offline, sweep + min-heap by size, lazy pop (1851)
 - **Sorted distinct ints into ranges** -> Scan while next == cur + 1 (watch INT_MAX + 1) (0228)
+- **Intersection of two sorted interval lists** -> Two pointers, advance the one that ends first (0986)
+- **Capacity or overlap along a line, small coordinates** -> Difference array + running sum (1094)
+- **Max chain / max non-overlapping (strict)** -> Sort by end, greedy (0646)
+- **Online booking without overlap** -> Sorted map, check predecessor and successor (0729)
+- **Stream of numbers → disjoint ranges** -> Sorted map start→end, merge left/right on add (0352)
+- **Outline or height profile of overlapping rectangles** -> Sweep edges + max-heap of (height, right), lazy pop (0218)
 
 ## Math & Geometry
 - **Integer palindrome, no strings** -> Reverse half; reject negatives and trailing zeros (0009)
@@ -332,6 +341,14 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **In-place matrix update needing old values** -> Flags in row 0 / col 0, or next state in bit 1 (0073, 0289)
 - **Count axis-aligned squares with a query point** -> Point counts, iterate diagonal corners (2013)
 - **Most collinear points** -> Anchor + gcd-reduced, sign-normalised slope map (0149)
+- **Fill a matrix in spiral order** -> Four shrinking bounds, write a counter (0059)
+- **Add numbers given as decimal strings** -> Two pointers from the right, loop while carry (0415)
+- **Divide without * / %** -> Subtract divisor << i from high bit to low, 64-bit abs, clamp INT_MIN / -1 (0029)
+- **Count primes below n** -> Sieve of Eratosthenes, mark from p² (0204)
+- **Number to spreadsheet column letters** -> n -= 1, then `'A' + n % 26`, n /= 26 (0168)
+- **a^b mod m with b as a digit array** -> res = res^10 · a^d per digit (0372)
+- **Transpose a non-square matrix** -> New n × m grid, t[c][r] = m[r][c] (0867)
+- **Smallest axis-aligned rectangle from points** -> Diagonal pairs + set lookup of the other corners (0939)
 
 ## Bit Manipulation
 - **Every element twice except one** -> XOR all (0136)
@@ -344,3 +361,22 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Add numbers given as strings** -> Right-to-left with carry, loop while carry remains (0067)
 - **Reverse digits with 32-bit overflow** -> Check r against INT_MAX / 10 before pushing (0007)
 - **AND of a whole range** -> Common binary prefix of left and right (0201)
+- **Is n a power of two** -> n > 0 && n & (n-1) == 0 (0231)
+- **Two numbers appear once, the rest twice** -> XOR all, split by lowest set bit `x & -x` (0260)
+- **Bits that differ between two numbers** -> popcount(x ^ y) (0461)
+- **Sum of pairwise Hamming distances** -> Per bit: ones × zeros (0477)
+
+## Design
+- **O(1) cache, evict least frequent then least recent** -> key map + freq → LRU list buckets + minFreq (0460)
+- **Stack that can also remove its max** -> Stack + max-heap sharing ids, lazy deletion (0716)
+- **Count events in the last N seconds** -> Queue of timestamps; huge traffic → N ring buckets (time, count) (0362)
+- **Did this move win the n × n game?** -> ±1 counters per row/col/diagonal, win at |count| == n (0348)
+- **Bounded FIFO reusing slots** -> Ring buffer: array + head + count (0622)
+- **Build a hash map from scratch** -> Prime bucket count + separate chaining (0706)
+
+## Advanced Data Structures
+- **Range sum with point updates, interleaved** -> Fenwick tree or segment tree (0307)
+- **For each element, count smaller/larger elements after it** -> Right-to-left Fenwick tree over compressed ranks, or merge sort with indices (0315)
+- **Count pairs i < j with a condition like a[i] > 2·a[j]** -> Merge sort, count with a two-pointer pass between the sorted halves, then merge (0493)
+- **Max overlap / k-booking over coordinates up to 10⁹** -> Difference map sweep (+1 start, −1 end), or dynamic segment tree with lazy max (0732)
+- **Add / remove / query covered half-open ranges** -> Ordered map of disjoint merged intervals, or a sorted boundary list + bisect (0715)

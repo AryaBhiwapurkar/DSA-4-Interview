@@ -92,4 +92,4 @@ Work ring by ring. For each offset, cycle the four cells top → right → botto
 ## Follow-ups
 - **Walk the matrix in rings:** [LC 0054 Spiral Matrix](../0054-spiral-matrix/)
 - **Rotate a 1-D array by reversals:** [LC 0189 Rotate Array](../../01-arrays-hashing/0189-rotate-array/)
-- **Non-square transpose:** LC 0867 Transpose Matrix (not added yet). Needs a new m × n → n × m matrix.
+- **Non-square transpose:** [LC 0867 Transpose Matrix](../0867-transpose-matrix/). Needs a new m × n → n × m matrix.

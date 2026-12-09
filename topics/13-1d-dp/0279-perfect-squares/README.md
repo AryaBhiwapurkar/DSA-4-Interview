@@ -92,4 +92,4 @@ n = 13.
 ## Follow-ups
 - **General coins:** [LC 0322 Coin Change](../0322-coin-change/)
 - **Count ways instead of min:** [LC 0518 Coin Change II](../../14-2d-dp/0518-coin-change-ii/)
-- **Number theory warm-up:** LC 0204 Count Primes (not added yet)
+- **Number theory warm-up:** [LC 0204 Count Primes](../../17-math-geometry/0204-count-primes/)

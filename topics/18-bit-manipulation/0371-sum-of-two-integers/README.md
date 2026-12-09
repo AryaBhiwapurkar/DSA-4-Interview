@@ -92,4 +92,4 @@ b = 0 → a = 101 = **5**.
 - **Binary strings instead of ints:** [LC 0067 Add Binary](../0067-add-binary/)
 - **Digits in linked lists:** [LC 0002 Add Two Numbers](../../06-linked-list/0002-add-two-numbers/)
 - **Subtract:** a + (~b + 1), using the same adder.
-- **Divide without * / %:** LC 0029 Divide Two Integers (not added yet). Shifted subtraction.
+- **Divide without * / %:** [LC 0029 Divide Two Integers](../../17-math-geometry/0029-divide-two-integers/). Shifted subtraction.
