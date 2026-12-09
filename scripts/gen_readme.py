@@ -482,44 +482,17 @@ if unindexed:
 
 
 def lists_str(s):
-    return ", ".join(x for x, f in (("NC150", "N"), ("TI150", "T"), ("Extra", "X")) if f in s)
+    return ", ".join(x for x, f in (("NC150", "N"), ("TI150", "T")) if f in s)
 
 
-out = []
-out.append("# DSA-4-Interview\n")
-out.append("Personal DSA interview revision repo. Each problem has an interview-style README plus C++ and Python solutions (Go too for problems added before November 2026). See [CLAUDE.md](CLAUDE.md) for conventions.\n")
-out.append("## Progress\n")
-out.append("| List | Problems | Done |")
-out.append("|------|---------:|-----:|")
-out.append(f"| NeetCode 150 (NC150) | {nc} | {sum(1 for r in rows if 'N' in r[5] and r[1] in DONE)} |")
-out.append(f"| LeetCode Top Interview 150 (TI150) | {ti} | {sum(1 for r in rows if 'T' in r[5] and r[1] in DONE)} |")
-out.append(f"| In both lists | {both} | {sum(1 for r in rows if r[5] == 'NT' and r[1] in DONE)} |")
-out.append(f"| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | {xx} | {sum(1 for r in rows if 'X' in r[5] and r[1] in DONE)} |")
-out.append(f"| **Unique total** | **{total}** | **{done}** |")
-out.append("")
-out.append("Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.md)\n")
-out.append("## Topics\n")
-out.append("| Topic | Core (NC150/TI150) | Core done | Wave 2 | Wave 2 done |")
-out.append("|-------|---------:|-----:|---------:|-----:|")
-
-
-def is_x(r):
-    return r[5] == "X"
+def counts(tr):
+    c = Counter(r[3] for r in tr)
+    return c["E"], c["M"], c["H"]
 
 
 def topic_link(folder, name):
     label = f"{folder[:2]}. {name}"
     return f"[{label}](topics/{folder}/)" if (ROOT / "topics" / folder).is_dir() else label
-
-
-for i, (folder, name) in enumerate(TOPICS, 1):
-    core = [r for r in rows if r[0] == i and not is_x(r)]
-    ext = [r for r in rows if r[0] == i and is_x(r)]
-    core_done = sum(r[1] in DONE for r in core)
-    ext_done = sum(r[1] in DONE for r in ext)
-    out.append(f"| {topic_link(folder, name)} | {len(core) or '–'} | {core_done if core else '–'} | {len(ext)} | {ext_done} |")
-out.append("")
-out.append("Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Easy → Hard, then by number.\n")
 
 
 def table(tr):
@@ -532,18 +505,34 @@ def table(tr):
     return lines
 
 
+e, m, h = counts(rows)
+out = []
+out.append("# DSA-4-Interview\n")
+out.append("Personal DSA interview revision repo. Each problem has an interview-style README plus C++ and Python solutions (Go too for older problems). See [CLAUDE.md](CLAUDE.md) for conventions.\n")
+out.append("## Progress\n")
+out.append("| Topics | Problems | Easy | Medium | Hard | Done |")
+out.append("|-------:|---------:|-----:|-------:|-----:|-----:|")
+out.append(f"| {len(TOPICS)} | {total} | {e} | {m} | {h} | {done} |")
+out.append("")
+out.append(f"Includes all of NeetCode 150 and LeetCode Top Interview 150 ({both} problems are in both), tagged NC150 / TI150 in the Lists column.\n")
+out.append("Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.md)\n")
+out.append("## Topics\n")
+out.append("| Topic | Problems | Easy | Medium | Hard | Done |")
+out.append("|-------|---------:|-----:|-------:|-----:|-----:|")
 for i, (folder, name) in enumerate(TOPICS, 1):
-    core = [r for r in rows if r[0] == i and not is_x(r)]
-    ext = [r for r in rows if r[0] == i and is_x(r)]
+    tr = [r for r in rows if r[0] == i]
+    te, tm, th = counts(tr)
+    out.append(f"| {topic_link(folder, name)} | {len(tr)} | {te} | {tm} | {th} | {sum(r[1] in DONE for r in tr)} |")
+out.append("")
+out.append("Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Easy → Hard, then by number.\n")
+
+for i, (folder, name) in enumerate(TOPICS, 1):
+    tr = [r for r in rows if r[0] == i]
+    te, tm, th = counts(tr)
     out.append(f"## {folder[:2]}. {name}\n")
-    if core:
-        out.append(f"**Core (NC150 / TI150):** {sum(r[1] in DONE for r in core)}/{len(core)} done\n")
-        out += table(core)
-        out.append("")
-    if ext:
-        out.append(f"**Wave 2 extras:** {sum(r[1] in DONE for r in ext)}/{len(ext)} done\n")
-        out += table(ext)
-        out.append("")
+    out.append(f"**{sum(r[1] in DONE for r in tr)}/{len(tr)} done** · {te} Easy · {tm} Medium · {th} Hard\n")
+    out += table(tr)
+    out.append("")
 
 (ROOT / "README.md").write_text("\n".join(out))
 print(f"README.md: nc={nc} ti={ti} both={both} extras={xx} total={total} done={done}")
