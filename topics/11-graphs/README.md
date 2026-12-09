@@ -108,6 +108,13 @@ def find(x):
 - **Count components with Union-Find:** start at n, decrement on each successful union (0323).
 - **Tree check:** exactly n - 1 edges and no failed union (0261).
 - **Deep copy:** old → new map doubles as the visited set (0133).
+- **Nearest source for every cell:** multi-source BFS seeded with all sources at distance 0 (0542, 0286); a **sum** over all sources needs one BFS per source (0317).
+- **Bipartite check:** 2-colour by BFS; a same-colour edge means an odd cycle (0785).
+- **Centre of a tree:** trim leaves layer by layer; the last 1-2 nodes are the roots of minimum height (0310).
+- **Label islands, then combine:** give each island an id and a size, then each 0 sums its distinct neighbour ids (0827).
+- **Equalities then inequalities:** union every `==` first, then check each `!=` against the components (0990).
+- **Online Union-Find:** cells added one at a time; count +1 per new land, -1 per successful union (0305).
+- **All-pairs reachability on small n:** Floyd–Warshall with booleans, O(n³) (1462).
 
 ## ⚠️ Pitfalls
 - **Python recursion limit** (~1000) on grids up to 300 × 300: use an explicit stack or BFS.
@@ -120,6 +127,7 @@ def find(x):
 
 | # | Problem | Difficulty | Pattern | Status |
 |---|---------|------------|---------|--------|
+| 0463 | [Island Perimeter](0463-island-perimeter/) | Easy | Count exposed sides per cell | ✅ |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/) | Medium | DFS from border | ✅ |
 | 0133 | [Clone Graph](0133-clone-graph/) | Medium | DFS + hashmap old→new | ✅ |
 | 0200 | [Number of Islands](0200-number-of-islands/) | Medium | Grid DFS/BFS flood fill | ✅ |
@@ -127,12 +135,24 @@ def find(x):
 | 0210 | [Course Schedule II](0210-course-schedule-ii/) | Medium | Topological sort | ✅ |
 | 0261 | [Graph Valid Tree](0261-graph-valid-tree/) | Medium | n-1 edges + connected | ✅ |
 | 0286 | [Walls and Gates](0286-walls-and-gates/) | Medium | Multi-source BFS | ✅ |
+| 0310 | [Minimum Height Trees](0310-minimum-height-trees/) | Medium | Leaf trimming (tree centre) | ✅ |
 | 0323 | [Number of Connected Components in an Undirected Graph](0323-number-of-connected-components-in-an-undirected-graph/) | Medium | Union-Find / DFS | ✅ |
 | 0399 | [Evaluate Division](0399-evaluate-division/) | Medium | Weighted graph DFS / weighted Union-Find | ✅ |
 | 0417 | [Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow/) | Medium | Reverse DFS from both oceans | ✅ |
 | 0433 | [Minimum Genetic Mutation](0433-minimum-genetic-mutation/) | Medium | BFS over strings | ✅ |
+| 0542 | [01 Matrix](0542-01-matrix/) | Medium | Multi-source BFS from 0s | ✅ |
+| 0547 | [Number of Provinces](0547-number-of-provinces/) | Medium | DFS components / Union-Find | ✅ |
 | 0684 | [Redundant Connection](0684-redundant-connection/) | Medium | Union-Find | ✅ |
 | 0695 | [Max Area of Island](0695-max-area-of-island/) | Medium | Grid DFS | ✅ |
+| 0752 | [Open the Lock](0752-open-the-lock/) | Medium | BFS on implicit state graph | ✅ |
+| 0785 | [Is Graph Bipartite?](0785-is-graph-bipartite/) | Medium | BFS 2-colouring | ✅ |
 | 0909 | [Snakes and Ladders](0909-snakes-and-ladders/) | Medium | BFS on board | ✅ |
+| 0990 | [Satisfiability of Equality Equations](0990-satisfiability-of-equality-equations/) | Medium | Union-Find, == then != | ✅ |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/) | Medium | Multi-source BFS | ✅ |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/) | Medium | Flood from border | ✅ |
+| 1306 | [Jump Game III](1306-jump-game-iii/) | Medium | BFS over indices | ✅ |
+| 1462 | [Course Schedule IV](1462-course-schedule-iv/) | Medium | Floyd–Warshall reachability | ✅ |
 | 0127 | [Word Ladder](0127-word-ladder/) | Hard | BFS with wildcard buckets | ✅ |
+| 0305 | [Number of Islands II](0305-number-of-islands-ii/) | Hard | Online Union-Find | ✅ |
+| 0317 | [Shortest Distance from All Buildings](0317-shortest-distance-from-all-buildings/) | Hard | BFS per building + reach count | ✅ |
+| 0827 | [Making A Large Island](0827-making-a-large-island/) | Hard | Label islands + sizes, try each 0 | ✅ |

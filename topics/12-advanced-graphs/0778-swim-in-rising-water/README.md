@@ -90,6 +90,6 @@ Example 1: `[[0,2],[1,3]]`.
 - Bonus: mention the Union-Find alternative (add cells in height order until start and end connect).
 
 ## Follow-ups
-- **Minimize the max height difference between steps:** LC 1631 Path With Minimum Effort (not added yet). The same minimax Dijkstra on edge weights.
+- **Minimize the max height difference between steps:** [LC 1631 Path With Minimum Effort](../1631-path-with-minimum-effort/). The same minimax Dijkstra on edge weights.
 - **Sum-of-weights version:** [LC 0743 Network Delay Time](../0743-network-delay-time/)
 - **Water flowing downhill to borders:** [LC 0417 Pacific Atlantic Water Flow](../../11-graphs/0417-pacific-atlantic-water-flow/)

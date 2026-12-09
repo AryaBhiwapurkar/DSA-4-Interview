@@ -88,4 +88,4 @@ Decrement on every successful union.
 ## Follow-ups
 - **Grid version:** [LC 0200 Number of Islands](../0200-number-of-islands/)
 - **Is it a single tree?** [LC 0261 Graph Valid Tree](../0261-graph-valid-tree/)
-- **Adjacency-matrix input:** LC 0547 Number of Provinces (not added yet)
+- **Adjacency-matrix input:** [LC 0547 Number of Provinces](../0547-number-of-provinces/)

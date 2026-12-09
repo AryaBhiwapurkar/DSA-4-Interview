@@ -93,4 +93,4 @@ Example 1
 
 ## Follow-ups
 - **Distances instead of a single time:** [LC 0286 Walls and Gates](../0286-walls-and-gates/)
-- **Nearest 0 for every cell:** LC 0542 01 Matrix (not added yet)
+- **Nearest 0 for every cell:** [LC 0542 01 Matrix](../0542-01-matrix/)

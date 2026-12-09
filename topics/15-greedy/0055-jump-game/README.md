@@ -93,5 +93,5 @@ Walk backwards; whenever i can reach the current goal, move the goal to i. Answe
 
 ## Follow-ups
 - **Minimum number of jumps:** [LC 0045 Jump Game II](../0045-jump-game-ii/)
-- **Jump left or right by exactly nums[i]:** LC 1306 Jump Game III (not added yet). BFS/DFS.
+- **Jump left or right by exactly nums[i]:** [LC 1306 Jump Game III](../../11-graphs/1306-jump-game-iii/). BFS/DFS.
 - **Jumps within [minJump, maxJump] onto '0' cells:** LC 1871 Jump Game VII (not added yet). Sliding window over reachable cells.

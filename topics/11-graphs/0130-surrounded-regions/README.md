@@ -88,6 +88,6 @@ Example 1
 - Linear complexity and in-place marking.
 
 ## Follow-ups
-- **Count enclosed land cells:** LC 1020 Number of Enclaves (not added yet), same border flood.
+- **Count enclosed land cells:** [LC 1020 Number of Enclaves](../1020-number-of-enclaves/), same border flood.
 - **Two borders, reverse flow:** [LC 0417 Pacific Atlantic Water Flow](../0417-pacific-atlantic-water-flow/)
 - **Count regions instead:** [LC 0200 Number of Islands](../0200-number-of-islands/)

@@ -101,5 +101,5 @@ max(dist) = **3**.
 ## Follow-ups
 - **At most k edges allowed:** [LC 0787 Cheapest Flights Within K Stops](../0787-cheapest-flights-within-k-stops/)
 - **Path cost is the max cell, not the sum:** [LC 0778 Swim in Rising Water](../0778-swim-in-rising-water/)
-- **Maximize a product of probabilities:** LC 1514 Path with Maximum Probability (not added yet). Same Dijkstra with a max-heap.
+- **Maximize a product of probabilities:** [LC 1514 Path with Maximum Probability](../1514-path-with-maximum-probability/). Same Dijkstra with a max-heap.
 - **Negative weights?** Bellman-Ford, which can also detect negative cycles.

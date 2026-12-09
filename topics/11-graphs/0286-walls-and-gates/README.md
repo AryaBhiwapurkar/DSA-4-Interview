@@ -90,5 +90,5 @@ Example 1 (row, col)
 
 ## Follow-ups
 - **Spreading with a time answer:** [LC 0994 Rotting Oranges](../0994-rotting-oranges/)
-- **Distance to nearest 0 in a binary matrix:** LC 0542 01 Matrix (not added yet)
-- **Sum of distances to all buildings:** LC 0317 Shortest Distance from All Buildings (not added yet), one BFS per building.
+- **Distance to nearest 0 in a binary matrix:** [LC 0542 01 Matrix](../0542-01-matrix/)
+- **Sum of distances to all buildings:** [LC 0317 Shortest Distance from All Buildings](../0317-shortest-distance-from-all-buildings/), one BFS per building.

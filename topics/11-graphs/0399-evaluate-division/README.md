@@ -96,4 +96,4 @@ Example 1, query `a / c`
 
 ## Follow-ups
 - **Many queries:** weighted Union-Find (approach 2) or precompute all pairs with Floyd-Warshall (V ≤ 40).
-- **Equality / inequality constraints only:** LC 0990 Satisfiability of Equality Equations (not added yet), plain Union-Find.
+- **Equality / inequality constraints only:** [LC 0990 Satisfiability of Equality Equations](../0990-satisfiability-of-equality-equations/), plain Union-Find.

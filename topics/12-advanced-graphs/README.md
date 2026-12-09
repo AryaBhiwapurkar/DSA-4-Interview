@@ -79,6 +79,9 @@ return route[::-1]
 - **Kruskal vs Prim:** Kruskal = sort edges + DSU, best for sparse explicit edges; Prim with an array = O(n²), best for dense or complete graphs.
 - **Topological sort from comparisons:** first differing letter of adjacent words gives one edge (0269).
 - **Lexicographically smallest Eulerian path:** sort the adjacency lists, then Hierholzer (0332).
+- **Maximise a product of probabilities:** max-heap Dijkstra with `p * w` (weights ≤ 1 keep it monotone) (1514).
+- **Bridges:** Tarjan disc/low; tree edge u→v is a bridge iff `low[v] > disc[u]` (1192).
+- **Verify a custom order:** rank map + compare adjacent words only (0953).
 
 ## ⚠️ Pitfalls
 - **Dijkstra with negative edges** is wrong; use Bellman-Ford.
@@ -91,9 +94,13 @@ return route[::-1]
 
 | # | Problem | Difficulty | Pattern | Status |
 |---|---------|------------|---------|--------|
+| 0953 | [Verifying an Alien Dictionary](0953-verifying-an-alien-dictionary/) | Easy | Rank map, adjacent pairs | ✅ |
 | 0743 | [Network Delay Time](0743-network-delay-time/) | Medium | Dijkstra | ✅ |
 | 0787 | [Cheapest Flights Within K Stops](0787-cheapest-flights-within-k-stops/) | Medium | Bellman-Ford, k+1 rounds | ✅ |
+| 1514 | [Path with Maximum Probability](1514-path-with-maximum-probability/) | Medium | Max-heap Dijkstra, multiply | ✅ |
 | 1584 | [Min Cost to Connect All Points](1584-min-cost-to-connect-all-points/) | Medium | MST (Prim's) | ✅ |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/) | Medium | Dijkstra on max edge | ✅ |
 | 0269 | [Alien Dictionary](0269-alien-dictionary/) | Hard | Topological sort on chars | ✅ |
 | 0332 | [Reconstruct Itinerary](0332-reconstruct-itinerary/) | Hard | Hierholzer (Eulerian path) | ✅ |
 | 0778 | [Swim in Rising Water](0778-swim-in-rising-water/) | Hard | Dijkstra on max edge | ✅ |
+| 1192 | [Critical Connections in a Network](1192-critical-connections-in-a-network/) | Hard | Tarjan's bridges | ✅ |

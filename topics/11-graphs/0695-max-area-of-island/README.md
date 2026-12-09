@@ -92,5 +92,5 @@ Example 1, row-major scan
 
 ## Follow-ups
 - **Count islands:** [LC 0200 Number of Islands](../0200-number-of-islands/)
-- **Flip one 0 to maximise the island:** LC 0827 Making A Large Island (not added yet), label islands with ids and sizes first.
-- **Perimeter of one island:** LC 0463 Island Perimeter (not added yet)
+- **Flip one 0 to maximise the island:** [LC 0827 Making A Large Island](../0827-making-a-large-island/), label islands with ids and sizes first.
+- **Perimeter of one island:** [LC 0463 Island Perimeter](../0463-island-perimeter/)

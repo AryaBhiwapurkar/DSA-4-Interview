@@ -24,6 +24,7 @@ C++17 (`#include <bits/stdc++.h>`), Python 3.10+, Go (stdlib only).
 | Remove value in place | `a.erase(remove(a.begin(), a.end(), v), a.end());` | `a[:] = [x for x in a if x != v]` | `a = slices.DeleteFunc(a, func(x int) bool { return x == v })` |
 | Replace contents in place | `a = b;` (by-ref param) | `a[:] = b` (not `a = b`) | `copy(a, b)` |
 | Consecutive pairs | `for (i = 1; i < n; i++)` use `a[i-1], a[i]` | `for x, y in zip(a, a[1:]):` | `for i := 1; i < len(a); i++` |
+| Is the range sorted | `is_sorted(a.begin(), a.end())` | `all(x <= y for x, y in zip(a, a[1:]))` | `slices.IsSorted(a)` |
 | Any / all match | `any_of(a.begin(), a.end(), pred)` / `all_of` | `any(p(x) for x in a)` / `all(...)` | `slices.ContainsFunc(a, pred)` / loop |
 | Prefix sums with leading 0 | `partial_sum(a.begin(), a.end(), P.begin() + 1)` on `P(n + 1)` | `list(accumulate(a, initial=0))` | loop: `P[i+1] = P[i] + a[i]` |
 | Next permutation in place | `next_permutation(a.begin(), a.end())` (false after wrapping) | no built-in: pivot + swap + reverse | no built-in |
@@ -294,6 +295,7 @@ Python and Go strings are immutable; C++ `std::string` is mutable.
 | Flatten a cell | `r * n + c` | `r * n + c` / `divmod(id, n)` | `r*n + c` |
 | Multi-source BFS seed | push every source before the loop | `deque((r, c) for ... if g[r][c] == 0)` | append every source to `q` first |
 | Pointer-identity map (clone) | `unordered_map<Node*, Node*>` | `dict[Node, Node]` (identity hash) | `map[*Node]*Node` |
+| Adjacency with edge ids (bridges, parallel edges) | `vector<vector<pair<int,int>>> adj(n);` `adj[u].push_back({v, id});` | `adj[u].append((v, i))` | `adj[u] = append(adj[u], [2]int{v, i})` |
 
 ## Bits
 

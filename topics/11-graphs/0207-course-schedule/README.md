@@ -90,4 +90,4 @@ BFS from all in-degree-0 nodes, peeling them off.
 ## Follow-ups
 - **Return an order:** [LC 0210 Course Schedule II](../0210-course-schedule-ii/)
 - **Order of letters from a sorted dictionary:** [LC 0269 Alien Dictionary](../../12-advanced-graphs/0269-alien-dictionary/)
-- **Answer many "is a a prerequisite of b?" queries:** LC 1462 Course Schedule IV (not added yet), transitive closure.
+- **Answer many "is a a prerequisite of b?" queries:** [LC 1462 Course Schedule IV](../1462-course-schedule-iv/), transitive closure.

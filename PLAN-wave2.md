@@ -1,6 +1,6 @@
 # Wave 2 Plan: Interview Problems Beyond NC150 / TI150
 
-Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-5 done (2026-12-09).
+Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-6 done (2026-12-09).
 
 ## Decisions
 - One list: the old Tier 1 and Tier 2 are merged. Rare and near-duplicate problems (old Tier 3) are **left out** and stay as "(not added yet)" mentions.
@@ -19,7 +19,7 @@ Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batch
 | 3 ✅ | 05 Binary Search, 06 Linked List | 22 |
 | 4 ✅ | 07 Trees | 24 |
 | 5 ✅ | 08 Tries, 09 Heap, 10 Backtracking | 21 |
-| 6 | 11 Graphs, 12 Advanced Graphs | 17 |
+| 6 ✅ | 11 Graphs, 12 Advanced Graphs | 17 |
 | 7 | 13 1-D DP, 14 2-D DP | 24 |
 | 8 | 15 Greedy, 16 Intervals, 17 Math & Geometry, 18 Bit Manipulation | 22 |
 | 9 | 19 Design (new), 20 Advanced Data Structures (new) | 11 |
@@ -173,25 +173,25 @@ Each batch gets one commit per topic, then one "index, cheatsheets, backfill" co
 ## Batch 6
 
 ### 11 Graphs (13)
-- [ ] 0547 Number of Provinces
-- [ ] 0542 01 Matrix
-- [ ] 0752 Open the Lock
-- [ ] 0785 Is Graph Bipartite? *
-- [ ] 0310 Minimum Height Trees *
-- [ ] 0827 Making A Large Island
-- [ ] 0463 Island Perimeter
-- [ ] 1462 Course Schedule IV
-- [ ] 1020 Number of Enclaves
-- [ ] 1306 Jump Game III
-- [ ] 0990 Satisfiability of Equality Equations
-- [ ] 0305 Number of Islands II (P)
-- [ ] 0317 Shortest Distance from All Buildings (P)
+- [x] 0547 Number of Provinces
+- [x] 0542 01 Matrix
+- [x] 0752 Open the Lock
+- [x] 0785 Is Graph Bipartite? *
+- [x] 0310 Minimum Height Trees *
+- [x] 0827 Making A Large Island
+- [x] 0463 Island Perimeter
+- [x] 1462 Course Schedule IV
+- [x] 1020 Number of Enclaves
+- [x] 1306 Jump Game III
+- [x] 0990 Satisfiability of Equality Equations
+- [x] 0305 Number of Islands II (P)
+- [x] 0317 Shortest Distance from All Buildings (P)
 
 ### 12 Advanced Graphs (4)
-- [ ] 1631 Path With Minimum Effort
-- [ ] 1514 Path with Maximum Probability
-- [ ] 1192 Critical Connections in a Network *
-- [ ] 0953 Verifying an Alien Dictionary
+- [x] 1631 Path With Minimum Effort
+- [x] 1514 Path with Maximum Probability
+- [x] 1192 Critical Connections in a Network *
+- [x] 0953 Verifying an Alien Dictionary
 
 ## Batch 7
 

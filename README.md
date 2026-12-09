@@ -9,8 +9,8 @@ Personal DSA interview revision repo. Each problem has an interview-style README
 | NeetCode 150 (NC150) | 150 | 150 |
 | LeetCode Top Interview 150 (TI150) | 150 | 150 |
 | In both lists | 77 | 77 |
-| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 111 |
-| **Unique total** | **408** | **334** |
+| Wave 2: Interview Extras ([plan](PLAN-wave2.md)) | 185 | 128 |
+| **Unique total** | **408** | **351** |
 
 Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.md)
 
@@ -28,8 +28,8 @@ Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.
 | [08. Tries](topics/08-tries/) | 3 | 3 | 3 | 3 |
 | [09. Heap / Priority Queue](topics/09-heap-priority-queue/) | 9 | 9 | 10 | 10 |
 | [10. Backtracking](topics/10-backtracking/) | 11 | 11 | 8 | 8 |
-| [11. Graphs](topics/11-graphs/) | 16 | 16 | 13 | 0 |
-| [12. Advanced Graphs](topics/12-advanced-graphs/) | 6 | 6 | 4 | 0 |
+| [11. Graphs](topics/11-graphs/) | 16 | 16 | 13 | 13 |
+| [12. Advanced Graphs](topics/12-advanced-graphs/) | 6 | 6 | 4 | 4 |
 | [13. 1-D Dynamic Programming](topics/13-1d-dp/) | 12 | 12 | 11 | 0 |
 | [14. 2-D Dynamic Programming](topics/14-2d-dp/) | 17 | 17 | 13 | 0 |
 | [15. Greedy](topics/15-greedy/) | 11 | 11 | 4 | 0 |
@@ -426,23 +426,23 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0994 | [Rotting Oranges](topics/11-graphs/0994-rotting-oranges/) | Medium | Multi-source BFS | NC150 | ✅ |
 | 0127 | [Word Ladder](topics/11-graphs/0127-word-ladder/) | Hard | BFS with wildcard buckets | NC150, TI150 | ✅ |
 
-**Wave 2 extras:** 0/13 done
+**Wave 2 extras:** 13/13 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0463 | Island Perimeter | Easy | Count edges per land cell | Extra | ⬜ |
-| 0310 | Minimum Height Trees | Medium | Peel leaves (topological trim) | Extra | ⬜ |
-| 0542 | 01 Matrix | Medium | Multi-source BFS from zeros | Extra | ⬜ |
-| 0547 | Number of Provinces | Medium | DFS / union-find components | Extra | ⬜ |
-| 0752 | Open the Lock | Medium | BFS over states | Extra | ⬜ |
-| 0785 | Is Graph Bipartite? | Medium | 2-coloring BFS/DFS | Extra | ⬜ |
-| 0990 | Satisfiability of Equality Equations | Medium | Union-find, then check != | Extra | ⬜ |
-| 1020 | Number of Enclaves | Medium | Flood fill from the border | Extra | ⬜ |
-| 1306 | Jump Game III | Medium | BFS/DFS over indices | Extra | ⬜ |
-| 1462 | Course Schedule IV | Medium | Topological order + reachability sets | Extra | ⬜ |
-| 0305 | Number of Islands II | Hard | Online union-find | Extra | ⬜ |
-| 0317 | Shortest Distance from All Buildings | Hard | BFS from each building, sum distances | Extra | ⬜ |
-| 0827 | Making A Large Island | Hard | Label islands, try each zero | Extra | ⬜ |
+| 0463 | [Island Perimeter](topics/11-graphs/0463-island-perimeter/) | Easy | Count edges per land cell | Extra | ✅ |
+| 0310 | [Minimum Height Trees](topics/11-graphs/0310-minimum-height-trees/) | Medium | Peel leaves (topological trim) | Extra | ✅ |
+| 0542 | [01 Matrix](topics/11-graphs/0542-01-matrix/) | Medium | Multi-source BFS from zeros | Extra | ✅ |
+| 0547 | [Number of Provinces](topics/11-graphs/0547-number-of-provinces/) | Medium | DFS / union-find components | Extra | ✅ |
+| 0752 | [Open the Lock](topics/11-graphs/0752-open-the-lock/) | Medium | BFS over states | Extra | ✅ |
+| 0785 | [Is Graph Bipartite?](topics/11-graphs/0785-is-graph-bipartite/) | Medium | 2-coloring BFS/DFS | Extra | ✅ |
+| 0990 | [Satisfiability of Equality Equations](topics/11-graphs/0990-satisfiability-of-equality-equations/) | Medium | Union-find, then check != | Extra | ✅ |
+| 1020 | [Number of Enclaves](topics/11-graphs/1020-number-of-enclaves/) | Medium | Flood fill from the border | Extra | ✅ |
+| 1306 | [Jump Game III](topics/11-graphs/1306-jump-game-iii/) | Medium | BFS/DFS over indices | Extra | ✅ |
+| 1462 | [Course Schedule IV](topics/11-graphs/1462-course-schedule-iv/) | Medium | Topological order + reachability sets | Extra | ✅ |
+| 0305 | [Number of Islands II](topics/11-graphs/0305-number-of-islands-ii/) | Hard | Online union-find | Extra | ✅ |
+| 0317 | [Shortest Distance from All Buildings](topics/11-graphs/0317-shortest-distance-from-all-buildings/) | Hard | BFS from each building, sum distances | Extra | ✅ |
+| 0827 | [Making A Large Island](topics/11-graphs/0827-making-a-large-island/) | Hard | Label islands, try each zero | Extra | ✅ |
 
 ## 12. Advanced Graphs
 
@@ -457,14 +457,14 @@ Status: ✅ done · ⬜ not added yet. Within each table, problems are sorted Ea
 | 0332 | [Reconstruct Itinerary](topics/12-advanced-graphs/0332-reconstruct-itinerary/) | Hard | Hierholzer (Eulerian path) | NC150 | ✅ |
 | 0778 | [Swim in Rising Water](topics/12-advanced-graphs/0778-swim-in-rising-water/) | Hard | Dijkstra on max edge | NC150 | ✅ |
 
-**Wave 2 extras:** 0/4 done
+**Wave 2 extras:** 4/4 done
 
 | # | Problem | Difficulty | Pattern | Lists | Status |
 |---|---------|------------|---------|-------|--------|
-| 0953 | Verifying an Alien Dictionary | Easy | Rank map, compare neighbours | Extra | ⬜ |
-| 1514 | Path with Maximum Probability | Medium | Dijkstra with max-heap of probability | Extra | ⬜ |
-| 1631 | Path With Minimum Effort | Medium | Dijkstra on max edge / binary search | Extra | ⬜ |
-| 1192 | Critical Connections in a Network | Hard | Tarjan bridges (low-link) | Extra | ⬜ |
+| 0953 | [Verifying an Alien Dictionary](topics/12-advanced-graphs/0953-verifying-an-alien-dictionary/) | Easy | Rank map, compare neighbours | Extra | ✅ |
+| 1514 | [Path with Maximum Probability](topics/12-advanced-graphs/1514-path-with-maximum-probability/) | Medium | Dijkstra with max-heap of probability | Extra | ✅ |
+| 1631 | [Path With Minimum Effort](topics/12-advanced-graphs/1631-path-with-minimum-effort/) | Medium | Dijkstra on max edge / binary search | Extra | ✅ |
+| 1192 | [Critical Connections in a Network](topics/12-advanced-graphs/1192-critical-connections-in-a-network/) | Hard | Tarjan bridges (low-link) | Extra | ✅ |
 
 ## 13. 1-D Dynamic Programming
 

@@ -95,4 +95,4 @@ Example 1 (jumps: 2 → 15, 14 → 35, 17 → 13)
 
 ## Follow-ups
 - **BFS on an implicit string graph:** [LC 0433 Minimum Genetic Mutation](../0433-minimum-genetic-mutation/)
-- **Reachability with jumps of fixed size:** LC 1306 Jump Game III (not added yet)
+- **Reachability with jumps of fixed size:** [LC 1306 Jump Game III](../1306-jump-game-iii/)

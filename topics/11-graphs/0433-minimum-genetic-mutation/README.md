@@ -91,5 +91,5 @@ Example 2
 
 ## Follow-ups
 - **Bigger alphabet and longer words, count path length:** [LC 0127 Word Ladder](../0127-word-ladder/)
-- **Wheel lock with dead ends:** LC 0752 Open the Lock (not added yet), same BFS.
+- **Wheel lock with dead ends:** [LC 0752 Open the Lock](../0752-open-the-lock/), same BFS.
 - **Bidirectional BFS** to cut the frontier size on large inputs.

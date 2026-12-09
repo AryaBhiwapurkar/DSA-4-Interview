@@ -109,5 +109,5 @@ Example 1. Edges: w→e, e→r, r→t, t→f.
 ## Follow-ups
 - **Plain topo sort over a given edge list:** [LC 0210 Course Schedule II](../../11-graphs/0210-course-schedule-ii/)
 - **Just detect whether an order exists:** [LC 0207 Course Schedule](../../11-graphs/0207-course-schedule/)
-- **Order given; check whether words are sorted:** LC 0953 Verifying an Alien Dictionary (not added yet)
+- **Order given; check whether words are sorted:** [LC 0953 Verifying an Alien Dictionary](../0953-verifying-an-alien-dictionary/)
 - **Return the lexicographically smallest valid order?** Swap the queue for a min-heap.
