@@ -100,5 +100,5 @@ For each position in the combination, loop over candidates from `start`, recurse
 ## Follow-ups
 - **Each candidate once, input has duplicates:** [LC 0040 Combination Sum II](../0040-combination-sum-ii/)
 - **Exactly k numbers from 1-9:** [LC 0216 Combination Sum III](../0216-combination-sum-iii/)
-- **Count ordered ways only:** LC 0377 Combination Sum IV, a DP (not added yet)
+- **Count ordered ways only:** [LC 0377 Combination Sum IV, a DP](../../13-1d-dp/0377-combination-sum-iv/)
 - **Fewest coins instead of listing:** [LC 0322 Coin Change](../../13-1d-dp/0322-coin-change/)

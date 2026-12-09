@@ -89,6 +89,6 @@ Fill `pal[i][j]` first (`s[i] == s[j] && (j - i < 2 || pal[i+1][j-1])`, i descen
 - Know the precomputed table as an optimization.
 
 ## Follow-ups
-- **Minimum number of cuts:** LC 0132 Palindrome Partitioning II, a 1-D DP over the pal table (not added yet)
+- **Minimum number of cuts:** [LC 0132 Palindrome Partitioning II, a 1-D DP over the pal table](../../13-1d-dp/0132-palindrome-partitioning-ii/)
 - **Longest palindromic substring:** [LC 0005 Longest Palindromic Substring](../../13-1d-dp/0005-longest-palindromic-substring/)
 - **Same "cut points" backtracking with other rules:** [LC 0093 Restore IP Addresses](../0093-restore-ip-addresses/)

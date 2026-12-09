@@ -98,4 +98,4 @@ Row 2 histogram h = [3,1,3,2,2], plus a sentinel 0 at the end.
 ## Follow-ups
 - **The histogram subproblem:** [LC 0084 Largest Rectangle in Histogram](../0084-largest-rectangle-in-histogram/)
 - **Largest square of ones:** [LC 0221 Maximal Square](../../14-2d-dp/0221-maximal-square/)
-- **Count all square submatrices:** LC 1277 Count Square Submatrices with All Ones (not added yet)
+- **Count all square submatrices:** [LC 1277 Count Square Submatrices with All Ones](../../14-2d-dp/1277-count-square-submatrices-with-all-ones/)

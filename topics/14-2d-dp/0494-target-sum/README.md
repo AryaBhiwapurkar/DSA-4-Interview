@@ -99,5 +99,5 @@ Binomial coefficients appear because every number is 1: dp[4] = C(5, 4) = 5.
 
 ## Follow-ups
 - **Is an equal split possible?** [LC 0416 Partition Equal Subset Sum](../../13-1d-dp/0416-partition-equal-subset-sum/)
-- **Minimise |P − N|:** LC 1049 Last Stone Weight II (not added yet). Largest reachable sum ≤ total / 2.
+- **Minimise |P − N|:** [LC 1049 Last Stone Weight II](../../13-1d-dp/1049-last-stone-weight-ii/). Largest reachable sum ≤ total / 2.
 - **Unlimited use of each number:** forward sweep, as in [LC 0518 Coin Change II](../0518-coin-change-ii/)

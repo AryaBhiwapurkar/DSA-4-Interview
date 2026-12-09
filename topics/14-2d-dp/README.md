@@ -80,6 +80,11 @@ def go(i, j):                                     # s[i:] vs p[j:]
 - **Algebra first:** turn ± signs into a subset sum, P = (total + target) / 2 (0494).
 - **Loop order controls counting:** coins outside = combinations (0518), amount outside = permutations (377).
 - **Unbounded k:** if 2k ≥ n, sum every rise (0188).
+- **Fill from the goal backwards:** when the constraint depends on the future (health must stay ≥ 1), dp = "what's needed on entry", filled from the end (0174).
+- **Count instead of max:** a largest square of side k at a corner means k squares end there, so sum the 0221 table (1277).
+- **LCS reductions:** min deletions = m + n − 2·LCS (0583); longest palindromic subsequence = LCS(s, reverse(s)) (0516); shortest supersequence = walk the LCS table, emitting shared chars once (1092).
+- **Interval DP, "which one first/last":** fix the split k inside (i, j), fill by increasing length: polygon apex (1039), first cut with 0/n sentinels (1547), last balloon (0312), first char's stroke (0664).
+- **Distinct subsequences:** `end[c] = sum(end) + 1`, overwriting rather than adding, removes duplicates (0940).
 
 ## ⚠️ Pitfalls
 - **Fuzzy state:** say whether dp[i] is "first i" (prefix length) or "index i" before writing code.
@@ -102,11 +107,24 @@ def go(i, j):                                     # s[i:] vs p[j:]
 | 0221 | [Maximal Square](0221-maximal-square/) | Medium | Grid DP, min of 3 neighbors | ✅ |
 | 0309 | [Best Time to Buy and Sell Stock with Cooldown](0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | State machine DP | ✅ |
 | 0494 | [Target Sum](0494-target-sum/) | Medium | Subset-sum DP / memo | ✅ |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/) | Medium | Interval DP / LCS with reverse | ✅ |
 | 0518 | [Coin Change II](0518-coin-change-ii/) | Medium | Unbounded knapsack (count) | ✅ |
+| 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/) | Medium | LCS: m + n − 2·LCS | ✅ |
+| 0714 | [Best Time to Buy and Sell Stock with Transaction Fee](0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium | Hold/free state machine | ✅ |
+| 0931 | [Minimum Falling Path Sum](0931-minimum-falling-path-sum/) | Medium | Row DP from three parents | ✅ |
+| 1039 | [Minimum Score Triangulation of Polygon](1039-minimum-score-triangulation-of-polygon/) | Medium | Interval DP, apex on edge (i, j) | ✅ |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/) | Medium | Two-string DP | ✅ |
+| 1277 | [Count Square Submatrices with All Ones](1277-count-square-submatrices-with-all-ones/) | Medium | Maximal-square DP, sum instead of max | ✅ |
 | 0010 | [Regular Expression Matching](0010-regular-expression-matching/) | Hard | Two-string DP with star | ✅ |
+| 0044 | [Wildcard Matching](0044-wildcard-matching/) | Hard | Prefix DP, `*` = empty or eat one | ✅ |
 | 0115 | [Distinct Subsequences](0115-distinct-subsequences/) | Hard | Two-string DP | ✅ |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/) | Hard | State machine DP (2 txns) | ✅ |
+| 0174 | [Dungeon Game](0174-dungeon-game/) | Hard | Backward grid DP (min health to enter) | ✅ |
 | 0188 | [Best Time to Buy and Sell Stock IV](0188-best-time-to-buy-and-sell-stock-iv/) | Hard | State machine DP (k txns) | ✅ |
 | 0312 | [Burst Balloons](0312-burst-balloons/) | Hard | Interval DP (last to burst) | ✅ |
 | 0329 | [Longest Increasing Path in a Matrix](0329-longest-increasing-path-in-a-matrix/) | Hard | DFS + memo | ✅ |
+| 0664 | [Strange Printer](0664-strange-printer/) | Hard | Interval DP, first char shares a stroke | ✅ |
+| 0940 | [Distinct Subsequences II](0940-distinct-subsequences-ii/) | Hard | Count by last character (overwrite) | ✅ |
+| 1092 | [Shortest Common Supersequence](1092-shortest-common-supersequence/) | Hard | LCS table + walk to build string | ✅ |
+| 1547 | [Minimum Cost to Cut a Stick](1547-minimum-cost-to-cut-a-stick/) | Hard | Interval DP on sorted cuts + sentinels | ✅ |
+| 2328 | [Number of Increasing Paths in a Grid](2328-number-of-increasing-paths-in-a-grid/) | Hard | DFS + memo on DAG, count paths | ✅ |

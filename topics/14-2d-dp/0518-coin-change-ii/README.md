@@ -102,6 +102,6 @@ Coin 2, a = 4: dp[4] = 1 + dp[2] (already 2 after this coin's pass) = 3, i.e. {1
 
 ## Follow-ups
 - **Fewest coins:** [LC 0322 Coin Change](../../13-1d-dp/0322-coin-change/)
-- **Count orderings:** LC 0377 Combination Sum IV (not added yet). Amount loop outside.
+- **Count orderings:** [LC 0377 Combination Sum IV](../../13-1d-dp/0377-combination-sum-iv/). Amount loop outside.
 - **List the combinations:** [LC 0039 Combination Sum](../../10-backtracking/0039-combination-sum/)
 - **Each coin once:** descending loop, as in [LC 0416 Partition Equal Subset Sum](../../13-1d-dp/0416-partition-equal-subset-sum/)

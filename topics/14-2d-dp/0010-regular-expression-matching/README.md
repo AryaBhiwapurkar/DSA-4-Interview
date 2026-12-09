@@ -98,6 +98,6 @@ Fill dp[i][j] for suffixes from (m, n) backwards with the same transitions. Note
 - State the O(m·n) complexity and handle empty-string cases.
 
 ## Follow-ups
-- **`?` and `*` where `*` matches any sequence by itself:** LC 0044 Wildcard Matching (not added yet). Similar DP, simpler star.
+- **`?` and `*` where `*` matches any sequence by itself:** [LC 0044 Wildcard Matching](../0044-wildcard-matching/). Similar DP, simpler star.
 - **Two-string DP warm-up:** [LC 0072 Edit Distance](../0072-edit-distance/)
 - **Add `+` (one or more):** rewrite `x+` as `xx*`.

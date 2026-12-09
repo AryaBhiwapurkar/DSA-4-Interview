@@ -97,7 +97,7 @@ Keep the previous row plus the current one; the diagonal is `prev[j-1]`.
 - O(n) space and, optionally, recovering the edit script.
 
 ## Follow-ups
-- **Only insert/delete allowed:** LC 0583 Delete Operation for Two Strings (not added yet). m + n - 2·LCS.
+- **Only insert/delete allowed:** [LC 0583 Delete Operation for Two Strings](../0583-delete-operation-for-two-strings/). m + n - 2·LCS.
 - **The LCS view of the same table:** [LC 1143 Longest Common Subsequence](../1143-longest-common-subsequence/)
 - **Exactly one edit apart?** LC 0161 One Edit Distance (not added yet). O(n) two-pointer check, no table.
 - **Different costs per operation:** same recurrence with weights.

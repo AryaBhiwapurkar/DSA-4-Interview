@@ -102,7 +102,7 @@ Bold cells are matches (diagonal + 1); every other cell copies the bigger of top
 
 ## Follow-ups
 - **Min edits (insert, delete, replace):** [LC 0072 Edit Distance](../0072-edit-distance/)
-- **Min deletions to make two strings equal:** LC 0583 Delete Operation for Two Strings (not added yet). m + n - 2·LCS.
-- **Shortest string containing both:** LC 1092 Shortest Common Supersequence (not added yet). Reconstruct via the LCS table.
+- **Min deletions to make two strings equal:** [LC 0583 Delete Operation for Two Strings](../0583-delete-operation-for-two-strings/). m + n - 2·LCS.
+- **Shortest string containing both:** [LC 1092 Shortest Common Supersequence](../1092-shortest-common-supersequence/). Reconstruct via the LCS table.
 - **Count the ways one string appears in the other:** [LC 0115 Distinct Subsequences](../0115-distinct-subsequences/)
 - **LIS as LCS with the sorted array:** [LC 0300 Longest Increasing Subsequence](../../13-1d-dp/0300-longest-increasing-subsequence/)

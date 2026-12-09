@@ -97,6 +97,6 @@ Read top-down: 8 goes last, before it 3, before that 5, and the 1 goes first. Th
 - Recognise the same pattern in matrix-chain and polygon triangulation problems.
 
 ## Follow-ups
-- **Same "split at k" structure:** LC 1039 Minimum Score Triangulation of Polygon (not added yet)
-- **Cut costs depend on the current stick:** LC 1547 Minimum Cost to Cut a Stick (not added yet). Sort the cuts, pad the ends, same DP.
-- **Interval DP on strings:** LC 0664 Strange Printer (not added yet)
+- **Same "split at k" structure:** [LC 1039 Minimum Score Triangulation of Polygon](../1039-minimum-score-triangulation-of-polygon/)
+- **Cut costs depend on the current stick:** [LC 1547 Minimum Cost to Cut a Stick](../1547-minimum-cost-to-cut-a-stick/). Sort the cuts, pad the ends, same DP.
+- **Interval DP on strings:** [LC 0664 Strange Printer](../0664-strange-printer/)

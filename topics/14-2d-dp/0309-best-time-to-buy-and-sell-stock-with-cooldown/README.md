@@ -93,5 +93,5 @@ Day 3: buying at 0 uses rest = 1 (the sale on day 1 has cooled down), not the sa
 
 ## Follow-ups
 - **No cooldown:** [LC 0122 Best Time to Buy and Sell Stock II](../../15-greedy/0122-best-time-to-buy-and-sell-stock-ii/)
-- **Fee per transaction:** LC 0714 Best Time to Buy and Sell Stock with Transaction Fee (not added yet). Two states, subtract the fee on sell.
+- **Fee per transaction:** [LC 0714 Best Time to Buy and Sell Stock with Transaction Fee](../0714-best-time-to-buy-and-sell-stock-with-transaction-fee/). Two states, subtract the fee on sell.
 - **At most 2 / k transactions:** [LC 0123](../0123-best-time-to-buy-and-sell-stock-iii/), [LC 0188](../0188-best-time-to-buy-and-sell-stock-iv/)

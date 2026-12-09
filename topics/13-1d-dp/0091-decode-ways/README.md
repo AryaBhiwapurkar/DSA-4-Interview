@@ -99,6 +99,6 @@ Only 2|10|1 works.
 - Show the O(1) space version.
 
 ## Follow-ups
-- **With '*' wildcards, mod 10⁹+7:** LC 0639 Decode Ways II (not added yet). Same DP, with case counting for each '*'.
+- **With '*' wildcards, mod 10⁹+7:** [LC 0639 Decode Ways II](../0639-decode-ways-ii/). Same DP, with case counting for each '*'.
 - **Split a string using dictionary words:** [LC 0139 Word Break](../0139-word-break/)
 - **List all decodings:** backtracking, exponential output.

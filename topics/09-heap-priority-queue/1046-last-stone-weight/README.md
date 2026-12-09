@@ -80,5 +80,5 @@ Sort, take the last two, put back the difference, repeat.
 - Max-heap usage in your language, including the Python negation trick.
 
 ## Follow-ups
-- **Minimize the final weight with any order:** subset-sum DP: LC 1049 Last Stone Weight II (not added yet)
+- **Minimize the final weight with any order:** subset-sum DP: [LC 1049 Last Stone Weight II](../../13-1d-dp/1049-last-stone-weight-ii/)
 - **k-th largest with a heap:** [LC 0215 Kth Largest Element in an Array](../0215-kth-largest-element-in-an-array/)

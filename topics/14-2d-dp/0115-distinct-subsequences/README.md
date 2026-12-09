@@ -99,5 +99,5 @@ i = 6 ('a'): "ba" = 1 (skip) + 3 (b's before it) = 4. i = 7 ('g'): "bag" = 1 + 4
 
 ## Follow-ups
 - **Just check t is a subsequence:** [LC 0392 Is Subsequence](../../02-two-pointers/0392-is-subsequence/). Two pointers.
-- **Count distinct subsequence strings of s:** LC 0940 Distinct Subsequences II (not added yet).
+- **Count distinct subsequence strings of s:** [LC 0940 Distinct Subsequences II](../0940-distinct-subsequences-ii/).
 - **Longest shared subsequence:** [LC 1143 Longest Common Subsequence](../1143-longest-common-subsequence/)

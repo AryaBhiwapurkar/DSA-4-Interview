@@ -93,5 +93,5 @@ Answer **103** (houses 1 and 4: 3 + 100). Houses 4 and 0 are neighbours in the c
 
 ## Follow-ups
 - **Line version:** [LC 0198 House Robber](../0198-house-robber/)
-- **Tree version:** LC 0337 House Robber III (not added yet)
+- **Tree version:** [LC 0337 House Robber III](../0337-house-robber-iii/)
 - **General circular DP trick:** fix the state of one element (taken / not taken), then solve the line.

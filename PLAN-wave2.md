@@ -1,6 +1,6 @@
 # Wave 2 Plan: Interview Problems Beyond NC150 / TI150
 
-Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-6 done (2026-12-09).
+Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batches 1-7 done (2026-12-09).
 
 ## Decisions
 - One list: the old Tier 1 and Tier 2 are merged. Rare and near-duplicate problems (old Tier 3) are **left out** and stay as "(not added yet)" mentions.
@@ -20,7 +20,7 @@ Status: **in progress.** 185 problems in 9 batches, worked topic by topic. Batch
 | 4 ✅ | 07 Trees | 24 |
 | 5 ✅ | 08 Tries, 09 Heap, 10 Backtracking | 21 |
 | 6 ✅ | 11 Graphs, 12 Advanced Graphs | 17 |
-| 7 | 13 1-D DP, 14 2-D DP | 24 |
+| 7 ✅ | 13 1-D DP, 14 2-D DP | 24 |
 | 8 | 15 Greedy, 16 Intervals, 17 Math & Geometry, 18 Bit Manipulation | 22 |
 | 9 | 19 Design (new), 20 Advanced Data Structures (new) | 11 |
 | | **Total** | **185** |
@@ -196,32 +196,32 @@ Each batch gets one commit per topic, then one "index, cheatsheets, backfill" co
 ## Batch 7
 
 ### 13 1-D DP (11)
-- [ ] 0279 Perfect Squares
-- [ ] 0337 House Robber III
-- [ ] 0740 Delete and Earn
-- [ ] 0377 Combination Sum IV
-- [ ] 0673 Number of Longest Increasing Subsequence
-- [ ] 0354 Russian Doll Envelopes
-- [ ] 0140 Word Break II
-- [ ] 0132 Palindrome Partitioning II
-- [ ] 0472 Concatenated Words
-- [ ] 0639 Decode Ways II
-- [ ] 1049 Last Stone Weight II
+- [x] 0279 Perfect Squares
+- [x] 0337 House Robber III
+- [x] 0740 Delete and Earn
+- [x] 0377 Combination Sum IV
+- [x] 0673 Number of Longest Increasing Subsequence
+- [x] 0354 Russian Doll Envelopes
+- [x] 0140 Word Break II
+- [x] 0132 Palindrome Partitioning II
+- [x] 0472 Concatenated Words
+- [x] 0639 Decode Ways II
+- [x] 1049 Last Stone Weight II
 
 ### 14 2-D DP (13)
-- [ ] 0516 Longest Palindromic Subsequence
-- [ ] 0583 Delete Operation for Two Strings
-- [ ] 0714 Best Time to Buy and Sell Stock with Transaction Fee
-- [ ] 0931 Minimum Falling Path Sum
-- [ ] 0174 Dungeon Game
-- [ ] 1277 Count Square Submatrices with All Ones
-- [ ] 0044 Wildcard Matching
-- [ ] 1092 Shortest Common Supersequence
-- [ ] 0940 Distinct Subsequences II
-- [ ] 1039 Minimum Score Triangulation of Polygon
-- [ ] 1547 Minimum Cost to Cut a Stick
-- [ ] 0664 Strange Printer
-- [ ] 2328 Number of Increasing Paths in a Grid
+- [x] 0516 Longest Palindromic Subsequence
+- [x] 0583 Delete Operation for Two Strings
+- [x] 0714 Best Time to Buy and Sell Stock with Transaction Fee
+- [x] 0931 Minimum Falling Path Sum
+- [x] 0174 Dungeon Game
+- [x] 1277 Count Square Submatrices with All Ones
+- [x] 0044 Wildcard Matching
+- [x] 1092 Shortest Common Supersequence
+- [x] 0940 Distinct Subsequences II
+- [x] 1039 Minimum Score Triangulation of Polygon
+- [x] 1547 Minimum Cost to Cut a Stick
+- [x] 0664 Strange Printer
+- [x] 2328 Number of Increasing Paths in a Grid
 
 ## Batch 8
 

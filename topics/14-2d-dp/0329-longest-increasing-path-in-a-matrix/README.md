@@ -99,5 +99,5 @@ Example 1. Memo after all calls (the value at each cell is the longest path star
 
 ## Follow-ups
 - **1-D version:** [LC 0300 Longest Increasing Subsequence](../../13-1d-dp/0300-longest-increasing-subsequence/)
-- **Count all increasing paths:** LC 2328 Number of Increasing Paths in a Grid (not added yet). Same memo, sum instead of max.
+- **Count all increasing paths:** [LC 2328 Number of Increasing Paths in a Grid](../2328-number-of-increasing-paths-in-a-grid/). Same memo, sum instead of max.
 - **Grid DFS basics:** [LC 0200 Number of Islands](../../11-graphs/0200-number-of-islands/)

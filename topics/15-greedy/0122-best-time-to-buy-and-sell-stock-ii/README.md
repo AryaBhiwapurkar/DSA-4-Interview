@@ -94,5 +94,5 @@ hold = max(hold, free − p), free = max(free, hold + p). The general template t
 ## Follow-ups
 - **One transaction:** [LC 0121 Best Time to Buy and Sell Stock](../../03-sliding-window/0121-best-time-to-buy-and-sell-stock/)
 - **Cooldown after selling:** [LC 0309](../../14-2d-dp/0309-best-time-to-buy-and-sell-stock-with-cooldown/)
-- **Fee per trade:** LC 0714 Best Time to Buy and Sell Stock with Transaction Fee (not added yet). DP, since small rises may not cover the fee.
+- **Fee per trade:** [LC 0714 Best Time to Buy and Sell Stock with Transaction Fee](../../14-2d-dp/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/). DP, since small rises may not cover the fee.
 - **At most k trades:** [LC 0188 Best Time to Buy and Sell Stock IV](../../14-2d-dp/0188-best-time-to-buy-and-sell-stock-iv/)

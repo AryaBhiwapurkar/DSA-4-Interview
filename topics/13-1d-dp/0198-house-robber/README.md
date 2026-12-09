@@ -90,6 +90,6 @@ Roll `prev2` (best up to i-2) and `prev1` (best up to i-1).
 
 ## Follow-ups
 - **Houses in a circle:** [LC 0213 House Robber II](../0213-house-robber-ii/)
-- **Houses in a binary tree:** LC 0337 House Robber III (not added yet). Return (rob, skip) pairs from a DFS.
-- **Taking x deletes x-1 and x+1:** LC 0740 Delete and Earn (not added yet). Bucket by value, then House Robber.
+- **Houses in a binary tree:** [LC 0337 House Robber III](../0337-house-robber-iii/). Return (rob, skip) pairs from a DFS.
+- **Taking x deletes x-1 and x+1:** [LC 0740 Delete and Earn](../0740-delete-and-earn/). Bucket by value, then House Robber.
 - **Return which houses:** keep parent choices, or backtrack through the dp array.

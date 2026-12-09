@@ -35,6 +35,8 @@ C++17 (`#include <bits/stdc++.h>`), Python 3.10+, Go (stdlib only).
 | Every other element | loop with `i += 2` | `a[0::2]`, `a[1::2]` | loop with `i += 2` |
 | All pairs i < j | nested loops `j = i + 1` | `itertools.combinations(a, 2)` | nested loops |
 | k-th smallest without a full sort | `nth_element(a.begin(), a.begin() + k, a.end()); a[k]` (avg O(n)) | `heapq.nsmallest(k + 1, a)[-1]` / `sorted(a)[k]` | `slices.Sort(a); a[k]` |
+| Min of three values | `min({a, b, c})` | `min(a, b, c)` | `min(a, b, c)` (Go 1.21+) |
+| Pad with sentinels at both ends | `v.insert(v.begin(), 0); v.push_back(n);` | `[0] + sorted(a) + [n]` | `a = append([]int{0}, a...); a = append(a, n)` |
 
 ## Hashmap
 
@@ -250,6 +252,7 @@ Python and Go strings are immutable; C++ `std::string` is mutable.
 | GCD | `gcd(a, b)` (`<numeric>`, non-negative) | `math.gcd(a, b)` (non-negative) | write Euclid: `for b != 0 { a, b = b, a%b }` |
 | Modular / fast power | squaring loop with `% MOD` in `long long` | `pow(b, e, MOD)` | squaring loop |
 | Negate a possibly-INT_MIN int | `long long N = n; N = -N;` | not needed | `int64(n)` first |
+| Readable big constants | `1'000'000'007` (C++14 digit separators) | `10**9 + 7` or `1_000_000_007` | `1_000_000_007` |
 
 ## Recursion / Loops
 

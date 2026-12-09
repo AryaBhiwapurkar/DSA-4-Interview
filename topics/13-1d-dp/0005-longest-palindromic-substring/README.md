@@ -98,6 +98,6 @@ Answer **"bab"**.
 
 ## Follow-ups
 - **Count all palindromic substrings:** [LC 0647 Palindromic Substrings](../0647-palindromic-substrings/)
-- **Longest palindromic subsequence:** LC 0516 Longest Palindromic Subsequence (not added yet). 2-D DP, or LCS of s and reverse(s).
+- **Longest palindromic subsequence:** [LC 0516 Longest Palindromic Subsequence](../../14-2d-dp/0516-longest-palindromic-subsequence/). 2-D DP, or LCS of s and reverse(s).
 - **Split into palindromes:** [LC 0131 Palindrome Partitioning](../../10-backtracking/0131-palindrome-partitioning/)
 - **O(n):** Manacher's algorithm.

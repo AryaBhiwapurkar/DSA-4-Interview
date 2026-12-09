@@ -78,6 +78,12 @@ return len(tails)
 - **Bitset subset sum:** `bits |= bits << x` (0416).
 - **Max/min pair state:** products, or any recurrence where a sign flip swaps the best and the worst (0152).
 - **Reconstruct the answer:** store parent choices next to dp values.
+- **Conflicts by value, not index:** bucket the values (`points[v] = v · count`), then House Robber over the value axis (0740). On a tree, return a (rob, skip) pair from each DFS call (0337).
+- **LIS extensions:** carry a count next to the length to count longest chains (0673). For 2-D nesting, sort width ascending and height descending, then take the LIS of heights (0354).
+- **All segmentations, not just yes/no:** memoise the list of sentences per start index, base case `[""]` (0140); words built from shorter list words = Word Break per word after sorting by length (0472).
+- **Min pieces instead of all partitions:** cuts[i] = min(cuts[j−1] + 1) over palindromic s[j..i], using an O(1) palindrome table (0132).
+- **Wildcard digits:** same recurrence, each term multiplied by the number of possible readings, mod 10⁹+7 (0639).
+- **Pairwise smashing / signed sum:** reduces to min-difference subset partition, a 0/1 knapsack to total/2 (1049).
 
 ## ⚠️ Pitfalls
 - **Fuzzy state definitions:** write "dp[i] = … for the first i items" before coding. Most off-by-ones come from here.
@@ -99,7 +105,18 @@ return len(tails)
 | 0152 | [Maximum Product Subarray](0152-maximum-product-subarray/) | Medium | Track max & min | ✅ |
 | 0198 | [House Robber](0198-house-robber/) | Medium | Take/skip DP | ✅ |
 | 0213 | [House Robber II](0213-house-robber-ii/) | Medium | Two passes of House Robber | ✅ |
+| 0279 | [Perfect Squares](0279-perfect-squares/) | Medium | Unbounded knapsack over squares | ✅ |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/) | Medium | DP / patience sort + binary search | ✅ |
 | 0322 | [Coin Change](0322-coin-change/) | Medium | Unbounded knapsack (min) | ✅ |
+| 0337 | [House Robber III](0337-house-robber-iii/) | Medium | Tree DP returning (rob, skip) | ✅ |
+| 0377 | [Combination Sum IV](0377-combination-sum-iv/) | Medium | Ordered counting DP (target outer loop) | ✅ |
 | 0416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/) | Medium | 0/1 knapsack subset sum | ✅ |
 | 0647 | [Palindromic Substrings](0647-palindromic-substrings/) | Medium | Expand around center | ✅ |
+| 0673 | [Number of Longest Increasing Subsequence](0673-number-of-longest-increasing-subsequence/) | Medium | LIS DP with (len, cnt) | ✅ |
+| 0740 | [Delete and Earn](0740-delete-and-earn/) | Medium | Value buckets + House Robber | ✅ |
+| 1049 | [Last Stone Weight II](1049-last-stone-weight-ii/) | Medium | Min-difference partition, 0/1 knapsack | ✅ |
+| 0132 | [Palindrome Partitioning II](0132-palindrome-partitioning-ii/) | Hard | Palindrome table + min-cuts DP | ✅ |
+| 0140 | [Word Break II](0140-word-break-ii/) | Hard | Memoized DFS returning sentences per suffix | ✅ |
+| 0354 | [Russian Doll Envelopes](0354-russian-doll-envelopes/) | Hard | Sort (w asc, h desc) + LIS binary search | ✅ |
+| 0472 | [Concatenated Words](0472-concatenated-words/) | Hard | Sort by length + Word Break per word | ✅ |
+| 0639 | [Decode Ways II](0639-decode-ways-ii/) | Hard | Decode Ways DP with '*' case multipliers | ✅ |

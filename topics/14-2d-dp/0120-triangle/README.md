@@ -94,5 +94,5 @@ Also works (dp from the apex, with min over the last row at the end), but the fi
 
 ## Follow-ups
 - **Rectangular grid, right/down:** [LC 0064 Minimum Path Sum](../0064-minimum-path-sum/)
-- **Square matrix, 3 children per cell:** LC 0931 Minimum Falling Path Sum (not added yet)
+- **Square matrix, 3 children per cell:** [LC 0931 Minimum Falling Path Sum](../0931-minimum-falling-path-sum/)
 - **Return the path:** store the chosen child at each cell and walk down from the apex.
