@@ -37,7 +37,7 @@ Cheatsheets: [patterns](cheatsheets/patterns.md) · [syntax](cheatsheets/syntax.
 | [19. Design](topics/19-design/) | 9 | 2 | 3 | 4 | 9 |
 | [20. Advanced Data Structures](topics/20-advanced-data-structures/) | 7 | 0 | 1 | 6 | 7 |
 
-Status: ✅ done · ⬜ not added yet. Each table is in learning order: Easy → Medium → Hard, and within each level from genuinely easier to harder; a step groups problems of about the same level. Each topic README says what every step teaches.
+Each table is in learning order: Easy → Medium → Hard, and within each level from genuinely easier to harder; a step groups problems of about the same level. Each topic README says what every step teaches.
 
 ## 01. Arrays & Hashing
 

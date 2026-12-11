@@ -6,7 +6,7 @@ Create or update topics/$ARGUMENTS/README.md with these sections:
 
 1. Core Idea: a few lines
 2. When to Use: signals in a problem statement that point to this pattern
-3. Templates: standard reusable code in C++, Python, and Go (correct and
+3. Templates: standard reusable code in C++ and Python (correct and
    runnable as snippets)
 4. Common Variations
 5. ⚠️ Pitfalls for this topic

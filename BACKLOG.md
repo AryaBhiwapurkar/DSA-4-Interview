@@ -1,6 +1,6 @@
 # Backlog: Ideas for Later
 
-Parked ideas, not started. The current work plan is [PLAN-wave2.md](PLAN-wave2.md).
+Parked ideas. All planned problem work (waves 1-3, 494 problems) is done.
 
 ## 1. Learning path per topic ("the journey") ✅ Done (2026-12-09)
 Implemented: each topic README's Problems section is the learning path, and folders carry a position prefix (`scripts/renumber.py`). Original notes below.

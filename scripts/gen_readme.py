@@ -628,7 +628,7 @@ for i, (folder, name) in enumerate(TOPICS, 1):
     te, tm, th = counts(tr)
     out.append(f"| {topic_link(folder, name)} | {len(tr)} | {te} | {tm} | {th} | {sum(r[1] in DONE for r in tr)} |")
 out.append("")
-out.append("Status: ✅ done · ⬜ not added yet. Each table is in learning order: Easy → Medium → Hard, and within each level from genuinely easier to harder; a step groups problems of about the same level. Each topic README says what every step teaches.\n")
+out.append(("Status: ✅ done · ⬜ not added yet. " if done < total else "") + "Each table is in learning order: Easy → Medium → Hard, and within each level from genuinely easier to harder; a step groups problems of about the same level. Each topic README says what every step teaches.\n")
 
 for i, (folder, name) in enumerate(TOPICS, 1):
     tr = [r for r in rows if r[0] == i]
