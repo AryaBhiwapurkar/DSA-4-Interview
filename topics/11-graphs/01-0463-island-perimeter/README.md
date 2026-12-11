@@ -92,4 +92,4 @@ grid = [[1,1],[1,0]].
 ## Follow-ups
 - **Count islands:** [LC 0200 Number of Islands](../02-0200-number-of-islands/)
 - **Island area:** [LC 0695 Max Area of Island](../03-0695-max-area-of-island/)
-- **Join islands by flipping a cell:** [LC 0827 Making A Large Island](../27-0827-making-a-large-island/)
+- **Join islands by flipping a cell:** [LC 0827 Making A Large Island](../36-0827-making-a-large-island/)

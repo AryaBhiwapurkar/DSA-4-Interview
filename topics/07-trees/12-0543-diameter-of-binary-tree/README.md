@@ -86,6 +86,6 @@ Return height, update the answer on the way up.
 - O(n) instead of the O(n²) height-per-node approach.
 
 ## Follow-ups
-- **Weighted, possibly negative values:** [LC 0124 Binary Tree Maximum Path Sum](../51-0124-binary-tree-maximum-path-sum/)
+- **Weighted, possibly negative values:** [LC 0124 Binary Tree Maximum Path Sum](../59-0124-binary-tree-maximum-path-sum/)
 - **General tree / graph:** two BFS passes: LC 1245 Tree Diameter (not added yet)
 - **Height only:** [LC 0104 Maximum Depth of Binary Tree](../01-0104-maximum-depth-of-binary-tree/)

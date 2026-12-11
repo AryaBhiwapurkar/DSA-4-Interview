@@ -88,5 +88,5 @@ nums = [-1,4,2,0,5]. Cells (1-based): t[1] = −1, t[2] = 3, t[3] = 2, t[4] = 5,
 
 ## Follow-ups
 - **No updates:** [LC 0303 Range Sum Query - Immutable](../../01-arrays-hashing/12-0303-range-sum-query-immutable/)
-- **BIT used for counting:** [LC 0315 Count of Smaller Numbers After Self](../02-0315-count-of-smaller-numbers-after-self/)
-- **2-D version:** LC 0308 Range Sum Query 2D - Mutable (not added yet)
+- **BIT used for counting:** [LC 0315 Count of Smaller Numbers After Self](../03-0315-count-of-smaller-numbers-after-self/)
+- **2-D version:** [LC 0308 Range Sum Query 2D - Mutable](../02-0308-range-sum-query-2d-mutable/)

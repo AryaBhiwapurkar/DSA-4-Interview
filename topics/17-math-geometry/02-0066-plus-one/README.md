@@ -95,5 +95,5 @@ Classic addition: `sum = d + carry`, `d = sum % 10`, `carry = sum / 10`, startin
 
 ## Follow-ups
 - **Add two binary strings:** [LC 0067 Add Binary](../../18-bit-manipulation/08-0067-add-binary/)
-- **Add two numbers stored in linked lists:** [LC 0002 Add Two Numbers](../../06-linked-list/10-0002-add-two-numbers/)
-- **Multiply instead of add:** [LC 0043 Multiply Strings](../16-0043-multiply-strings/)
+- **Add two numbers stored in linked lists:** [LC 0002 Add Two Numbers](../../06-linked-list/12-0002-add-two-numbers/)
+- **Multiply instead of add:** [LC 0043 Multiply Strings](../17-0043-multiply-strings/)

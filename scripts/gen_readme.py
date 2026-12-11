@@ -471,6 +471,92 @@ DATA = """
 20|493|Reverse Pairs|H|Merge sort count / Fenwick|X
 20|732|My Calendar III|H|Sweep with ordered map / segment tree|X
 20|715|Range Module|H|Ordered map of disjoint intervals|X
+2|161|One Edit Distance|M|First mismatch, then compare the rest|X
+2|259|3Sum Smaller|M|Sort + fix one, count a range|X
+2|360|Sort Transformed Array|M|Parabola ends, merge inward|X
+2|524|Longest Word in Dictionary through Deleting|M|Subsequence check per word|X
+2|633|Sum of Square Numbers|M|Converging pointers over 0..√c|X
+2|1055|Shortest Way to Form String|M|Greedy passes over source|X
+6|203|Remove Linked List Elements|E|Dummy head + predecessor|X
+6|725|Split Linked List in Parts|M|Count, then cut n/k sizes|X
+6|1721|Swapping Nodes in a Linked List|M|Gap pointers, k-th from end|X
+9|1054|Distant Barcodes|M|Most frequent first, even then odd slots|X
+9|2542|Maximum Subsequence Score|M|Sort by min factor + min-heap of sums|X
+9|630|Course Schedule III|H|Deadline order + max-heap, drop longest|X
+9|1383|Maximum Performance of a Team|H|Sort by efficiency + min-heap of speeds|X
+11|694|Number of Distinct Islands|M|Flood fill + canonical shape key|X
+11|721|Accounts Merge|M|Union-Find over shared emails|X
+11|886|Possible Bipartition|M|BFS 2-colouring|X
+11|1162|As Far from Land as Possible|M|Multi-source BFS from all land|X
+11|1254|Number of Closed Islands|M|Flood from border, count the rest|X
+11|126|Word Ladder II|H|Level BFS + parents, backtrack|X
+11|296|Best Meeting Point|H|Median per axis|X
+11|685|Redundant Connection II|H|Two-parent candidates + Union-Find|X
+11|773|Sliding Puzzle|H|BFS over board states|X
+11|847|Shortest Path Visiting All Nodes|H|BFS over (node, mask)|X
+11|1345|Jump Game IV|H|BFS with value buckets|X
+1|442|Find All Duplicates in an Array|M|Index as hash (sign marking)|X
+1|556|Next Greater Element III|M|Next permutation on digits|X
+1|454|4Sum II|M|Pair-sum hashmap (meet in the middle)|X
+1|912|Sort an Array|M|Merge sort / heap sort|X
+1|164|Maximum Gap|M|Pigeonhole buckets|X
+1|468|Validate IP Address|M|Split and validate parts|X
+1|791|Custom Sort String|M|Counting sort, custom order|X
+1|523|Continuous Subarray Sum|M|Prefix mod + first-index map|X
+1|325|Maximum Size Subarray Sum Equals k|M|Prefix sum + first-index map|X
+1|273|Integer to English Words|H|Chunk by thousands + word tables|X
+10|797|All Paths From Source to Target|M|DFS over a DAG with one shared path|X
+10|2305|Fair Distribution of Cookies|M|k buckets, prune by best + symmetry|X
+10|473|Matchsticks to Square|M|4 equal buckets, sort desc + prune|X
+19|359|Logger Rate Limiter|E|Hash map of next allowed time|X
+19|895|Maximum Frequency Stack|H|Freq map + stack per frequency|X
+19|432|All O`one Data Structure|H|Linked list of count buckets|X
+4|232|Implement Queue using Stacks|E|Inbox/outbox stacks, amortized O(1)|X
+4|1541|Minimum Insertions to Balance a Parentheses String|M|Owed-')' counter, odd-need fix|X
+4|341|Flatten Nested List Iterator|M|Lazy stack of (list, index)|X
+4|1673|Find the Most Competitive Subsequence|M|Monotonic stack + keep-k guard|X
+4|2104|Sum of Subarray Ranges|M|Contribution: sum of max − sum of min|X
+4|321|Create Maximum Number|H|Split k, max subsequence per array, suffix merge|X
+4|770|Basic Calculator IV|H|Two-stack evaluator with polynomial values|X
+14|712|Minimum ASCII Delete Sum for Two Strings|M|LCS-style DP, ASCII deletion cost|X
+14|1504|Count Submatrices With All Ones|M|Column heights, count by corner|X
+14|1289|Minimum Falling Path Sum II|H|Row DP with best and second-best|X
+14|1312|Minimum Insertion Steps to Make a String Palindrome|H|n − longest palindromic subsequence|X
+14|1216|Valid Palindrome III|H|n − LPS ≤ k|X
+14|741|Cherry Pickup|H|Two walkers, DP over (step, r1, r2)|X
+14|1000|Minimum Cost to Merge Stones|H|Interval DP, splits step by k − 1|X
+14|546|Remove Boxes|H|Interval DP with glued count dp(i, j, k)|X
+12|1102|Path With Maximum Minimum Value|M|Maximin Dijkstra (max-heap)|X
+12|1135|Connecting Cities With Minimum Cost|M|MST with Kruskal + DSU|X
+12|1568|Minimum Number of Days to Disconnect Island|H|Answer ≤ 2: cut vertex check|X
+13|1987|Number of Unique Good Subsequences|H|Distinct subsequences by last digit|X
+16|163|Missing Ranges|E|Gap scan with sentinels|X
+16|370|Range Addition|M|Difference array + prefix sum|X
+16|731|My Calendar II|M|Bookings + double-booked overlaps|X
+16|850|Rectangle Area II|H|Sweep x, union of active y-intervals|X
+17|885|Spiral Matrix III|M|Outward spiral, runs 1,1,2,2,...|X
+17|963|Minimum Area Rectangle II|M|Group pairs by (midpoint, length)|X
+17|60|Permutation Sequence|H|Factorial number system|X
+7|94|Binary Tree Inorder Traversal|E|Inorder: recursion, stack, Morris|X
+7|653|Two Sum IV - Input is a BST|E|DFS + hash set / inorder + two pointers|X
+7|99|Recover Binary Search Tree|M|Inorder with prev, find the swapped pair|X
+7|314|Binary Tree Vertical Order Traversal|M|BFS with column index|X
+7|549|Binary Tree Longest Consecutive Sequence II|M|Postorder returning (inc, dec)|X
+7|701|Insert into a Binary Search Tree|M|BST descent, attach at null child|X
+7|865|Smallest Subtree with all the Deepest Nodes|M|Postorder returning (height, node)|X
+7|1008|Construct Binary Search Tree from Preorder Traversal|M|Preorder + upper bound, shared index|X
+3|1493|Longest Subarray of 1's After Deleting One Element|M|Window with ≤ 1 zero, length − 1|X
+3|1248|Count Number of Nice Subarrays|M|atMost(k) − atMost(k − 1) on parity|X
+3|930|Binary Subarrays With Sum|M|atMost(goal) − atMost(goal − 1)|X
+5|1351|Count Negative Numbers in a Sorted Matrix|E|Staircase walk / per-row lower bound|X
+5|1095|Find in Mountain Array|H|Peak by slope, then search each side|X
+5|668|Kth Smallest Number in Multiplication Table|H|Binary search on value + row counts|X
+5|1231|Divide Chocolate|H|Maximise the minimum: answer search + greedy|X
+5|1044|Longest Duplicate Substring|H|Binary search on length + rolling hash|X
+8|1707|Maximum XOR With an Element From Array|H|Offline queries by limit + binary trie|X
+8|642|Design Search Autocomplete System|H|Trie with per-node counts + typing cursor|X
+20|308|Range Sum Query 2D - Mutable|H|2-D Fenwick tree|X
+20|327|Count of Range Sum|H|Prefix sums + merge-sort counting / BIT|X
 """
 
 DIFF = {"E": "Easy", "M": "Medium", "H": "Hard"}

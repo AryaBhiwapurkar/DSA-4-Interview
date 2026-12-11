@@ -11,11 +11,11 @@ Design problems ask you to build a class whose methods meet target complexities.
 When one view deletes something, the others either update immediately (map → list iterator) or skip it later (**lazy deletion** with ids).
 
 Related design problems elsewhere in the repo:
-- [0146 LRU Cache](../06-linked-list/24-0146-lru-cache/)
-- [0155 Min Stack](../04-stack/05-0155-min-stack/)
-- [0380 Insert Delete GetRandom O(1)](../01-arrays-hashing/36-0380-insert-delete-getrandom-o1/)
-- [0981 Time Based Key-Value Store](../05-binary-search/09-0981-time-based-key-value-store/)
-- [0295 Find Median from Data Stream](../09-heap-priority-queue/13-0295-find-median-from-data-stream/)
+- [0146 LRU Cache](../06-linked-list/27-0146-lru-cache/)
+- [0155 Min Stack](../04-stack/07-0155-min-stack/)
+- [0380 Insert Delete GetRandom O(1)](../01-arrays-hashing/44-0380-insert-delete-getrandom-o1/)
+- [0981 Time Based Key-Value Store](../05-binary-search/10-0981-time-based-key-value-store/)
+- [0295 Find Median from Data Stream](../09-heap-priority-queue/15-0295-find-median-from-data-stream/)
 - [0355 Design Twitter](../09-heap-priority-queue/09-0355-design-twitter/)
 
 ## When to Use
@@ -71,6 +71,9 @@ while st[-1][1] in removed:                  # before reading the other view
 - **Win detection:** signed counters per row/column/diagonal, ±1 per player, win at |count| == n (0348).
 - **Empty vs full ring:** store count instead of a tail pointer (0622).
 - **Own hash table:** chaining with a prime bucket count; resize when the load factor passes ~0.75 (0706).
+- **Rate limit per key:** store only the next allowed time; blocked calls change nothing (0359).
+- **Most frequent, then most recent:** a value pushed for the k-th time goes on stack k; pop from the highest non-empty stack (0895).
+- **Counts change by ±1:** keep a linked list of count buckets; a key only ever moves to a neighbouring bucket, so min/max are the list ends (0432).
 
 ## ⚠️ Pitfalls
 - **Updates vs inserts:** updating an existing key must never trigger an eviction (0460, 0146).
@@ -84,17 +87,23 @@ while st[-1][1] in removed:                  # before reading the other view
 
 Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
 
-1. **Hash map internals: buckets and chaining** (Easy): 0706
-2. **Fixed-size ring buffers and time windows** (Medium): 0622, 0362
-3. **O(1) updates with per-line counters** (Medium): 0348
-4. **Two structures in sync, lazy deletion** (Hard): 0716
-5. **Nested maps of LRU lists, minFreq** (Hard): 0460
+1. **Hash map of next allowed time** (Easy): 0359
+2. **Hash map internals: buckets and chaining** (Easy): 0706
+3. **Fixed-size ring buffers and time windows** (Medium): 0622, 0362
+4. **O(1) updates with per-line counters** (Medium): 0348
+5. **Group by frequency, one stack per level** (Hard): 0895
+6. **Two structures in sync, lazy deletion** (Hard): 0716
+7. **Nested maps of LRU lists, minFreq** (Hard): 0460
+8. **Linked list of count buckets, O(1) min and max** (Hard): 0432
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
-| 1 | 0706 | [Design HashMap](01-0706-design-hashmap/) | Easy | Buckets + separate chaining | ✅ |
-| 2 | 0622 | [Design Circular Queue](02-0622-design-circular-queue/) | Medium | Ring buffer, head + count | ✅ |
-| 2 | 0362 | [Design Hit Counter](03-0362-design-hit-counter/) | Medium | Timestamp queue / ring buckets | ✅ |
-| 3 | 0348 | [Design Tic-Tac-Toe](04-0348-design-tic-tac-toe/) | Medium | Per-line ±1 counters | ✅ |
-| 4 | 0716 | [Max Stack](05-0716-max-stack/) | Hard | Stack + heap, lazy deletion by id | ✅ |
-| 5 | 0460 | [LFU Cache](06-0460-lfu-cache/) | Hard | Freq buckets of LRU lists + minFreq | ✅ |
+| 1 | 0359 | [Logger Rate Limiter](01-0359-logger-rate-limiter/) | Easy | Hash map message → next allowed time | ✅ |
+| 2 | 0706 | [Design HashMap](02-0706-design-hashmap/) | Easy | Buckets + separate chaining | ✅ |
+| 3 | 0622 | [Design Circular Queue](03-0622-design-circular-queue/) | Medium | Ring buffer, head + count | ✅ |
+| 3 | 0362 | [Design Hit Counter](04-0362-design-hit-counter/) | Medium | Timestamp queue / ring buckets | ✅ |
+| 4 | 0348 | [Design Tic-Tac-Toe](05-0348-design-tic-tac-toe/) | Medium | Per-line ±1 counters | ✅ |
+| 5 | 0895 | [Maximum Frequency Stack](06-0895-maximum-frequency-stack/) | Hard | Freq map + one stack per frequency | ✅ |
+| 6 | 0716 | [Max Stack](07-0716-max-stack/) | Hard | Stack + heap, lazy deletion by id | ✅ |
+| 7 | 0460 | [LFU Cache](08-0460-lfu-cache/) | Hard | Freq buckets of LRU lists + minFreq | ✅ |
+| 8 | 0432 | [All O`one Data Structure](09-0432-all-oone-data-structure/) | Hard | Linked list of count buckets | ✅ |

@@ -95,5 +95,5 @@ Half-open [lo, hi) with hi = n; `hi = mid` keeps mid as a candidate.
 
 ## Follow-ups
 - **Exact match only:** [LC 0704 Binary Search](../01-0704-binary-search/)
-- **First and last occurrence with duplicates:** [LC 0034 Find First and Last Position](../06-0034-find-first-and-last-position-of-element-in-sorted-array/)
+- **First and last occurrence with duplicates:** [LC 0034 Find First and Last Position](../07-0034-find-first-and-last-position-of-element-in-sorted-array/)
 - **Same template on a predicate:** [LC 0278 First Bad Version](../03-0278-first-bad-version/)

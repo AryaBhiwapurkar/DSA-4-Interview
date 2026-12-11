@@ -96,6 +96,6 @@ Start-index loop; record the path on entry to every call.
 - One clean approach plus a mention of the bitmask alternative.
 
 ## Follow-ups
-- **Input has duplicates:** [LC 0090 Subsets II](../07-0090-subsets-ii/)
+- **Input has duplicates:** [LC 0090 Subsets II](../08-0090-subsets-ii/)
 - **Only subsets of size k:** [LC 0077 Combinations](../02-0077-combinations/)
-- **Subsets summing to a target:** [LC 0040 Combination Sum II](../08-0040-combination-sum-ii/)
+- **Subsets summing to a target:** [LC 0040 Combination Sum II](../09-0040-combination-sum-ii/)

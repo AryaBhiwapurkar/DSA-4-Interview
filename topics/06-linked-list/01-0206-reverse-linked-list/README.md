@@ -102,7 +102,7 @@ Reverse the rest, then `head.next.next = head; head.next = null`. Elegant, but u
 - Draw the pointers; say the invariant: "prev is the reversed prefix, curr is the rest".
 
 ## Follow-ups
-- **Reverse only positions left..right:** [LC 0092 Reverse Linked List II](../15-0092-reverse-linked-list-ii/)
-- **Reverse in groups of k:** [LC 0025 Reverse Nodes in k-Group](../26-0025-reverse-nodes-in-k-group/)
-- **Palindrome check in O(1) space:** reverse the second half: [LC 0234 Palindrome Linked List](../07-0234-palindrome-linked-list/)
-- **Interleave first and reversed second half:** [LC 0143 Reorder List](../19-0143-reorder-list/)
+- **Reverse only positions left..right:** [LC 0092 Reverse Linked List II](../18-0092-reverse-linked-list-ii/)
+- **Reverse in groups of k:** [LC 0025 Reverse Nodes in k-Group](../29-0025-reverse-nodes-in-k-group/)
+- **Palindrome check in O(1) space:** reverse the second half: [LC 0234 Palindrome Linked List](../08-0234-palindrome-linked-list/)
+- **Interleave first and reversed second half:** [LC 0143 Reorder List](../22-0143-reorder-list/)

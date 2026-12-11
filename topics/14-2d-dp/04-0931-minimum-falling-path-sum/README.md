@@ -89,4 +89,4 @@ Answer **13**.
 ## Follow-ups
 - **Triangle shape, two parents:** [LC 0120 Triangle](../05-0120-triangle/)
 - **Right/down moves:** [LC 0064 Minimum Path Sum](../03-0064-minimum-path-sum/)
-- **Different column each row (track best two):** LC 1289 Minimum Falling Path Sum II (not added yet)
+- **Different column each row (track best two):** [LC 1289 Minimum Falling Path Sum II](../20-1289-minimum-falling-path-sum-ii/)

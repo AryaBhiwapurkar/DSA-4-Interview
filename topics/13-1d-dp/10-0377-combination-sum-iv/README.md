@@ -87,6 +87,6 @@ nums = [1,2,3], target = 4.
 - Follow-up answer: with negative numbers, cap the sequence length.
 
 ## Follow-ups
-- **Order doesn't matter:** [LC 0518 Coin Change II](../../14-2d-dp/08-0518-coin-change-ii/)
-- **List the combinations:** [LC 0039 Combination Sum](../../10-backtracking/05-0039-combination-sum/)
+- **Order doesn't matter:** [LC 0518 Coin Change II](../../14-2d-dp/09-0518-coin-change-ii/)
+- **List the combinations:** [LC 0039 Combination Sum](../../10-backtracking/06-0039-combination-sum/)
 - **Steps of 1 or 2:** [LC 0070 Climbing Stairs](../01-0070-climbing-stairs/)

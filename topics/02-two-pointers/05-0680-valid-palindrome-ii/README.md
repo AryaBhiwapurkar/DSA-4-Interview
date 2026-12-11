@@ -91,4 +91,4 @@ For each i, remove s[i] and test for a palindrome. Too slow for 10⁵.
 
 ## Follow-ups
 - **No deletions, ignore non-alphanumerics:** [LC 0125 Valid Palindrome](../04-0125-valid-palindrome/)
-- **Up to k deletions:** LC 1216 Valid Palindrome III (not added yet). It's n − LPS(s) ≤ k, with longest palindromic subsequence DP in O(n²).
+- **Up to k deletions:** [LC 1216 Valid Palindrome III](../../14-2d-dp/22-1216-valid-palindrome-iii/). It's n − LPS(s) ≤ k, with longest palindromic subsequence DP in O(n²).

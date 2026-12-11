@@ -96,6 +96,6 @@ DFS over digit positions with a shared path buffer; append a letter, recurse, po
 - The empty-input edge case without being told.
 
 ## Follow-ups
-- **Generate balanced parentheses:** [LC 0022 Generate Parentheses](../../04-stack/14-0022-generate-parentheses/)
+- **Generate balanced parentheses:** [LC 0022 Generate Parentheses](../../04-stack/18-0022-generate-parentheses/)
 - **Count only, no listing:** multiply the letter counts per digit.
 - **Only return combinations that are dictionary words:** prune with a trie (see [LC 0208](../../08-tries/01-0208-implement-trie-prefix-tree/)).

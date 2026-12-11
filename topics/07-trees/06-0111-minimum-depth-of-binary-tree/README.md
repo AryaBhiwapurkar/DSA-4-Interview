@@ -90,5 +90,5 @@ Process level by level and return at the first leaf.
 
 ## Follow-ups
 - **Max depth:** [LC 0104 Maximum Depth of Binary Tree](../01-0104-maximum-depth-of-binary-tree/)
-- **Level-by-level BFS:** [LC 0102 Binary Tree Level Order Traversal](../18-0102-binary-tree-level-order-traversal/)
+- **Level-by-level BFS:** [LC 0102 Binary Tree Level Order Traversal](../20-0102-binary-tree-level-order-traversal/)
 - **Compare subtree heights:** [LC 0110 Balanced Binary Tree](../11-0110-balanced-binary-tree/)

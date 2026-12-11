@@ -82,5 +82,5 @@ Preorder with depth; accumulate into arrays indexed by depth, divide at the end.
 - Mention overflow without being asked.
 
 ## Follow-ups
-- **Max per level:** [LC 0515 Find Largest Value in Each Tree Row](../20-0515-find-largest-value-in-each-tree-row/)
-- **Level lists:** [LC 0102 Binary Tree Level Order Traversal](../18-0102-binary-tree-level-order-traversal/)
+- **Max per level:** [LC 0515 Find Largest Value in Each Tree Row](../22-0515-find-largest-value-in-each-tree-row/)
+- **Level lists:** [LC 0102 Binary Tree Level Order Traversal](../20-0102-binary-tree-level-order-traversal/)

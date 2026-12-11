@@ -87,6 +87,6 @@ One shared list of values, joined only at leaves.
 - Awareness that string copies make it O(n · h), not O(n).
 
 ## Follow-ups
-- **Only paths with a given sum:** [LC 0113 Path Sum II](../29-0113-path-sum-ii/)
-- **Paths read as numbers:** [LC 0129 Sum Root to Leaf Numbers](../28-0129-sum-root-to-leaf-numbers/)
+- **Only paths with a given sum:** [LC 0113 Path Sum II](../32-0113-path-sum-ii/)
+- **Paths read as numbers:** [LC 0129 Sum Root to Leaf Numbers](../31-0129-sum-root-to-leaf-numbers/)
 - **Paths read as binary numbers:** [LC 1022 Sum of Root To Leaf Binary Numbers](../09-1022-sum-of-root-to-leaf-binary-numbers/)

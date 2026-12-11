@@ -90,6 +90,6 @@ Same logic without recursion.
 - Clean top-down state (remaining sum).
 
 ## Follow-ups
-- **Return all such paths:** backtracking with a path list: [LC 0113 Path Sum II](../29-0113-path-sum-ii/)
-- **Paths starting anywhere, going down:** prefix sums + hashmap: [LC 0437 Path Sum III](../31-0437-path-sum-iii/)
-- **Numbers formed by paths:** [LC 0129 Sum Root to Leaf Numbers](../28-0129-sum-root-to-leaf-numbers/)
+- **Return all such paths:** backtracking with a path list: [LC 0113 Path Sum II](../32-0113-path-sum-ii/)
+- **Paths starting anywhere, going down:** prefix sums + hashmap: [LC 0437 Path Sum III](../34-0437-path-sum-iii/)
+- **Numbers formed by paths:** [LC 0129 Sum Root to Leaf Numbers](../31-0129-sum-root-to-leaf-numbers/)

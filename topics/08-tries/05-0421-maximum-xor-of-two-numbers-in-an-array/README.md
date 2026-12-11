@@ -94,6 +94,6 @@ Query 5 = `00101` (5 bits shown), trie holds 3, 10, 5, 25, 2, 8.
 - The prefix-set alternative, as a bonus.
 
 ## Follow-ups
-- **Queries with an upper limit (offline, sort + trie):** LC 1707 Maximum XOR With an Element From Array (not added yet)
+- **Queries with an upper limit (offline, sort + trie):** [LC 1707 Maximum XOR With an Element From Array](../07-1707-maximum-xor-with-an-element-from-array/)
 - **The trie itself:** [LC 0208 Implement Trie (Prefix Tree)](../01-0208-implement-trie-prefix-tree/)
 - **XOR basics:** [LC 0136 Single Number](../../18-bit-manipulation/01-0136-single-number/)

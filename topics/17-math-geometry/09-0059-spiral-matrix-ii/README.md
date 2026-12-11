@@ -88,4 +88,4 @@ Result: [[1,2,3,4],[12,13,14,5],[11,16,15,6],[10,9,8,7]].
 ## Follow-ups
 - **Read a matrix in spiral order:** [LC 0054 Spiral Matrix](../08-0054-spiral-matrix/)
 - **Rotate in place:** [LC 0048 Rotate Image](../07-0048-rotate-image/)
-- **Spiral outward from a start cell:** LC 0885 Spiral Matrix III (not added yet)
+- **Spiral outward from a start cell:** [LC 0885 Spiral Matrix III](../10-0885-spiral-matrix-iii/)

@@ -91,5 +91,5 @@ n = 13.
 
 ## Follow-ups
 - **General coins:** [LC 0322 Coin Change](../08-0322-coin-change/)
-- **Count ways instead of min:** [LC 0518 Coin Change II](../../14-2d-dp/08-0518-coin-change-ii/)
-- **Number theory warm-up:** [LC 0204 Count Primes](../../17-math-geometry/13-0204-count-primes/)
+- **Count ways instead of min:** [LC 0518 Coin Change II](../../14-2d-dp/09-0518-coin-change-ii/)
+- **Number theory warm-up:** [LC 0204 Count Primes](../../17-math-geometry/14-0204-count-primes/)

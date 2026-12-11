@@ -89,5 +89,5 @@ Write each non-zero to nums[w++], then set nums[w..] = 0. Two passes, and it wri
 
 ## Follow-ups
 - **Remove instead of move:** [LC 0027 Remove Element](../01-0027-remove-element/)
-- **Three-way partition:** [LC 0075 Sort Colors](../11-0075-sort-colors/)
+- **Three-way partition:** [LC 0075 Sort Colors](../12-0075-sort-colors/)
 - **Deduplicate sorted data:** [LC 0026 Remove Duplicates from Sorted Array](../03-0026-remove-duplicates-from-sorted-array/)

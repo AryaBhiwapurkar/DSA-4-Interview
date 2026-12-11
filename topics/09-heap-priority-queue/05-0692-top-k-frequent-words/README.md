@@ -91,6 +91,6 @@ Pop all: day, sunny, is, the → reverse → **[the, is, sunny, day]**.
 - A correct custom comparator, especially the inverted tie.
 
 ## Follow-ups
-- **Numbers, no tie rule:** [LC 0347 Top K Frequent Elements](../../01-arrays-hashing/19-0347-top-k-frequent-elements/)
+- **Numbers, no tie rule:** [LC 0347 Top K Frequent Elements](../../01-arrays-hashing/21-0347-top-k-frequent-elements/)
 - **Size-k heap basics:** [LC 0215 Kth Largest Element in an Array](../03-0215-kth-largest-element-in-an-array/)
 - **Size-k max-heap with a distance key:** [LC 0973 K Closest Points to Origin](../04-0973-k-closest-points-to-origin/)

@@ -99,6 +99,6 @@ Tail pointer + dummy head; attach the leftover list at the end.
 - Mention the recursive version and its stack cost.
 
 ## Follow-ups
-- **Merge k sorted lists:** heap or divide and conquer: [LC 0023 Merge k Sorted Lists](../25-0023-merge-k-sorted-lists/)
+- **Merge k sorted lists:** heap or divide and conquer: [LC 0023 Merge k Sorted Lists](../28-0023-merge-k-sorted-lists/)
 - **Arrays instead of lists, in place:** [LC 0088 Merge Sorted Array](../../02-two-pointers/08-0088-merge-sorted-array/)
-- **Sort a list with merge sort:** [LC 0148 Sort List](../21-0148-sort-list/)
+- **Sort a list with merge sort:** [LC 0148 Sort List](../24-0148-sort-list/)

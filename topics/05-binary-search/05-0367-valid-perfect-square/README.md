@@ -93,5 +93,5 @@ num = 14 (the "no" case).
 
 ## Follow-ups
 - **Return ⌊√x⌋ instead of a yes/no:** [LC 0069 Sqrt(x)](../04-0069-sqrtx/)
-- **Is c a sum of two squares?** two pointers over [0, √c]: LC 0633 Sum of Square Numbers (not added yet)
+- **Is c a sum of two squares?** two pointers over [0, √c]: [LC 0633 Sum of Square Numbers](../../02-two-pointers/10-0633-sum-of-square-numbers/)
 - **Plain sorted-array search:** [LC 0704 Binary Search](../01-0704-binary-search/)

@@ -88,6 +88,6 @@ One pointer, unlinking equal successors.
 - Contrast with LC 82 (drop every copy), which needs a dummy.
 
 ## Follow-ups
-- **Remove every value that has duplicates:** [LC 0082 Remove Duplicates from Sorted List II](../09-0082-remove-duplicates-from-sorted-list-ii/)
+- **Remove every value that has duplicates:** [LC 0082 Remove Duplicates from Sorted List II](../11-0082-remove-duplicates-from-sorted-list-ii/)
 - **Array version with two pointers:** [LC 0026 Remove Duplicates from Sorted Array](../../02-two-pointers/03-0026-remove-duplicates-from-sorted-array/)
-- **Remove by value:** LC 0203 Remove Linked List Elements (not added yet)
+- **Remove by value:** [LC 0203 Remove Linked List Elements](../04-0203-remove-linked-list-elements/)

@@ -84,6 +84,7 @@ return len(tails)
 - **Min pieces instead of all partitions:** cuts[i] = min(cuts[j−1] + 1) over palindromic s[j..i], using an O(1) palindrome table (0132).
 - **Wildcard digits:** same recurrence, each term multiplied by the number of possible readings, mod 10⁹+7 (0639).
 - **Pairwise smashing / signed sum:** reduces to min-difference subset partition, a 0/1 knapsack to total/2 (1049).
+- **Distinct subsequences with a rule:** count by last character and overwrite (`end1 = end0 + end1 + 1`); handle exceptions like the lone "0" outside the recurrence (1987).
 
 ## ⚠️ Pitfalls
 - **Fuzzy state definitions:** write "dp[i] = … for the first i items" before coding. Most off-by-ones come from here.
@@ -109,9 +110,10 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 10. **Track both max and min when signs flip** (Medium): 0152
 11. **LIS: O(n²) DP, then patience sort, then counting** (Medium): 0300, 0673
 12. **Decode Ways with wildcard case multipliers** (Hard): 0639
-13. **Word Break extended: all sentences, concatenated words** (Hard): 0140, 0472
-14. **Palindrome table plus min-cuts DP over prefixes** (Hard): 0132
-15. **2-D nesting: sort trick reduces to LIS** (Hard): 0354
+13. **Count distinct subsequences by last character** (Hard): 1987
+14. **Word Break extended: all sentences, concatenated words** (Hard): 0140, 0472
+15. **Palindrome table plus min-cuts DP over prefixes** (Hard): 0132
+16. **2-D nesting: sort trick reduces to LIS** (Hard): 0354
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
@@ -134,7 +136,8 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 | 11 | 0300 | [Longest Increasing Subsequence](17-0300-longest-increasing-subsequence/) | Medium | DP / patience sort + binary search | ✅ |
 | 11 | 0673 | [Number of Longest Increasing Subsequence](18-0673-number-of-longest-increasing-subsequence/) | Medium | LIS DP with (len, cnt) | ✅ |
 | 12 | 0639 | [Decode Ways II](19-0639-decode-ways-ii/) | Hard | Decode Ways DP with '*' case multipliers | ✅ |
-| 13 | 0140 | [Word Break II](20-0140-word-break-ii/) | Hard | Memoized DFS returning sentences per suffix | ✅ |
-| 13 | 0472 | [Concatenated Words](21-0472-concatenated-words/) | Hard | Sort by length + Word Break per word | ✅ |
-| 14 | 0132 | [Palindrome Partitioning II](22-0132-palindrome-partitioning-ii/) | Hard | Palindrome table + min-cuts DP | ✅ |
-| 15 | 0354 | [Russian Doll Envelopes](23-0354-russian-doll-envelopes/) | Hard | Sort (w asc, h desc) + LIS binary search | ✅ |
+| 13 | 1987 | [Number of Unique Good Subsequences](20-1987-number-of-unique-good-subsequences/) | Hard | Distinct subsequences by last digit, lone "0" separate | ✅ |
+| 14 | 0140 | [Word Break II](21-0140-word-break-ii/) | Hard | Memoized DFS returning sentences per suffix | ✅ |
+| 14 | 0472 | [Concatenated Words](22-0472-concatenated-words/) | Hard | Sort by length + Word Break per word | ✅ |
+| 15 | 0132 | [Palindrome Partitioning II](23-0132-palindrome-partitioning-ii/) | Hard | Palindrome table + min-cuts DP | ✅ |
+| 16 | 0354 | [Russian Doll Envelopes](24-0354-russian-doll-envelopes/) | Hard | Sort (w asc, h desc) + LIS binary search | ✅ |

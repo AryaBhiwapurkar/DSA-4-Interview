@@ -98,5 +98,5 @@ hi never went negative and the final lo = 0 → **true**. For `"(((*)"` the end 
 
 ## Follow-ups
 - **No wildcards:** [LC 0020 Valid Parentheses](../../04-stack/01-0020-valid-parentheses/)
-- **Longest valid substring:** [LC 0032 Longest Valid Parentheses](../../04-stack/17-0032-longest-valid-parentheses/). Stack of indices or DP.
-- **Fewest removals to make it valid:** [LC 1249 Minimum Remove to Make Valid Parentheses](../../04-stack/04-1249-minimum-remove-to-make-valid-parentheses/)
+- **Longest valid substring:** [LC 0032 Longest Valid Parentheses](../../04-stack/22-0032-longest-valid-parentheses/). Stack of indices or DP.
+- **Fewest removals to make it valid:** [LC 1249 Minimum Remove to Make Valid Parentheses](../../04-stack/06-1249-minimum-remove-to-make-valid-parentheses/)

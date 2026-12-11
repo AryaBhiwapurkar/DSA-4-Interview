@@ -84,6 +84,6 @@ P = [0, -2, -2, 1, -4, -2, -3]
 - Know the follow-up: updates need a Fenwick or segment tree.
 
 ## Follow-ups
-- **2-D version:** [LC 0304 Range Sum Query 2D - Immutable](../29-0304-range-sum-query-2d-immutable/)
+- **2-D version:** [LC 0304 Range Sum Query 2D - Immutable](../34-0304-range-sum-query-2d-immutable/)
 - **With point updates:** [LC 0307 Range Sum Query - Mutable](../../20-advanced-data-structures/01-0307-range-sum-query-mutable/). Fenwick tree, O(log n) both ways.
-- **Count subarrays with a given sum:** [LC 0560 Subarray Sum Equals K](../30-0560-subarray-sum-equals-k/)
+- **Count subarrays with a given sum:** [LC 0560 Subarray Sum Equals K](../35-0560-subarray-sum-equals-k/)

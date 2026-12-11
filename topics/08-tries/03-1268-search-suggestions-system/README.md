@@ -94,5 +94,5 @@ Sorted: [mobile, moneypot, monitor, mouse, mousepad], searchWord "mouse".
 
 ## Follow-ups
 - **Plain trie:** [LC 0208 Implement Trie (Prefix Tree)](../01-0208-implement-trie-prefix-tree/)
-- **Ranked by frequency, with live updates:** LC 0642 Design Search Autocomplete System (not added yet)
+- **Ranked by frequency, with live updates:** [LC 0642 Design Search Autocomplete System](../06-0642-design-search-autocomplete-system/)
 - **lower_bound itself:** [LC 0035 Search Insert Position](../../05-binary-search/02-0035-search-insert-position/)

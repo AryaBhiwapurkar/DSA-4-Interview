@@ -39,6 +39,12 @@ C++17 (`#include <bits/stdc++.h>`), Python 3.10+, Go (stdlib only).
 | Pad with sentinels at both ends | `v.insert(v.begin(), 0); v.push_back(n);` | `[0] + sorted(a) + [n]` | `a = append([]int{0}, a...); a = append(a, n)` |
 | Replace a slice with a different-length list | `a.erase(a.begin()+i, a.begin()+j); a.insert(a.begin()+i, mid.begin(), mid.end());` | `a[i:j] = mid` | `a = slices.Replace(a, i, j, mid...)` |
 | Zip two sequences, pad the shorter | index loop with `k < size ? a[k] : pad` | `itertools.zip_longest(a, b, fillvalue=p)` | index loop with bounds check |
+| Min and max in one pass | `auto [mn, mx] = minmax_element(a.begin(), a.end());` | `min(a), max(a)` | `slices.Min(a), slices.Max(a)` |
+| Compare two ranges without copying | `lexicographical_compare(a.begin()+i, a.end(), b.begin()+j, b.end())` | `a[i:] < b[j:]` (copies) | `slices.Compare(a[i:], b[j:]) < 0` |
+| Run lengths of equal values | loop: `j = i; while (j < n && a[j] == a[i]) j++;` | `[(k, len(list(g))) for k, g in groupby(a)]` | loop with two indices |
+| Remove the first occurrence of a value | `v.erase(find(v.begin(), v.end(), x))` (check `!= end()` first) | `a.remove(x)` (ValueError if absent) | `i := slices.Index(a, x); a = slices.Delete(a, i, i+1)` |
+| Skip to the k-th item of an iterator | `std::next(it, k)` / `advance(it, k)` | `next(itertools.islice(it, k, None))` | loop or index the slice |
+| Count with a condition | `cnt += (x == 0);` (bool → 0/1) | `cnt += x == 0` | `if x == 0 { cnt++ }` (no bool → int) |
 
 ## Hashmap
 
@@ -56,6 +62,7 @@ C++17 (`#include <bits/stdc++.h>`), Python 3.10+, Go (stdlib only).
 | Pointer / identity key | `unordered_map<Node*, Node*>` | objects hash by identity; or `id(obj)` | `map[*Node]*Node` |
 | Point / pair key | `map<pair<int,int>, int>` (no hash needed) or key `x * K + y` | `Counter[(x, y)]` (reads don't insert) | `map[[2]int]int` |
 | Clear | `m.clear();` | `m.clear()` | `clear(m)` (Go 1.21+) |
+| Map keyed by a whole array | `map<vector<int>, int>` (ordered map; `unordered_map` needs a hash) | `dict` with `tuple(a)` as key | `map[[N]int]int` (fixed size) or `map[string]int` |
 
 ## Set
 
@@ -177,6 +184,7 @@ func (h *IntHeap) Pop() any {
 | Node with parent pointer | `Node *left = nullptr, *right = nullptr, *parent = nullptr;` | `self.parent: Optional["Node"] = None` | `Parent *Node` field |
 | Backtrack a path | `path.push_back(v); dfs(...); path.pop_back();` | `path.append(v); dfs(...); path.pop()` | `path = append(path, v); dfs(...); path = path[:len(path)-1]` |
 | Append a binary digit | `(cur << 1) \| bit` (parenthesise) | `cur << 1 \| bit` | `cur<<1 \| bit` |
+| Reference to a child slot (insert) | `TreeNode*& slot = v < n->val ? n->left : n->right; if (!slot) slot = new TreeNode(v);` | no references: branch on left / right | `slot := &n.Left` (pointer to pointer) |
 
 ## Sort with Comparator
 
@@ -212,7 +220,7 @@ C++ comparators must be strict (`<`, never `<=`) or sort can crash.
 | Mutable build | `string t; t += c;` | `parts.append(c)` then `"".join(parts)` | `var sb strings.Builder; sb.WriteByte(c); sb.String()` |
 | Substring | `s.substr(start, len)` | `s[l:r]` | `s[l:r]` |
 | Split | `stringstream ss(s); while (ss >> w)` | `s.split()` | `strings.Fields(s)` |
-| Split on a char (keep empties) | `while (getline(ss, part, '/'))` | `s.split("/")` | `strings.Split(s, "/")` |
+| Split on a char (getline drops a trailing empty part) | `while (getline(ss, part, '/'))` | `s.split("/")` | `strings.Split(s, "/")` |
 | Int <-> string | `stoi(s)`, `to_string(x)` | `int(s)`, `str(x)` | `strconv.Atoi(s)`, `strconv.Itoa(x)` |
 | Is digit / alnum | `isdigit(c)`, `isalnum(c)` | `c.isdigit()`, `c.isalnum()` | `unicode.IsDigit(r)`, `unicode.IsLetter(r)` |
 | Sort chars | `sort(s.begin(), s.end());` | `"".join(sorted(s))` | `b := []byte(s); slices.Sort(b); string(b)` |
@@ -228,6 +236,11 @@ C++ comparators must be strict (`<`, never `<=`) or sort can crash.
 | Bool to 0/1 | `int(b)` or implicit | `int(b)` | helper `b2i(b)` (no conversion) |
 | Print bool as word | `cout << boolalpha << b` | `str(b).lower()` (prints `True`) | `fmt.Println(b)` / `%t` |
 | Fixed decimals | `printf("%.5f", x)` | `f"{x:.5f}"` | `fmt.Printf("%.5f", x)` |
+| Full-string regex match | `regex_match(s, regex(p))` (`regex_search` for substrings) | `re.fullmatch(p, s)` | `regexp.MustCompile("^" + p + "$").MatchString(s)` |
+| Hex digit check | `isxdigit((unsigned char)c)` | `c in string.hexdigits` | `strings.ContainsRune("0123456789abcdefABCDEF", r)` |
+| Split on a char keeping a trailing empty part | manual loop: `if (c == sep) parts.emplace_back(); else parts.back() += c;` (`getline` drops a trailing empty part) | `s.split(sep)` | `strings.Split(s, sep)` |
+| Rolling hash, slide one char | `h = h * B - s[i-1] * pw + s[i+L-1]` with `unsigned long long` (wraps mod 2⁶⁴) | `h = (h * B - ord(s[i-1]) * pw + ord(s[i+L-1])) % MOD` | `h = h*B - uint64(s[i-1])*pw + uint64(s[i+L-1])` (uint64 wraps) |
+| Compare two substrings without copying | `s.compare(i, L, s, j, L) == 0` | `s[i:i+L] == s[j:j+L]` (copies) | `s[i:i+L] == s[j:j+L]` (no copy, slices share memory) |
 
 Python and Go strings are immutable; C++ `std::string` is mutable.
 
@@ -260,6 +273,8 @@ Python and Go strings are immutable; C++ `std::string` is mutable.
 | Negate a possibly-INT_MIN int | `long long N = n; N = -N;` | not needed | `int64(n)` first |
 | Readable big constants | `1'000'000'007` (C++14 digit separators) | `10**9 + 7` or `1_000_000_007` | `1_000_000_007` |
 | Absolute value of INT_MIN | `llabs((long long)x)` (`abs(INT_MIN)` is UB) | `abs(x)` (no overflow) | `int64` cast, then negate |
+| Euclidean distance without overflow | `hypot(dx, dy)` | `math.dist(p, q)` / `math.hypot(dx, dy)` | `math.Hypot(dx, dy)` |
+| Upper midpoint (largest feasible) | `lo + (hi - lo + 1) / 2` | `(lo + hi + 1) // 2` | `lo + (hi-lo+1)/2` |
 
 ## Recursion / Loops
 
@@ -323,3 +338,4 @@ Python and Go strings are immutable; C++ `std::string` is mutable.
 | Set bit k safely | `x \| (1u << k)` (`1 << 31` on int overflows) | `x \| (1 << k)` | `x \| (1 << k)` |
 | Parse / print binary | `stoull(s, nullptr, 2)` (≤ 64 bits), `bitset<32>(x).to_string()` | `int(s, 2)`, `bin(x)[2:]` | `strconv.ParseInt(s, 2, 64)`, `strconv.FormatInt(x, 2)` |
 | XOR of a whole list | `for (int v : a) x ^= v;` | `reduce(operator.xor, a, 0)` | `for _, v := range a { x ^= v }` |
+| Iterate all submasks of mask | `for (int s = mask; ; s = (s - 1) & mask) { ...; if (!s) break; }` | `s = mask` then loop `s = (s - 1) & mask`, stop after s == 0 | same as C++ |

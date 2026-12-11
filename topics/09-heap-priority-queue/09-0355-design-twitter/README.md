@@ -85,6 +85,6 @@ Second feed(1): tweets[1] = [(0,5)], tweets[2] = [(1,6)]
 - Recognize the k-way merge and stop early at 10.
 
 ## Follow-ups
-- **Merging sorted lists in general:** [LC 0023 Merge k Sorted Lists](../../06-linked-list/25-0023-merge-k-sorted-lists/)
+- **Merging sorted lists in general:** [LC 0023 Merge k Sorted Lists](../../06-linked-list/28-0023-merge-k-sorted-lists/)
 - **Scale:** precompute feeds on write (fan-out on write) vs. merge on read; celebrities break fan-out.
 - **Cap stored tweets per user at 10:** older tweets can never appear in a feed.

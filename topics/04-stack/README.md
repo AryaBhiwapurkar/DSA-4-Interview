@@ -116,6 +116,9 @@ if c == '(' {
 - **Index stack with a base marker:** the bottom index marks where the current valid run starts (0032).
 - **Unmatched brackets:** stack of '(' indices plus marks for stray ')' (1249); one bracket type collapses to a counter (0921).
 - **2-D to 1-D:** per-row histograms reduce Maximal Rectangle to 0084 (0085).
+- **Two stacks make a queue:** pour the inbox into the outbox only when the outbox is empty; each element moves once, so amortized O(1) (0232).
+- **Lazy iterator over nested data:** a stack of (container, index) frames replaces recursion; do the descending in hasNext so empty sub-lists are skipped (0341).
+- **Keep exactly k (not remove k):** pop only while `stack size − 1 + elements left ≥ k` (1673); two arrays → try every split and merge by comparing remaining suffixes (0321).
 
 ## ⚠️ Pitfalls
 - **Reading the top of an empty stack:** always check empty first (`st.back()` on empty is UB in C++, a panic in Go).
@@ -130,41 +133,52 @@ if c == '(' {
 Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
 
 1. **Push opens, pop on matching close** (Easy): 0020
-2. **First monotonic stack: next greater element** (Easy): 0496
-3. **Parentheses balance with a counter, no stack** (Medium): 0921, 1249
-4. **Augment the stack with extra state** (Medium): 0155, 0150
-5. **Stack as a path/token processor** (Medium): 0071
-6. **Monotonic stack: wait for a bigger value** (Medium): 0739, 0503, 0901
-7. **Greedy pops for the smallest result** (Medium): 0402, 0316
-8. **Sort first, then stack collapses fleets** (Medium): 0853
-9. **Generate valid strings by open/close counts** (Medium): 0022
-10. **Operator precedence without parentheses** (Medium): 0227
-11. **Contribution counting via previous/next smaller** (Medium): 0907
-12. **Stack of indices with a base marker** (Hard): 0032
-13. **Largest rectangle: pop computes width** (Hard): 0084
-14. **Reduce 2-D to histogram per row** (Hard): 0085
-15. **Parentheses and signs in an expression** (Hard): 0224, 0772
+2. **Two stacks reverse order: a queue from stacks** (Easy): 0232
+3. **First monotonic stack: next greater element** (Easy): 0496
+4. **Parentheses balance: counters, then an index stack** (Medium): 0921, 1541, 1249
+5. **Augment the stack with extra state** (Medium): 0155, 0150
+6. **Stack as a path/token processor** (Medium): 0071
+7. **Explicit stack of frames replaces recursion** (Medium): 0341
+8. **Monotonic stack: wait for a bigger value** (Medium): 0739, 0503, 0901
+9. **Greedy pops for the smallest result** (Medium): 0402, 1673, 0316
+10. **Sort first, then stack collapses fleets** (Medium): 0853
+11. **Generate valid strings by open/close counts** (Medium): 0022
+12. **Operator precedence without parentheses** (Medium): 0227
+13. **Contribution counting via previous/next smaller** (Medium): 0907, 2104
+14. **Stack of indices with a base marker** (Hard): 0032
+15. **Largest rectangle: pop computes width** (Hard): 0084
+16. **Reduce 2-D to histogram per row** (Hard): 0085
+17. **Greedy stack per array, then suffix merge** (Hard): 0321
+18. **Parentheses and signs in an expression** (Hard): 0224, 0772
+19. **Same evaluator with polynomial values** (Hard): 0770
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
 | 1 | 0020 | [Valid Parentheses](01-0020-valid-parentheses/) | Easy | Stack matching | ✅ |
-| 2 | 0496 | [Next Greater Element I](02-0496-next-greater-element-i/) | Easy | Monotonic stack + map | ✅ |
-| 3 | 0921 | [Minimum Add to Make Parentheses Valid](03-0921-minimum-add-to-make-parentheses-valid/) | Medium | Balance counter | ✅ |
-| 3 | 1249 | [Minimum Remove to Make Valid Parentheses](04-1249-minimum-remove-to-make-valid-parentheses/) | Medium | Stack of unmatched indices | ✅ |
-| 4 | 0155 | [Min Stack](05-0155-min-stack/) | Medium | Stack of (val, min) | ✅ |
-| 4 | 0150 | [Evaluate Reverse Polish Notation](06-0150-evaluate-reverse-polish-notation/) | Medium | Operand stack | ✅ |
-| 5 | 0071 | [Simplify Path](07-0071-simplify-path/) | Medium | Stack of directory names | ✅ |
-| 6 | 0739 | [Daily Temperatures](08-0739-daily-temperatures/) | Medium | Monotonic decreasing stack | ✅ |
-| 6 | 0503 | [Next Greater Element II](09-0503-next-greater-element-ii/) | Medium | Monotonic stack, two passes (circular) | ✅ |
-| 6 | 0901 | [Online Stock Span](10-0901-online-stock-span/) | Medium | Monotonic stack with spans | ✅ |
-| 7 | 0402 | [Remove K Digits](11-0402-remove-k-digits/) | Medium | Monotonic increasing stack | ✅ |
-| 7 | 0316 | [Remove Duplicate Letters](12-0316-remove-duplicate-letters/) | Medium | Monotonic stack + last occurrence | ✅ |
-| 8 | 0853 | [Car Fleet](13-0853-car-fleet/) | Medium | Sort by position + stack of arrival times | ✅ |
-| 9 | 0022 | [Generate Parentheses](14-0022-generate-parentheses/) | Medium | Backtracking on open/close counts | ✅ |
-| 10 | 0227 | [Basic Calculator II](15-0227-basic-calculator-ii/) | Medium | Stack of terms, apply * / immediately | ✅ |
-| 11 | 0907 | [Sum of Subarray Minimums](16-0907-sum-of-subarray-minimums/) | Medium | Monotonic stack, contribution counting | ✅ |
-| 12 | 0032 | [Longest Valid Parentheses](17-0032-longest-valid-parentheses/) | Hard | Stack of indices with base | ✅ |
-| 13 | 0084 | [Largest Rectangle in Histogram](18-0084-largest-rectangle-in-histogram/) | Hard | Monotonic increasing stack | ✅ |
-| 14 | 0085 | [Maximal Rectangle](19-0085-maximal-rectangle/) | Hard | Histogram per row + largest rectangle | ✅ |
-| 15 | 0224 | [Basic Calculator](20-0224-basic-calculator/) | Hard | Stack for sign/paren context | ✅ |
-| 15 | 0772 | [Basic Calculator III](21-0772-basic-calculator-iii/) | Hard | Recursive previous-operator stack | ✅ |
+| 2 | 0232 | [Implement Queue using Stacks](02-0232-implement-queue-using-stacks/) | Easy | Inbox/outbox stacks, amortized O(1) | ✅ |
+| 3 | 0496 | [Next Greater Element I](03-0496-next-greater-element-i/) | Easy | Monotonic stack + map | ✅ |
+| 4 | 0921 | [Minimum Add to Make Parentheses Valid](04-0921-minimum-add-to-make-parentheses-valid/) | Medium | Balance counter | ✅ |
+| 4 | 1541 | [Minimum Insertions to Balance a Parentheses String](05-1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | Owed-')' counter, odd-need fix | ✅ |
+| 4 | 1249 | [Minimum Remove to Make Valid Parentheses](06-1249-minimum-remove-to-make-valid-parentheses/) | Medium | Stack of unmatched indices | ✅ |
+| 5 | 0155 | [Min Stack](07-0155-min-stack/) | Medium | Stack of (val, min) | ✅ |
+| 5 | 0150 | [Evaluate Reverse Polish Notation](08-0150-evaluate-reverse-polish-notation/) | Medium | Operand stack | ✅ |
+| 6 | 0071 | [Simplify Path](09-0071-simplify-path/) | Medium | Stack of directory names | ✅ |
+| 7 | 0341 | [Flatten Nested List Iterator](10-0341-flatten-nested-list-iterator/) | Medium | Lazy stack of (list, index) | ✅ |
+| 8 | 0739 | [Daily Temperatures](11-0739-daily-temperatures/) | Medium | Monotonic decreasing stack | ✅ |
+| 8 | 0503 | [Next Greater Element II](12-0503-next-greater-element-ii/) | Medium | Monotonic stack, two passes (circular) | ✅ |
+| 8 | 0901 | [Online Stock Span](13-0901-online-stock-span/) | Medium | Monotonic stack with spans | ✅ |
+| 9 | 0402 | [Remove K Digits](14-0402-remove-k-digits/) | Medium | Monotonic increasing stack | ✅ |
+| 9 | 1673 | [Find the Most Competitive Subsequence](15-1673-find-the-most-competitive-subsequence/) | Medium | Monotonic stack + keep-k guard | ✅ |
+| 9 | 0316 | [Remove Duplicate Letters](16-0316-remove-duplicate-letters/) | Medium | Monotonic stack + last occurrence | ✅ |
+| 10 | 0853 | [Car Fleet](17-0853-car-fleet/) | Medium | Sort by position + stack of arrival times | ✅ |
+| 11 | 0022 | [Generate Parentheses](18-0022-generate-parentheses/) | Medium | Backtracking on open/close counts | ✅ |
+| 12 | 0227 | [Basic Calculator II](19-0227-basic-calculator-ii/) | Medium | Stack of terms, apply * / immediately | ✅ |
+| 13 | 0907 | [Sum of Subarray Minimums](20-0907-sum-of-subarray-minimums/) | Medium | Monotonic stack, contribution counting | ✅ |
+| 13 | 2104 | [Sum of Subarray Ranges](21-2104-sum-of-subarray-ranges/) | Medium | Contribution: sum of max − sum of min | ✅ |
+| 14 | 0032 | [Longest Valid Parentheses](22-0032-longest-valid-parentheses/) | Hard | Stack of indices with base | ✅ |
+| 15 | 0084 | [Largest Rectangle in Histogram](23-0084-largest-rectangle-in-histogram/) | Hard | Monotonic increasing stack | ✅ |
+| 16 | 0085 | [Maximal Rectangle](24-0085-maximal-rectangle/) | Hard | Histogram per row + largest rectangle | ✅ |
+| 17 | 0321 | [Create Maximum Number](25-0321-create-maximum-number/) | Hard | Split k, max subsequence per array, suffix merge | ✅ |
+| 18 | 0224 | [Basic Calculator](26-0224-basic-calculator/) | Hard | Stack for sign/paren context | ✅ |
+| 18 | 0772 | [Basic Calculator III](27-0772-basic-calculator-iii/) | Hard | Recursive previous-operator stack | ✅ |
+| 19 | 0770 | [Basic Calculator IV](28-0770-basic-calculator-iv/) | Hard | Two-stack evaluator with polynomial values | ✅ |

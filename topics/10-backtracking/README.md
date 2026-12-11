@@ -89,6 +89,8 @@ def dfs(r, c, i):
 - **Bitmask state when n ≤ 16–20:** dp over used elements (0698), memo on (cell, visited mask) (0980); bitmasks for row/col/box checks (0037).
 - **Cover every cell:** pass "cells left" and accept at the end only when it hits zero (0980).
 - **Symmetry pruning:** never try a second empty bucket after the first failed (0698).
+- **Paths in a DAG:** no visited set is needed; push / recurse / pop one path and copy it only at the target (0797).
+- **Minimise the largest bucket:** cut any branch where a bucket already reaches the best answer, and give an item to only the first empty bucket (2305); equal-size buckets also skip buckets with the same current fill (0473).
 
 ## ⚠️ Pitfalls
 - **Saving a reference instead of a copy:** Python `path[:]`, Go `slices.Clone(path)`. C++ `push_back(path)` copies already.
@@ -103,15 +105,17 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 
 1. **Include/exclude and choose-k basics** (Medium): 0078, 0077
 2. **Build full arrangements, one choice per slot** (Medium): 0046, 0017
-3. **Hit a target sum, prune when over** (Medium): 0039, 0216
-4. **Sort and skip duplicates at the same depth** (Medium): 0090, 0040, 0047
-5. **Backtrack on cut points of a string** (Medium): 0131, 0093
-6. **Grid DFS with mark and undo** (Medium): 0079
-7. **Richer state: bijection maps, k buckets** (Medium): 0291, 0698
-8. **Constraint sets for columns and diagonals** (Hard): 0051, 0052
-9. **Bitmask constraints, fill the most constrained cell** (Hard): 0037
-10. **Grid DFS that must cover every cell** (Hard): 0980
-11. **Prune with exact removal budgets** (Hard): 0301
+3. **Walk every DAG path with one shared list** (Medium): 0797
+4. **Hit a target sum, prune when over** (Medium): 0039, 0216
+5. **Sort and skip duplicates at the same depth** (Medium): 0090, 0040, 0047
+6. **Backtrack on cut points of a string** (Medium): 0131, 0093
+7. **Grid DFS with mark and undo** (Medium): 0079
+8. **Backtrack a bijection with map and used set** (Medium): 0291
+9. **Fill k buckets, prune overflow and symmetry** (Medium): 2305, 0473, 0698
+10. **Constraint sets for columns and diagonals** (Hard): 0051, 0052
+11. **Bitmask constraints, fill the most constrained cell** (Hard): 0037
+12. **Grid DFS that must cover every cell** (Hard): 0980
+13. **Prune with exact removal budgets** (Hard): 0301
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
@@ -119,18 +123,21 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 | 1 | 0077 | [Combinations](02-0077-combinations/) | Medium | Backtrack choose k | ✅ |
 | 2 | 0046 | [Permutations](03-0046-permutations/) | Medium | Backtrack with used[] | ✅ |
 | 2 | 0017 | [Letter Combinations of a Phone Number](04-0017-letter-combinations-of-a-phone-number/) | Medium | Backtrack over digit map | ✅ |
-| 3 | 0039 | [Combination Sum](05-0039-combination-sum/) | Medium | Backtrack with reuse | ✅ |
-| 3 | 0216 | [Combination Sum III](06-0216-combination-sum-iii/) | Medium | Choose increasing digits, prune | ✅ |
-| 4 | 0090 | [Subsets II](07-0090-subsets-ii/) | Medium | Sort + skip duplicates | ✅ |
-| 4 | 0040 | [Combination Sum II](08-0040-combination-sum-ii/) | Medium | Sort + skip duplicates, no reuse | ✅ |
-| 4 | 0047 | [Permutations II](09-0047-permutations-ii/) | Medium | Sort + used[] + skip duplicates | ✅ |
-| 5 | 0131 | [Palindrome Partitioning](10-0131-palindrome-partitioning/) | Medium | Backtrack on cut points | ✅ |
-| 5 | 0093 | [Restore IP Addresses](11-0093-restore-ip-addresses/) | Medium | Partition into 4 valid segments | ✅ |
-| 6 | 0079 | [Word Search](12-0079-word-search/) | Medium | Grid DFS backtracking | ✅ |
-| 7 | 0291 | [Word Pattern II](13-0291-word-pattern-ii/) | Medium | Backtrack a bijection (map + used set) | ✅ |
-| 7 | 0698 | [Partition to K Equal Sum Subsets](14-0698-partition-to-k-equal-sum-subsets/) | Medium | Bitmask DP / bucket backtracking | ✅ |
-| 8 | 0051 | [N-Queens](15-0051-n-queens/) | Hard | Backtrack with col/diag sets | ✅ |
-| 8 | 0052 | [N-Queens II](16-0052-n-queens-ii/) | Hard | Backtrack with col/diag sets (count) | ✅ |
-| 9 | 0037 | [Sudoku Solver](17-0037-sudoku-solver/) | Hard | Backtrack with row/col/box bitmasks | ✅ |
-| 10 | 0980 | [Unique Paths III](18-0980-unique-paths-iii/) | Hard | Grid DFS covering all cells | ✅ |
-| 11 | 0301 | [Remove Invalid Parentheses](19-0301-remove-invalid-parentheses/) | Hard | DFS with removal budgets | ✅ |
+| 3 | 0797 | [All Paths From Source to Target](05-0797-all-paths-from-source-to-target/) | Medium | DFS over a DAG with one shared path | ✅ |
+| 4 | 0039 | [Combination Sum](06-0039-combination-sum/) | Medium | Backtrack with reuse | ✅ |
+| 4 | 0216 | [Combination Sum III](07-0216-combination-sum-iii/) | Medium | Choose increasing digits, prune | ✅ |
+| 5 | 0090 | [Subsets II](08-0090-subsets-ii/) | Medium | Sort + skip duplicates | ✅ |
+| 5 | 0040 | [Combination Sum II](09-0040-combination-sum-ii/) | Medium | Sort + skip duplicates, no reuse | ✅ |
+| 5 | 0047 | [Permutations II](10-0047-permutations-ii/) | Medium | Sort + used[] + skip duplicates | ✅ |
+| 6 | 0131 | [Palindrome Partitioning](11-0131-palindrome-partitioning/) | Medium | Backtrack on cut points | ✅ |
+| 6 | 0093 | [Restore IP Addresses](12-0093-restore-ip-addresses/) | Medium | Partition into 4 valid segments | ✅ |
+| 7 | 0079 | [Word Search](13-0079-word-search/) | Medium | Grid DFS backtracking | ✅ |
+| 8 | 0291 | [Word Pattern II](14-0291-word-pattern-ii/) | Medium | Backtrack a bijection (map + used set) | ✅ |
+| 9 | 2305 | [Fair Distribution of Cookies](15-2305-fair-distribution-of-cookies/) | Medium | k buckets, prune by best + empty-child symmetry | ✅ |
+| 9 | 0473 | [Matchsticks to Square](16-0473-matchsticks-to-square/) | Medium | 4 equal buckets, sort desc + equal-fill skip | ✅ |
+| 9 | 0698 | [Partition to K Equal Sum Subsets](17-0698-partition-to-k-equal-sum-subsets/) | Medium | Bitmask DP / bucket backtracking | ✅ |
+| 10 | 0051 | [N-Queens](18-0051-n-queens/) | Hard | Backtrack with col/diag sets | ✅ |
+| 10 | 0052 | [N-Queens II](19-0052-n-queens-ii/) | Hard | Backtrack with col/diag sets (count) | ✅ |
+| 11 | 0037 | [Sudoku Solver](20-0037-sudoku-solver/) | Hard | Backtrack with row/col/box bitmasks | ✅ |
+| 12 | 0980 | [Unique Paths III](21-0980-unique-paths-iii/) | Hard | Grid DFS covering all cells | ✅ |
+| 13 | 0301 | [Remove Invalid Parentheses](22-0301-remove-invalid-parentheses/) | Hard | DFS with removal budgets | ✅ |

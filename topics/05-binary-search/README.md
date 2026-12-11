@@ -128,6 +128,9 @@ for lo <= hi {
 - **Unknown size:** double hi until it passes the target, then search (0702).
 - **k-th smallest of an implicit set:** binary search the value and count how many are ≤ it (0719).
 - **Not really binary search:** a sorted-rows-and-columns matrix uses a staircase walk from the top-right (0240).
+- **Maximise the minimum:** same answer search as 0410 but keep the largest feasible value; use the upper midpoint `(lo + hi + 1) / 2` with `lo = mid` (1231).
+- **Search on a length:** if a length-L property holds, L − 1 holds too, so binary search L and check each with a rolling hash (1044).
+- **Composite searches:** split a structure at a pivot, then run ordinary searches on each monotone side (1095).
 
 ## ⚠️ Pitfalls
 - **Mixing templates:** `lo <= hi` pairs with `hi = mid - 1`; `lo < hi` pairs with `hi = mid`. Mixing them gives infinite loops or skipped candidates.
@@ -144,16 +147,19 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 1. **Classic search on a sorted array** (Easy): 0704
 2. **Lower bound / first true of predicate** (Easy): 0035, 0278
 3. **Search an answer range, integer roots** (Easy): 0069, 0367
-4. **Lower and upper bound together** (Medium): 0034, 0074
-5. **Find bounds first, then search** (Medium): 0702, 0981
-6. **Binary search on slope, not values** (Medium): 0852, 0162
-7. **Rotated arrays: find the sorted half** (Medium): 0153, 0033, 0081
-8. **Staircase elimination in a 2-D matrix** (Medium): 0240, 0275
-9. **Binary search on the answer with a feasibility check** (Medium): 0875, 1283, 1011
-10. **Rotated minimum with duplicates** (Hard): 0154
-11. **Answer search + greedy partition** (Hard): 0410
-12. **Search on value, count pairs with two pointers** (Hard): 0719
-13. **Partition two arrays at the median** (Hard): 0004
+4. **Staircase or per-row search in a sorted matrix** (Easy): 1351
+5. **Lower and upper bound together** (Medium): 0034, 0074
+6. **Find bounds first, then search** (Medium): 0702, 0981
+7. **Binary search on slope, not values** (Medium): 0852, 0162
+8. **Rotated arrays: find the sorted half** (Medium): 0153, 0033, 0081
+9. **Staircase elimination in a 2-D matrix** (Medium): 0240, 0275
+10. **Binary search on the answer with a feasibility check** (Medium): 0875, 1283, 1011
+11. **Find the peak, then search both sorted sides** (Hard): 1095
+12. **Rotated minimum with duplicates** (Hard): 0154
+13. **Answer search + greedy partition (min-max, max-min)** (Hard): 0410, 1231
+14. **Search on value, count elements up to mid** (Hard): 0668, 0719
+15. **Binary search on length with a rolling hash** (Hard): 1044
+16. **Partition two arrays at the median** (Hard): 0004
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
@@ -162,21 +168,26 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 | 2 | 0278 | [First Bad Version](03-0278-first-bad-version/) | Easy | First true of a predicate | ✅ |
 | 3 | 0069 | [Sqrt(x)](04-0069-sqrtx/) | Easy | Binary search on answer | ✅ |
 | 3 | 0367 | [Valid Perfect Square](05-0367-valid-perfect-square/) | Easy | Binary search on the root | ✅ |
-| 4 | 0034 | [Find First and Last Position of Element in Sorted Array](06-0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium | Lower & upper bound | ✅ |
-| 4 | 0074 | [Search a 2D Matrix](07-0074-search-a-2d-matrix/) | Medium | Treat as flat sorted array | ✅ |
-| 5 | 0702 | [Search in a Sorted Array of Unknown Size](08-0702-search-in-a-sorted-array-of-unknown-size/) | Medium | Exponential bound + binary search | ✅ |
-| 5 | 0981 | [Time Based Key-Value Store](09-0981-time-based-key-value-store/) | Medium | Hashmap + binary search on time | ✅ |
-| 6 | 0852 | [Peak Index in a Mountain Array](10-0852-peak-index-in-a-mountain-array/) | Medium | Binary search on slope | ✅ |
-| 6 | 0162 | [Find Peak Element](11-0162-find-peak-element/) | Medium | Binary search on slope | ✅ |
-| 7 | 0153 | [Find Minimum in Rotated Sorted Array](12-0153-find-minimum-in-rotated-sorted-array/) | Medium | Compare mid with right | ✅ |
-| 7 | 0033 | [Search in Rotated Sorted Array](13-0033-search-in-rotated-sorted-array/) | Medium | Find the sorted half | ✅ |
-| 7 | 0081 | [Search in Rotated Sorted Array II](14-0081-search-in-rotated-sorted-array-ii/) | Medium | Sorted half + shrink ends on ties | ✅ |
-| 8 | 0240 | [Search a 2D Matrix II](15-0240-search-a-2d-matrix-ii/) | Medium | Staircase from top-right | ✅ |
-| 8 | 0275 | [H-Index II](16-0275-h-index-ii/) | Medium | First i with c[i] ≥ n − i | ✅ |
-| 9 | 0875 | [Koko Eating Bananas](17-0875-koko-eating-bananas/) | Medium | Binary search on answer | ✅ |
-| 9 | 1283 | [Find the Smallest Divisor Given a Threshold](18-1283-find-the-smallest-divisor-given-a-threshold/) | Medium | Binary search on answer (sum of ceilings) | ✅ |
-| 9 | 1011 | [Capacity To Ship Packages Within D Days](19-1011-capacity-to-ship-packages-within-d-days/) | Medium | Binary search on answer + greedy days | ✅ |
-| 10 | 0154 | [Find Minimum in Rotated Sorted Array II](20-0154-find-minimum-in-rotated-sorted-array-ii/) | Hard | Compare mid with right, hi−− on ties | ✅ |
-| 11 | 0410 | [Split Array Largest Sum](21-0410-split-array-largest-sum/) | Hard | Binary search on answer + greedy pieces | ✅ |
-| 12 | 0719 | [Find K-th Smallest Pair Distance](22-0719-find-k-th-smallest-pair-distance/) | Hard | Binary search on value + two-pointer count | ✅ |
-| 13 | 0004 | [Median of Two Sorted Arrays](23-0004-median-of-two-sorted-arrays/) | Hard | Binary search on partition | ✅ |
+| 4 | 1351 | [Count Negative Numbers in a Sorted Matrix](06-1351-count-negative-numbers-in-a-sorted-matrix/) | Easy | Staircase walk / per-row lower bound | ✅ |
+| 5 | 0034 | [Find First and Last Position of Element in Sorted Array](07-0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium | Lower & upper bound | ✅ |
+| 5 | 0074 | [Search a 2D Matrix](08-0074-search-a-2d-matrix/) | Medium | Treat as flat sorted array | ✅ |
+| 6 | 0702 | [Search in a Sorted Array of Unknown Size](09-0702-search-in-a-sorted-array-of-unknown-size/) | Medium | Exponential bound + binary search | ✅ |
+| 6 | 0981 | [Time Based Key-Value Store](10-0981-time-based-key-value-store/) | Medium | Hashmap + binary search on time | ✅ |
+| 7 | 0852 | [Peak Index in a Mountain Array](11-0852-peak-index-in-a-mountain-array/) | Medium | Binary search on slope | ✅ |
+| 7 | 0162 | [Find Peak Element](12-0162-find-peak-element/) | Medium | Binary search on slope | ✅ |
+| 8 | 0153 | [Find Minimum in Rotated Sorted Array](13-0153-find-minimum-in-rotated-sorted-array/) | Medium | Compare mid with right | ✅ |
+| 8 | 0033 | [Search in Rotated Sorted Array](14-0033-search-in-rotated-sorted-array/) | Medium | Find the sorted half | ✅ |
+| 8 | 0081 | [Search in Rotated Sorted Array II](15-0081-search-in-rotated-sorted-array-ii/) | Medium | Sorted half + shrink ends on ties | ✅ |
+| 9 | 0240 | [Search a 2D Matrix II](16-0240-search-a-2d-matrix-ii/) | Medium | Staircase from top-right | ✅ |
+| 9 | 0275 | [H-Index II](17-0275-h-index-ii/) | Medium | First i with c[i] ≥ n − i | ✅ |
+| 10 | 0875 | [Koko Eating Bananas](18-0875-koko-eating-bananas/) | Medium | Binary search on answer | ✅ |
+| 10 | 1283 | [Find the Smallest Divisor Given a Threshold](19-1283-find-the-smallest-divisor-given-a-threshold/) | Medium | Binary search on answer (sum of ceilings) | ✅ |
+| 10 | 1011 | [Capacity To Ship Packages Within D Days](20-1011-capacity-to-ship-packages-within-d-days/) | Medium | Binary search on answer + greedy days | ✅ |
+| 11 | 1095 | [Find in Mountain Array](21-1095-find-in-mountain-array/) | Hard | Peak by slope, then search each side | ✅ |
+| 12 | 0154 | [Find Minimum in Rotated Sorted Array II](22-0154-find-minimum-in-rotated-sorted-array-ii/) | Hard | Compare mid with right, hi−− on ties | ✅ |
+| 13 | 0410 | [Split Array Largest Sum](23-0410-split-array-largest-sum/) | Hard | Binary search on answer + greedy pieces | ✅ |
+| 13 | 1231 | [Divide Chocolate](24-1231-divide-chocolate/) | Hard | Maximise the minimum: answer search + greedy | ✅ |
+| 14 | 0668 | [Kth Smallest Number in Multiplication Table](25-0668-kth-smallest-number-in-multiplication-table/) | Hard | Binary search on value + row counts | ✅ |
+| 14 | 0719 | [Find K-th Smallest Pair Distance](26-0719-find-k-th-smallest-pair-distance/) | Hard | Binary search on value + two-pointer count | ✅ |
+| 15 | 1044 | [Longest Duplicate Substring](27-1044-longest-duplicate-substring/) | Hard | Binary search on length + rolling hash | ✅ |
+| 16 | 0004 | [Median of Two Sorted Arrays](28-0004-median-of-two-sorted-arrays/) | Hard | Binary search on partition | ✅ |

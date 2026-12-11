@@ -99,7 +99,7 @@ Fill dp[0..n] left to right, checking each word as the last piece.
 - Complexity in terms of n, W and L, plus the trie or "max word length" optimization.
 
 ## Follow-ups
-- **Return all sentences:** [LC 0140 Word Break II](../20-0140-word-break-ii/). Memoized DFS returning lists.
-- **Words made of other words in the list:** [LC 0472 Concatenated Words](../21-0472-concatenated-words/). Word Break per word.
+- **Return all sentences:** [LC 0140 Word Break II](../21-0140-word-break-ii/). Memoized DFS returning lists.
+- **Words made of other words in the list:** [LC 0472 Concatenated Words](../22-0472-concatenated-words/). Word Break per word.
 - **Faster matching:** put the dictionary in a trie and walk forward from each true dp index.
 - **Similar segmentation DP on digits:** [LC 0091 Decode Ways](../07-0091-decode-ways/)

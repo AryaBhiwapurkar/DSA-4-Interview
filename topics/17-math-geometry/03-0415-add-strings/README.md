@@ -94,6 +94,6 @@ Collected "335" → reversed **"533"**.
 
 ## Follow-ups
 - **Base 2:** [LC 0067 Add Binary](../../18-bit-manipulation/08-0067-add-binary/)
-- **Multiply instead:** [LC 0043 Multiply Strings](../16-0043-multiply-strings/)
-- **Digits in a linked list:** [LC 0002 Add Two Numbers](../../06-linked-list/10-0002-add-two-numbers/)
+- **Multiply instead:** [LC 0043 Multiply Strings](../17-0043-multiply-strings/)
+- **Digits in a linked list:** [LC 0002 Add Two Numbers](../../06-linked-list/12-0002-add-two-numbers/)
 - **Add one to a digit array:** [LC 0066 Plus One](../02-0066-plus-one/)

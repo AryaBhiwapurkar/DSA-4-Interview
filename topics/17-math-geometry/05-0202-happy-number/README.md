@@ -60,7 +60,7 @@ Remember every value. Stop at 1 (happy) or at a repeat (cycle).
 **Why it's the go-to:** obviously correct, three lines, and the bounded-growth argument is all the justification it needs.
 
 ### 2. Floyd's Slow/Fast: O(log n) per step, O(1) space
-Slow takes one step and fast takes two. They meet inside any cycle, and 1 is a fixed point (1 → 1), so check whether the meeting point is 1. Same idea as [LC 0141](../../06-linked-list/05-0141-linked-list-cycle/).
+Slow takes one step and fast takes two. They meet inside any cycle, and 1 is a fixed point (1 → 1), so check whether the meeting point is 1. Same idea as [LC 0141](../../06-linked-list/06-0141-linked-list-cycle/).
 
 ## Dry Run (Approach 1)
 `n = 2`
@@ -91,6 +91,6 @@ The loop stopped at 4 ≠ 1 → **false**.
 - Offer Floyd as the O(1)-space upgrade.
 
 ## Follow-ups
-- **Same cycle detection on a linked list:** [LC 0141 Linked List Cycle](../../06-linked-list/05-0141-linked-list-cycle/)
-- **Where does the cycle start?** [LC 0142 Linked List Cycle II](../../06-linked-list/17-0142-linked-list-cycle-ii/)
-- **Floyd on array indices:** [LC 0287 Find the Duplicate Number](../../06-linked-list/18-0287-find-the-duplicate-number/)
+- **Same cycle detection on a linked list:** [LC 0141 Linked List Cycle](../../06-linked-list/06-0141-linked-list-cycle/)
+- **Where does the cycle start?** [LC 0142 Linked List Cycle II](../../06-linked-list/20-0142-linked-list-cycle-ii/)
+- **Floyd on array indices:** [LC 0287 Find the Duplicate Number](../../06-linked-list/21-0287-find-the-duplicate-number/)

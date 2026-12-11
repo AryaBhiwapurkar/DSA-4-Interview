@@ -89,6 +89,6 @@ Compare each neighbour pair directly with the rank table.
 - The prefix edge case.
 
 ## Follow-ups
-- **Derive the order from sorted words (topological sort):** [LC 0269 Alien Dictionary](../08-0269-alien-dictionary/)
-- **Sort a string by a custom order:** LC 0791 Custom Sort String (not added yet)
+- **Derive the order from sorted words (topological sort):** [LC 0269 Alien Dictionary](../10-0269-alien-dictionary/)
+- **Sort a string by a custom order:** [LC 0791 Custom Sort String](../../01-arrays-hashing/20-0791-custom-sort-string/)
 - **Letter counting basics:** [LC 0242 Valid Anagram](../../01-arrays-hashing/02-0242-valid-anagram/)

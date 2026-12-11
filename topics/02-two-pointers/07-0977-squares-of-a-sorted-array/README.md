@@ -89,4 +89,4 @@ One line. Correct, but ignores the sortedness.
 
 ## Follow-ups
 - **Same back-fill idea:** [LC 0088 Merge Sorted Array](../08-0088-merge-sorted-array/)
-- **Any quadratic f(x) = ax² + bx + c:** LC 0360 Sort Transformed Array (not added yet). Fill from the back if a ≥ 0, from the front if a < 0.
+- **Any quadratic f(x) = ax² + bx + c:** [LC 0360 Sort Transformed Array](../13-0360-sort-transformed-array/). Fill from the back if a ≥ 0, from the front if a < 0.

@@ -96,6 +96,8 @@ if (it != iv.begin() && prev(it)->second >= l) --it; // previous one may overlap
 - **k-booking:** difference map sweep is O(n) per booking and enough for n ≤ 400; a dynamic segment tree is O(log C) (0732).
 - **Range module:** keep intervals merged (including touching ones) so a cover query checks a single interval (0715).
 - **Fenwick vs segment tree:** Fenwick is shorter for sums/counts; a segment tree handles min/max, lazy range updates and custom merges.
+- **2-D Fenwick:** nest the column loop inside the row loop; prefix sums plus inclusion-exclusion give rectangles in O(log m · log n) (0308).
+- **Subarray sums in a range:** count pairs of prefix sums with P[j] − P[i] in [lower, upper]; in merge sort the valid block per left element is found with two forward-only pointers (0327).
 
 ## ⚠️ Pitfalls
 - **Off-by-one in Fenwick:** internal indices are 1-based; `i & -i` on 0 loops forever.
@@ -109,14 +111,17 @@ if (it != iv.begin() && prev(it)->second >= l) --it; // previous one may overlap
 Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
 
 1. **Fenwick and segment trees for range sums** (Medium): 0307
-2. **Count inversions with BIT or merge sort** (Hard): 0315, 0493
-3. **Sweep a difference map for max overlap** (Hard): 0732
-4. **Maintain disjoint intervals in an ordered map** (Hard): 0715
+2. **Fenwick tree in two dimensions** (Hard): 0308
+3. **Count ordered pairs with BIT or merge sort** (Hard): 0315, 0493, 0327
+4. **Sweep a difference map for max overlap** (Hard): 0732
+5. **Maintain disjoint intervals in an ordered map** (Hard): 0715
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
 | 1 | 0307 | [Range Sum Query - Mutable](01-0307-range-sum-query-mutable/) | Medium | Fenwick tree / segment tree | ✅ |
-| 2 | 0315 | [Count of Smaller Numbers After Self](02-0315-count-of-smaller-numbers-after-self/) | Hard | BIT over ranks / merge sort | ✅ |
-| 2 | 0493 | [Reverse Pairs](03-0493-reverse-pairs/) | Hard | Merge sort counting | ✅ |
-| 3 | 0732 | [My Calendar III](04-0732-my-calendar-iii/) | Hard | Difference map sweep / dynamic segment tree | ✅ |
-| 4 | 0715 | [Range Module](05-0715-range-module/) | Hard | Ordered map of disjoint intervals | ✅ |
+| 2 | 0308 | [Range Sum Query 2D - Mutable](02-0308-range-sum-query-2d-mutable/) | Hard | 2-D Fenwick tree | ✅ |
+| 3 | 0315 | [Count of Smaller Numbers After Self](03-0315-count-of-smaller-numbers-after-self/) | Hard | BIT over ranks / merge sort | ✅ |
+| 3 | 0493 | [Reverse Pairs](04-0493-reverse-pairs/) | Hard | Merge sort counting | ✅ |
+| 3 | 0327 | [Count of Range Sum](05-0327-count-of-range-sum/) | Hard | Prefix sums + merge-sort counting / BIT | ✅ |
+| 4 | 0732 | [My Calendar III](06-0732-my-calendar-iii/) | Hard | Difference map sweep / dynamic segment tree | ✅ |
+| 5 | 0715 | [Range Module](07-0715-range-module/) | Hard | Ordered map of disjoint intervals | ✅ |

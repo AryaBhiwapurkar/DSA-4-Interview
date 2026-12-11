@@ -93,6 +93,6 @@ Keep `minPrice`; at each day, `best = max(best, price - minPrice)`, then `minPri
 
 ## Follow-ups
 - **Unlimited transactions:** sum every positive day-to-day gain: [LC 0122 Best Time to Buy and Sell Stock II](../../15-greedy/01-0122-best-time-to-buy-and-sell-stock-ii/)
-- **At most two / k transactions:** state-machine DP: [LC 0123](../../14-2d-dp/26-0123-best-time-to-buy-and-sell-stock-iii/) / [LC 0188](../../14-2d-dp/27-0188-best-time-to-buy-and-sell-stock-iv/)
-- **With cooldown:** [LC 0309 Best Time to Buy and Sell Stock with Cooldown](../../14-2d-dp/10-0309-best-time-to-buy-and-sell-stock-with-cooldown/)
+- **At most two / k transactions:** state-machine DP: [LC 0123](../../14-2d-dp/32-0123-best-time-to-buy-and-sell-stock-iii/) / [LC 0188](../../14-2d-dp/33-0188-best-time-to-buy-and-sell-stock-iv/)
+- **With cooldown:** [LC 0309 Best Time to Buy and Sell Stock with Cooldown](../../14-2d-dp/11-0309-best-time-to-buy-and-sell-stock-with-cooldown/)
 - **Same idea on differences:** max subarray of daily changes (Kadane): [LC 0053 Maximum Subarray](../../15-greedy/03-0053-maximum-subarray/)

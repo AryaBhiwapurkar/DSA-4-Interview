@@ -92,4 +92,4 @@ max(7, 6) = **7**.
 ## Follow-ups
 - **Line version:** [LC 0198 House Robber](../03-0198-house-robber/)
 - **Circle version:** [LC 0213 House Robber II](../04-0213-house-robber-ii/)
-- **Another "return per-node info up the tree" DP:** [LC 0124 Binary Tree Maximum Path Sum](../../07-trees/51-0124-binary-tree-maximum-path-sum/)
+- **Another "return per-node info up the tree" DP:** [LC 0124 Binary Tree Maximum Path Sum](../../07-trees/59-0124-binary-tree-maximum-path-sum/)

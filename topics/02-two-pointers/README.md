@@ -111,6 +111,9 @@ out = append(append(out, a[i:]...), b[j:]...)
 - **Closest instead of exact:** same pointer moves, track the best distance (0016).
 - **One allowed mistake:** at the first mismatch, branch both ways once (0680).
 - **Many subsequence queries:** advance all words together with per-char buckets (0792).
+- **Count instead of list:** when the sum at (l, r) fits, every r' in (l, r] fits too, so add `r − l` and move l (0259).
+- **Converge over a value range, not an array:** a = 0, b = ⌊√c⌋; each comparison discards one candidate (0633).
+- **Transform with extremes at the ends:** for a parabola, the larger values sit at both ends; fill the result from the back (a ≥ 0) or front (0360).
 
 ## ⚠️ Pitfalls
 - **Sortedness is required** for converging pair sums; sorting loses original indices unless you keep (value, index) pairs.
@@ -128,13 +131,16 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 2. **Converging pointers on strings** (Easy): 0125, 0680
 3. **One pointer per string** (Easy): 0392
 4. **Fill the result from the back** (Easy): 0977, 0088
-5. **Converging pointers on a sorted array** (Medium): 0167
+5. **Converging pointers on a sorted range** (Medium): 0167, 0633
 6. **Read/write variant and three-way partition** (Medium): 0080, 0075
-7. **Greedy pointer moves: drop the shorter side** (Medium): 0011
-8. **Fix one element, then two pointers** (Medium): 0015, 0016
-9. **Fix two elements, then two pointers** (Medium): 0018
-10. **Waiting buckets per next character** (Medium): 0792
-11. **Two pointers with running maxima** (Hard): 0042
+7. **Merge inward from both ends by extreme values** (Medium): 0360
+8. **Greedy pointer moves: drop the shorter side** (Medium): 0011
+9. **Walk two strings to the first mismatch** (Medium): 0161
+10. **Subsequence scans: best word, fewest passes** (Medium): 0524, 1055
+11. **Fix one element, then two pointers** (Medium): 0015, 0016, 0259
+12. **Fix two elements, then two pointers** (Medium): 0018
+13. **Waiting buckets per next character** (Medium): 0792
+14. **Two pointers with running maxima** (Hard): 0042
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
@@ -147,11 +153,17 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 | 4 | 0977 | [Squares of a Sorted Array](07-0977-squares-of-a-sorted-array/) | Easy | Converging, fill from back | ✅ |
 | 4 | 0088 | [Merge Sorted Array](08-0088-merge-sorted-array/) | Easy | Merge from the back | ✅ |
 | 5 | 0167 | [Two Sum II - Input Array Is Sorted](09-0167-two-sum-ii-input-array-is-sorted/) | Medium | Converging pointers on sorted | ✅ |
-| 6 | 0080 | [Remove Duplicates from Sorted Array II](10-0080-remove-duplicates-from-sorted-array-ii/) | Medium | Read/write, compare k back | ✅ |
-| 6 | 0075 | [Sort Colors](11-0075-sort-colors/) | Medium | Dutch national flag | ✅ |
-| 7 | 0011 | [Container With Most Water](12-0011-container-with-most-water/) | Medium | Converging, move shorter side | ✅ |
-| 8 | 0015 | [3Sum](13-0015-3sum/) | Medium | Sort + fix one + two pointers | ✅ |
-| 8 | 0016 | [3Sum Closest](14-0016-3sum-closest/) | Medium | Sort + fix one + two pointers | ✅ |
-| 9 | 0018 | [4Sum](15-0018-4sum/) | Medium | Sort + fix two + two pointers | ✅ |
-| 10 | 0792 | [Number of Matching Subsequences](16-0792-number-of-matching-subsequences/) | Medium | Waiting buckets per next char | ✅ |
-| 11 | 0042 | [Trapping Rain Water](17-0042-trapping-rain-water/) | Hard | Two pointers with running max | ✅ |
+| 5 | 0633 | [Sum of Square Numbers](10-0633-sum-of-square-numbers/) | Medium | Converging pointers over 0..√c | ✅ |
+| 6 | 0080 | [Remove Duplicates from Sorted Array II](11-0080-remove-duplicates-from-sorted-array-ii/) | Medium | Read/write, compare k back | ✅ |
+| 6 | 0075 | [Sort Colors](12-0075-sort-colors/) | Medium | Dutch national flag | ✅ |
+| 7 | 0360 | [Sort Transformed Array](13-0360-sort-transformed-array/) | Medium | Parabola extremes at the ends, merge inward | ✅ |
+| 8 | 0011 | [Container With Most Water](14-0011-container-with-most-water/) | Medium | Converging, move shorter side | ✅ |
+| 9 | 0161 | [One Edit Distance](15-0161-one-edit-distance/) | Medium | First mismatch, then compare the rest | ✅ |
+| 10 | 0524 | [Longest Word in Dictionary through Deleting](16-0524-longest-word-in-dictionary-through-deleting/) | Medium | Subsequence check per word | ✅ |
+| 10 | 1055 | [Shortest Way to Form String](17-1055-shortest-way-to-form-string/) | Medium | Greedy passes over source | ✅ |
+| 11 | 0015 | [3Sum](18-0015-3sum/) | Medium | Sort + fix one + two pointers | ✅ |
+| 11 | 0016 | [3Sum Closest](19-0016-3sum-closest/) | Medium | Sort + fix one + two pointers | ✅ |
+| 11 | 0259 | [3Sum Smaller](20-0259-3sum-smaller/) | Medium | Sort + fix one, count r − l at once | ✅ |
+| 12 | 0018 | [4Sum](21-0018-4sum/) | Medium | Sort + fix two + two pointers | ✅ |
+| 13 | 0792 | [Number of Matching Subsequences](22-0792-number-of-matching-subsequences/) | Medium | Waiting buckets per next char | ✅ |
+| 14 | 0042 | [Trapping Rain Water](23-0042-trapping-rain-water/) | Hard | Two pointers with running max | ✅ |

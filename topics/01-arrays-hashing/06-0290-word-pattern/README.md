@@ -95,4 +95,4 @@ Split, compare lengths, then for each i check/record `p[i]→w[i]` and `w[i]→p
 
 ## Follow-ups
 - **Characters instead of words:** [LC 0205 Isomorphic Strings](../05-0205-isomorphic-strings/)
-- **No spaces in s (you choose the split):** backtracking: [LC 0291 Word Pattern II](../../10-backtracking/13-0291-word-pattern-ii/)
+- **No spaces in s (you choose the split):** backtracking: [LC 0291 Word Pattern II](../../10-backtracking/14-0291-word-pattern-ii/)

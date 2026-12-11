@@ -93,6 +93,6 @@ Example 2, row-major scan
 
 ## Follow-ups
 - **Largest island area:** [LC 0695 Max Area of Island](../03-0695-max-area-of-island/)
-- **Islands added one at a time:** [LC 0305 Number of Islands II, Union-Find](../29-0305-number-of-islands-ii/)
-- **Same count on an explicit graph:** [LC 0323 Number of Connected Components](../08-0323-number-of-connected-components-in-an-undirected-graph/)
-- **Distinct island shapes:** LC 0694 Number of Distinct Islands, record the DFS path signature (not added yet)
+- **Islands added one at a time:** [LC 0305 Number of Islands II, Union-Find](../39-0305-number-of-islands-ii/)
+- **Same count on an explicit graph:** [LC 0323 Number of Connected Components](../10-0323-number-of-connected-components-in-an-undirected-graph/)
+- **Distinct island shapes:** [LC 0694 Number of Distinct Islands, record the DFS path signature](../04-0694-number-of-distinct-islands/)

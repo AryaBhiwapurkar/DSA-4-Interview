@@ -89,4 +89,4 @@ pattern "abb", word "mee"
 ## Follow-ups
 - **Same check on two strings:** [LC 0205 Isomorphic Strings](../05-0205-isomorphic-strings/)
 - **Pattern vs words of a sentence:** [LC 0290 Word Pattern](../06-0290-word-pattern/)
-- **Group by shift instead:** [LC 0249 Group Shifted Strings](../18-0249-group-shifted-strings/)
+- **Group by shift instead:** [LC 0249 Group Shifted Strings](../19-0249-group-shifted-strings/)

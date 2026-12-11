@@ -92,5 +92,5 @@ matrix = [[1,5,9],[10,11,13],[12,13,15]], k = 8.
 
 ## Follow-ups
 - **Heap over pairs of two arrays:** [LC 0373 Find K Pairs with Smallest Sums](../07-0373-find-k-pairs-with-smallest-sums/)
-- **The staircase walk:** [LC 0240 Search a 2D Matrix II](../../05-binary-search/15-0240-search-a-2d-matrix-ii/)
-- **k-way merge with a heap:** [LC 0023 Merge k Sorted Lists](../../06-linked-list/25-0023-merge-k-sorted-lists/)
+- **The staircase walk:** [LC 0240 Search a 2D Matrix II](../../05-binary-search/16-0240-search-a-2d-matrix-ii/)
+- **k-way merge with a heap:** [LC 0023 Merge k Sorted Lists](../../06-linked-list/28-0023-merge-k-sorted-lists/)

@@ -94,4 +94,4 @@ The stale (0.2, 2) entry is never needed.
 ## Follow-ups
 - **Classic Dijkstra:** [LC 0743 Network Delay Time](../02-0743-network-delay-time/)
 - **Minimax variant:** [LC 1631 Path With Minimum Effort](../04-1631-path-with-minimum-effort/)
-- **Path length limit (Bellman-Ford rounds):** [LC 0787 Cheapest Flights Within K Stops](../06-0787-cheapest-flights-within-k-stops/)
+- **Path length limit (Bellman-Ford rounds):** [LC 0787 Cheapest Flights Within K Stops](../08-0787-cheapest-flights-within-k-stops/)

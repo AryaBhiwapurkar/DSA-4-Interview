@@ -94,5 +94,5 @@ row[c] holds "best cost to the cell above" until it's overwritten with the new v
 ## Follow-ups
 - **Count the paths instead:** [LC 0062 Unique Paths](../01-0062-unique-paths/)
 - **Triangle-shaped grid:** [LC 0120 Triangle](../05-0120-triangle/)
-- **Minimum starting health, solved right-to-left:** [LC 0174 Dungeon Game](../23-0174-dungeon-game/)
+- **Minimum starting health, solved right-to-left:** [LC 0174 Dungeon Game](../28-0174-dungeon-game/)
 - **Any direction allowed:** DP no longer works (cycles); use Dijkstra on the grid.

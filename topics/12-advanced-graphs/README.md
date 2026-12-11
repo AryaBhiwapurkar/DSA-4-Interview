@@ -82,6 +82,8 @@ return route[::-1]
 - **Maximise a product of probabilities:** max-heap Dijkstra with `p * w` (weights ≤ 1 keep it monotone) (1514).
 - **Bridges:** Tarjan disc/low; tree edge u→v is a bridge iff `low[v] > disc[u]` (1192).
 - **Verify a custom order:** rank map + compare adjacent words only (0953).
+- **Maximin path:** max-heap Dijkstra with key = `min(key, cell)` (1102), the mirror of minimax (0778, 1631).
+- **Cut vertices:** Tarjan with `low[v] >= disc[u]` for non-roots, ≥ 2 DFS children for the root; when an answer is bounded (≤ 2), just test 0 and 1 directly (1568).
 
 ## ⚠️ Pitfalls
 - **Dijkstra with negative edges** is wrong; use Bellman-Ford.
@@ -96,13 +98,14 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 
 1. **Custom order check on adjacent words** (Easy): 0953
 2. **Dijkstra with a min-heap** (Medium): 0743
-3. **Dijkstra variants: products and minimax paths** (Medium): 1514, 1631
-4. **Minimum spanning tree with Prim's** (Medium): 1584
+3. **Dijkstra variants: products, minimax and maximin paths** (Medium): 1514, 1631, 1102
+4. **Minimum spanning tree: Prim's, then Kruskal with DSU** (Medium): 1584, 1135
 5. **Bellman-Ford with an edge limit** (Medium): 0787
 6. **Minimax Dijkstra on a grid** (Hard): 0778
 7. **Build edges from order, then topo sort** (Hard): 0269
 8. **Eulerian path with Hierholzer** (Hard): 0332
 9. **Tarjan low-link to find bridges** (Hard): 1192
+10. **Cut vertices: the answer is always 0, 1 or 2** (Hard): 1568
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
@@ -110,9 +113,12 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 | 2 | 0743 | [Network Delay Time](02-0743-network-delay-time/) | Medium | Dijkstra | ✅ |
 | 3 | 1514 | [Path with Maximum Probability](03-1514-path-with-maximum-probability/) | Medium | Max-heap Dijkstra, multiply | ✅ |
 | 3 | 1631 | [Path With Minimum Effort](04-1631-path-with-minimum-effort/) | Medium | Dijkstra on max edge | ✅ |
-| 4 | 1584 | [Min Cost to Connect All Points](05-1584-min-cost-to-connect-all-points/) | Medium | MST (Prim's) | ✅ |
-| 5 | 0787 | [Cheapest Flights Within K Stops](06-0787-cheapest-flights-within-k-stops/) | Medium | Bellman-Ford, k+1 rounds | ✅ |
-| 6 | 0778 | [Swim in Rising Water](07-0778-swim-in-rising-water/) | Hard | Dijkstra on max edge | ✅ |
-| 7 | 0269 | [Alien Dictionary](08-0269-alien-dictionary/) | Hard | Topological sort on chars | ✅ |
-| 8 | 0332 | [Reconstruct Itinerary](09-0332-reconstruct-itinerary/) | Hard | Hierholzer (Eulerian path) | ✅ |
-| 9 | 1192 | [Critical Connections in a Network](10-1192-critical-connections-in-a-network/) | Hard | Tarjan's bridges | ✅ |
+| 3 | 1102 | [Path With Maximum Minimum Value](05-1102-path-with-maximum-minimum-value/) | Medium | Maximin Dijkstra with a max-heap | ✅ |
+| 4 | 1584 | [Min Cost to Connect All Points](06-1584-min-cost-to-connect-all-points/) | Medium | MST (Prim's) | ✅ |
+| 4 | 1135 | [Connecting Cities With Minimum Cost](07-1135-connecting-cities-with-minimum-cost/) | Medium | MST with Kruskal (sort edges + DSU) | ✅ |
+| 5 | 0787 | [Cheapest Flights Within K Stops](08-0787-cheapest-flights-within-k-stops/) | Medium | Bellman-Ford, k+1 rounds | ✅ |
+| 6 | 0778 | [Swim in Rising Water](09-0778-swim-in-rising-water/) | Hard | Dijkstra on max edge | ✅ |
+| 7 | 0269 | [Alien Dictionary](10-0269-alien-dictionary/) | Hard | Topological sort on chars | ✅ |
+| 8 | 0332 | [Reconstruct Itinerary](11-0332-reconstruct-itinerary/) | Hard | Hierholzer (Eulerian path) | ✅ |
+| 9 | 1192 | [Critical Connections in a Network](12-1192-critical-connections-in-a-network/) | Hard | Tarjan's bridges | ✅ |
+| 10 | 1568 | [Minimum Number of Days to Disconnect Island](13-1568-minimum-number-of-days-to-disconnect-island/) | Hard | Answer ≤ 2: try each cell, or articulation points | ✅ |

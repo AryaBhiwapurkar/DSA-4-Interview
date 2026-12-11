@@ -97,6 +97,6 @@ Add `val[s[i]]`, unless `val[s[i]] < val[s[i+1]]`, in which case subtract it.
 - Quick and bug-free: this is a warm-up.
 
 ## Follow-ups
-- **The reverse conversion:** [LC 0012 Integer to Roman](../23-0012-integer-to-roman/)
+- **The reverse conversion:** [LC 0012 Integer to Roman](../26-0012-integer-to-roman/)
 - **Validate the numeral too:** check allowed pairs and max repeats (no more than 3 of I/X/C/M, never repeat V/L/D).
 - **Right-to-left variant:** subtract if the value is smaller than the previous one added.

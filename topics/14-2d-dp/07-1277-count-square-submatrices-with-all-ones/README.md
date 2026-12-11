@@ -89,5 +89,5 @@ Four 1×1 squares + one 2×2 = 5.
 
 ## Follow-ups
 - **Largest square only:** [LC 0221 Maximal Square](../06-0221-maximal-square/)
-- **Largest rectangle (histogram per row):** [LC 0085 Maximal Rectangle](../../04-stack/19-0085-maximal-rectangle/)
-- **Count all-1 rectangles:** LC 1504 Count Submatrices With All Ones (not added yet)
+- **Largest rectangle (histogram per row):** [LC 0085 Maximal Rectangle](../../04-stack/24-0085-maximal-rectangle/)
+- **Count all-1 rectangles:** [LC 1504 Count Submatrices With All Ones](../08-1504-count-submatrices-with-all-ones/)

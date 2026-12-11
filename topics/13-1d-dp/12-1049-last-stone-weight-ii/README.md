@@ -90,5 +90,5 @@ Largest reachable ≤ 3 is 3 → answer 7 − 6 = **1**.
 
 ## Follow-ups
 - **Exact equal split:** [LC 0416 Partition Equal Subset Sum](../11-0416-partition-equal-subset-sum/)
-- **Count sign assignments that hit a target:** [LC 0494 Target Sum](../../14-2d-dp/09-0494-target-sum/)
+- **Count sign assignments that hit a target:** [LC 0494 Target Sum](../../14-2d-dp/10-0494-target-sum/)
 - **Always smash the two heaviest (heap):** [LC 1046 Last Stone Weight](../../09-heap-priority-queue/01-1046-last-stone-weight/)

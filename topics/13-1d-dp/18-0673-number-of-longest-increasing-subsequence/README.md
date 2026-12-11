@@ -94,5 +94,5 @@ Max len 5 → **3**.
 
 ## Follow-ups
 - **Length only, O(n log n):** [LC 0300 Longest Increasing Subsequence](../17-0300-longest-increasing-subsequence/)
-- **2-D LIS:** [LC 0354 Russian Doll Envelopes](../23-0354-russian-doll-envelopes/)
-- **Counting subsequences matching a pattern:** [LC 0115 Distinct Subsequences](../../14-2d-dp/18-0115-distinct-subsequences/)
+- **2-D LIS:** [LC 0354 Russian Doll Envelopes](../24-0354-russian-doll-envelopes/)
+- **Counting subsequences matching a pattern:** [LC 0115 Distinct Subsequences](../../14-2d-dp/23-0115-distinct-subsequences/)

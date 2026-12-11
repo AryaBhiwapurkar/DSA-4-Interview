@@ -98,5 +98,5 @@ lps[3] = 2 > 0, p = 4 − 2 = 2, and 4 % 2 == 0 → **true**. For `"aba"`: lps =
 
 ## Follow-ups
 - **Prefix function in general:** [LC 0028 Find the Index of the First Occurrence in a String](../14-0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- **Same prefix function, palindrome twist:** [LC 0214 Shortest Palindrome](../39-0214-shortest-palindrome/)
+- **Same prefix function, palindrome twist:** [LC 0214 Shortest Palindrome](../48-0214-shortest-palindrome/)
 - **Smallest period of any string:** n − lps[n−1], even when it doesn't divide n.

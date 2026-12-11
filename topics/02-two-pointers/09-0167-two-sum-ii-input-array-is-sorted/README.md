@@ -97,6 +97,6 @@ Move l up or r down depending on the sum.
 
 ## Follow-ups
 - **Unsorted input:** hashmap: [LC 0001 Two Sum](../../01-arrays-hashing/04-0001-two-sum/)
-- **Three numbers summing to zero:** sort + fix one + this: [LC 0015 3Sum](../13-0015-3sum/)
-- **Input is a BST:** in-order iterators from both ends: LC 0653 Two Sum IV - Input is a BST (not added yet)
+- **Three numbers summing to zero:** sort + fix one + this: [LC 0015 3Sum](../18-0015-3sum/)
+- **Input is a BST:** in-order iterators from both ends: [LC 0653 Two Sum IV - Input is a BST](../../07-trees/18-0653-two-sum-iv-input-is-a-bst/)
 - **Count pairs with sum < target:** when the sum is small, all pairs (l, l+1..r) count: add r - l, then l++.

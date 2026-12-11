@@ -87,6 +87,8 @@ def median():
 - **Sort by one key, heap on the other:** ratio sorted, max-heap keeps the k smallest qualities (0857).
 - **Inverted tie-break in a size-k heap:** the top must be the worst candidate (0692); binary search can replace a heap on sorted input (0658, 0378).
 - **Heap flood fill:** process cells lowest-wall-first from the border (0407).
+- **Sum × min over a chosen set:** sort by the min factor descending so the current item is the min, and keep the best k sums in a min-heap (2542, 1383).
+- **Greedy with regret:** take every item in deadline order; when the total overshoots, drop the worst taken so far from a max-heap (0630).
 
 ## ⚠️ Pitfalls
 - **Wrong heap direction:** k largest needs a min-heap; k smallest needs a max-heap.
@@ -104,14 +106,16 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 3. **Top-k with custom tie-breaks and closeness** (Medium): 0692, 0658
 4. **K-way merge with a heap frontier** (Medium): 0373, 0378
 5. **Merge k sorted feeds in a design** (Medium): 0355
-6. **Frequency greedy with a max-heap** (Medium): 0621, 0767
+6. **Frequency greedy: most frequent first** (Medium): 0621, 0767, 1054
 7. **Event simulation: sort plus min-heap** (Medium): 1834
-8. **Two heaps for a running median** (Hard): 0295
-9. **Two heaps with lazy deletion** (Hard): 0480
-10. **Max-heap plus cooldown queue** (Hard): 0358
-11. **Sort, then pick the best with a heap** (Hard): 0502, 0857
-12. **K-way merge tracking the running max** (Hard): 0632
-13. **Heap-driven flood fill from the border** (Hard): 0407
+8. **Sort by one key, heap keeps best k** (Medium): 2542
+9. **Two heaps for a running median** (Hard): 0295
+10. **Two heaps with lazy deletion** (Hard): 0480
+11. **Max-heap plus cooldown queue** (Hard): 0358
+12. **Sort, then pick the best with a heap** (Hard): 0502, 0857, 1383
+13. **Greedy with regret: drop the longest so far** (Hard): 0630
+14. **K-way merge tracking the running max** (Hard): 0632
+15. **Heap-driven flood fill from the border** (Hard): 0407
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
@@ -126,11 +130,15 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 | 5 | 0355 | [Design Twitter](09-0355-design-twitter/) | Medium | Heap merge of k feeds | ✅ |
 | 6 | 0621 | [Task Scheduler](10-0621-task-scheduler/) | Medium | Greedy counting / max-heap | ✅ |
 | 6 | 0767 | [Reorganize String](11-0767-reorganize-string/) | Medium | Max-heap, place two most frequent | ✅ |
-| 7 | 1834 | [Single-Threaded CPU](12-1834-single-threaded-cpu/) | Medium | Sort by arrival + min-heap | ✅ |
-| 8 | 0295 | [Find Median from Data Stream](13-0295-find-median-from-data-stream/) | Hard | Two heaps | ✅ |
-| 9 | 0480 | [Sliding Window Median](14-0480-sliding-window-median/) | Hard | Two heaps + lazy deletion | ✅ |
-| 10 | 0358 | [Rearrange String k Distance Apart](15-0358-rearrange-string-k-distance-apart/) | Hard | Max-heap + cooldown queue | ✅ |
-| 11 | 0502 | [IPO](16-0502-ipo/) | Hard | Sort by capital + max-heap | ✅ |
-| 11 | 0857 | [Minimum Cost to Hire K Workers](17-0857-minimum-cost-to-hire-k-workers/) | Hard | Sort by ratio + max-heap | ✅ |
-| 12 | 0632 | [Smallest Range Covering Elements from K Lists](18-0632-smallest-range-covering-elements-from-k-lists/) | Hard | Min-heap of heads + running max | ✅ |
-| 13 | 0407 | [Trapping Rain Water II](19-0407-trapping-rain-water-ii/) | Hard | Min-heap flood fill from border | ✅ |
+| 6 | 1054 | [Distant Barcodes](12-1054-distant-barcodes/) | Medium | Most frequent first into even, then odd slots | ✅ |
+| 7 | 1834 | [Single-Threaded CPU](13-1834-single-threaded-cpu/) | Medium | Sort by arrival + min-heap | ✅ |
+| 8 | 2542 | [Maximum Subsequence Score](14-2542-maximum-subsequence-score/) | Medium | Sort by min factor desc + min-heap of k sums | ✅ |
+| 9 | 0295 | [Find Median from Data Stream](15-0295-find-median-from-data-stream/) | Hard | Two heaps | ✅ |
+| 10 | 0480 | [Sliding Window Median](16-0480-sliding-window-median/) | Hard | Two heaps + lazy deletion | ✅ |
+| 11 | 0358 | [Rearrange String k Distance Apart](17-0358-rearrange-string-k-distance-apart/) | Hard | Max-heap + cooldown queue | ✅ |
+| 12 | 0502 | [IPO](18-0502-ipo/) | Hard | Sort by capital + max-heap | ✅ |
+| 12 | 0857 | [Minimum Cost to Hire K Workers](19-0857-minimum-cost-to-hire-k-workers/) | Hard | Sort by ratio + max-heap | ✅ |
+| 12 | 1383 | [Maximum Performance of a Team](20-1383-maximum-performance-of-a-team/) | Hard | Sort by efficiency desc + min-heap of k speeds | ✅ |
+| 13 | 0630 | [Course Schedule III](21-0630-course-schedule-iii/) | Hard | Sort by deadline + max-heap, drop longest when late | ✅ |
+| 14 | 0632 | [Smallest Range Covering Elements from K Lists](22-0632-smallest-range-covering-elements-from-k-lists/) | Hard | Min-heap of heads + running max | ✅ |
+| 15 | 0407 | [Trapping Rain Water II](23-0407-trapping-rain-water-ii/) | Hard | Min-heap flood fill from border | ✅ |

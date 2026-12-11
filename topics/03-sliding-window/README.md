@@ -156,6 +156,8 @@ for i, x := range a {
 - **Negatives + "sum ≥ k":** prefix sums with a monotonic deque of start indices (0862).
 - **Value proximity inside an index window:** buckets of width t + 1, or an ordered set (0220).
 - **Order matters (subsequence):** forward scan to match, backward scan to tighten (0727).
+- **Mandatory deletion:** longest window with at most one zero, minus 1; the −1 also covers the all-ones case (1493).
+- **Map to a binary array first:** parity (1248) or 0/1 values (0930) turn "exactly k" counting into a binary-sum window; atMost(−1) = 0.
 
 ## ⚠️ Pitfalls
 - **Negative numbers break sum windows:** shrinking may increase the sum; use prefix sums (+ hashmap/deque) instead.
@@ -173,14 +175,15 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 2. **Fixed-size window with a set** (Easy): 0219
 3. **Variable window with a last-seen map** (Medium): 0003
 4. **Shrink while the window is invalid** (Medium): 0209, 0713
-5. **Window with a budget of mistakes** (Medium): 1004, 0424
+5. **Window with a budget of mistakes** (Medium): 1493, 1004, 0424
 6. **At most k distinct in the window** (Medium): 0904, 0340
 7. **Fixed window with matching counts** (Medium): 0567, 0438
-8. **Minimum window covering a target** (Hard): 0076, 0727
-9. **Fixed window per offset, word counts** (Hard): 0030
-10. **Exactly k = atMost(k) − atMost(k−1)** (Hard): 0992
-11. **Monotonic deque for window extremes** (Hard): 0239, 0862
-12. **Bucketing values inside a window** (Hard): 0220
+8. **Count windows: exactly k = atMost(k) − atMost(k−1)** (Medium): 0930, 1248
+9. **Minimum window covering a target** (Hard): 0076, 0727
+10. **Fixed window per offset, word counts** (Hard): 0030
+11. **atMost trick with distinct-value counts** (Hard): 0992
+12. **Monotonic deque for window extremes** (Hard): 0239, 0862
+13. **Bucketing values inside a window** (Hard): 0220
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
@@ -189,16 +192,19 @@ Solve in this order: Easy → Medium → Hard, and within each level from genuin
 | 3 | 0003 | [Longest Substring Without Repeating Characters](03-0003-longest-substring-without-repeating-characters/) | Medium | Variable window + last-seen map | ✅ |
 | 4 | 0209 | [Minimum Size Subarray Sum](04-0209-minimum-size-subarray-sum/) | Medium | Variable window, shrink while valid | ✅ |
 | 4 | 0713 | [Subarray Product Less Than K](05-0713-subarray-product-less-than-k/) | Medium | Window, count ending at r | ✅ |
-| 5 | 1004 | [Max Consecutive Ones III](06-1004-max-consecutive-ones-iii/) | Medium | Window with at most k zeros | ✅ |
-| 5 | 0424 | [Longest Repeating Character Replacement](07-0424-longest-repeating-character-replacement/) | Medium | Variable window + max freq | ✅ |
-| 6 | 0904 | [Fruit Into Baskets](08-0904-fruit-into-baskets/) | Medium | Window, at most 2 distinct | ✅ |
-| 6 | 0340 | [Longest Substring with At Most K Distinct Characters](09-0340-longest-substring-with-at-most-k-distinct-characters/) | Medium | Window + char counts | ✅ |
-| 7 | 0567 | [Permutation in String](10-0567-permutation-in-string/) | Medium | Fixed window + counts | ✅ |
-| 7 | 0438 | [Find All Anagrams in a String](11-0438-find-all-anagrams-in-a-string/) | Medium | Fixed window + count match | ✅ |
-| 8 | 0076 | [Minimum Window Substring](12-0076-minimum-window-substring/) | Hard | Variable window + need/have | ✅ |
-| 8 | 0727 | [Minimum Window Subsequence](13-0727-minimum-window-subsequence/) | Hard | Forward scan + backward shrink | ✅ |
-| 9 | 0030 | [Substring with Concatenation of All Words](14-0030-substring-with-concatenation-of-all-words/) | Hard | Fixed window per offset + counts | ✅ |
-| 10 | 0992 | [Subarrays with K Different Integers](15-0992-subarrays-with-k-different-integers/) | Hard | atMost(k) - atMost(k-1) | ✅ |
-| 11 | 0239 | [Sliding Window Maximum](16-0239-sliding-window-maximum/) | Hard | Monotonic deque | ✅ |
-| 11 | 0862 | [Shortest Subarray with Sum at Least K](17-0862-shortest-subarray-with-sum-at-least-k/) | Hard | Prefix sums + monotonic deque | ✅ |
-| 12 | 0220 | [Contains Duplicate III](18-0220-contains-duplicate-iii/) | Hard | Window + buckets / ordered set | ✅ |
+| 5 | 1493 | [Longest Subarray of 1's After Deleting One Element](06-1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium | Window with ≤ 1 zero, length − 1 | ✅ |
+| 5 | 1004 | [Max Consecutive Ones III](07-1004-max-consecutive-ones-iii/) | Medium | Window with at most k zeros | ✅ |
+| 5 | 0424 | [Longest Repeating Character Replacement](08-0424-longest-repeating-character-replacement/) | Medium | Variable window + max freq | ✅ |
+| 6 | 0904 | [Fruit Into Baskets](09-0904-fruit-into-baskets/) | Medium | Window, at most 2 distinct | ✅ |
+| 6 | 0340 | [Longest Substring with At Most K Distinct Characters](10-0340-longest-substring-with-at-most-k-distinct-characters/) | Medium | Window + char counts | ✅ |
+| 7 | 0567 | [Permutation in String](11-0567-permutation-in-string/) | Medium | Fixed window + counts | ✅ |
+| 7 | 0438 | [Find All Anagrams in a String](12-0438-find-all-anagrams-in-a-string/) | Medium | Fixed window + count match | ✅ |
+| 8 | 0930 | [Binary Subarrays With Sum](13-0930-binary-subarrays-with-sum/) | Medium | atMost(goal) − atMost(goal − 1) | ✅ |
+| 8 | 1248 | [Count Number of Nice Subarrays](14-1248-count-number-of-nice-subarrays/) | Medium | atMost(k) − atMost(k − 1) on parity | ✅ |
+| 9 | 0076 | [Minimum Window Substring](15-0076-minimum-window-substring/) | Hard | Variable window + need/have | ✅ |
+| 9 | 0727 | [Minimum Window Subsequence](16-0727-minimum-window-subsequence/) | Hard | Forward scan + backward shrink | ✅ |
+| 10 | 0030 | [Substring with Concatenation of All Words](17-0030-substring-with-concatenation-of-all-words/) | Hard | Fixed window per offset + counts | ✅ |
+| 11 | 0992 | [Subarrays with K Different Integers](18-0992-subarrays-with-k-different-integers/) | Hard | atMost(k) - atMost(k-1) | ✅ |
+| 12 | 0239 | [Sliding Window Maximum](19-0239-sliding-window-maximum/) | Hard | Monotonic deque | ✅ |
+| 12 | 0862 | [Shortest Subarray with Sum at Least K](20-0862-shortest-subarray-with-sum-at-least-k/) | Hard | Prefix sums + monotonic deque | ✅ |
+| 13 | 0220 | [Contains Duplicate III](21-0220-contains-duplicate-iii/) | Hard | Window + buckets / ordered set | ✅ |

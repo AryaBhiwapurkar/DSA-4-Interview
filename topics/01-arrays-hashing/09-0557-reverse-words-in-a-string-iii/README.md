@@ -86,5 +86,5 @@ start = 0; for i in 0..n: if i == n or s[i] == ' ': reverse s[start..i−1], sta
 - A quick idiomatic one-liner where the language allows it.
 
 ## Follow-ups
-- **Reverse the word order instead:** [LC 0151 Reverse Words in a String](../25-0151-reverse-words-in-a-string/)
-- **Same "reverse parts" trick on arrays:** [LC 0189 Rotate Array](../26-0189-rotate-array/)
+- **Reverse the word order instead:** [LC 0151 Reverse Words in a String](../28-0151-reverse-words-in-a-string/)
+- **Same "reverse parts" trick on arrays:** [LC 0189 Rotate Array](../30-0189-rotate-array/)

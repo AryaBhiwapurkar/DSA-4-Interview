@@ -29,6 +29,14 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Repeated fixed-length substrings** -> Set of windows; 2-bit rolling code for DNA (0187)
 - **Is the string a repeated block / longest palindromic prefix** -> KMP prefix function (0459, 0214)
 - **Group strings equal up to a shift / letter bijection** -> Canonical key: gaps mod 26, first-occurrence signature or two maps (0249, 0890)
+- **Four arrays, count tuples summing to 0** -> Split 2 + 2, count pair sums in a hashmap (0454)
+- **Sort without the library sort** -> Merge sort (stable, O(n) buffer) or heap sort (O(1) extra) (0912)
+- **Max gap between sorted neighbours in O(n)** -> Pigeonhole buckets of width (hi − lo)/(n − 1), min/max per bucket (0164)
+- **Next bigger number with the same digits** -> Next permutation on the digit string, then check INT_MAX (0556)
+- **Validate an IP / formatted string** -> Split keeping empty parts, check count and each part's characters (0468)
+- **Order letters by a custom alphabet** -> Count letters, emit in the custom order, append the rest (0791)
+- **Subarray of length ≥ 2 with sum a multiple of k** -> Prefix remainders + earliest index, seed {0: -1} (0523)
+- **Number to English words** -> Chunks of three digits + thousand/million/billion suffixes (0273)
 
 ## Two Pointers
 - **Sorted array + pair/target** -> Two pointers converging (0167, 0015)
@@ -46,6 +54,12 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Three distinct values, sort in one pass** -> Dutch national flag lo/mid/hi (0075)
 - **Palindrome with one deletion allowed** -> Converging; on first mismatch try skipping either side (0680)
 - **Many words: which are subsequences of s** -> Bucket words by next needed char, one pass over s (0792)
+- **Exactly one insert/delete/replace apart** -> Walk to the first mismatch, compare the rest with one skip (0161)
+- **Count triplets with sum < target** -> Sort, fix one, add r − l when the sum fits (0259)
+- **Apply ax² + bx + c to a sorted array, keep sorted** -> Two pointers from the ends, fill by the parabola's extremes (0360)
+- **Longest dictionary word that is a subsequence of s** -> Subsequence check per word, keep best by (length, lexicographic) (0524)
+- **Is c a sum of two squares** -> Converging pointers a = 0, b = ⌊√c⌋ (0633)
+- **Fewest copies of source whose subsequences concatenate to target** -> Greedy pass over source per copy; next-occurrence table to speed up (1055)
 
 ## Sliding Window
 - **Longest/shortest contiguous subarray/substring with a constraint** -> Variable window, grow right, shrink left (0003, 0076)
@@ -64,6 +78,8 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Shortest subarray with sum >= k, negatives allowed** -> Prefix sums + increasing deque of start indices (0862)
 - **Two values close in value and close in index** -> Index window + buckets of width t+1 / ordered set (0220)
 - **Shortest window containing s2 as a subsequence** -> Forward match, backward tighten (0727)
+- **Longest run of 1s after deleting one element** -> Window with ≤ 1 zero, answer = length − 1 (1493)
+- **Count subarrays with exactly k odds / binary sum = goal** -> atMost(k) − atMost(k − 1), or prefix-count map (1248, 0930)
 
 ## Stack
 - **Matching brackets / nested structure** -> Stack (0020)
@@ -83,6 +99,13 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Longest valid parentheses substring** -> Index stack seeded with -1 as base (0032)
 - **Fewest removals/insertions to balance brackets** -> Stack of unmatched indices / balance counter (1249, 0921)
 - **Largest all-ones rectangle in a grid** -> Row histograms + largest rectangle in histogram (0085)
+- **Queue using only stacks** -> Inbox/outbox stacks, pour when outbox empty (0232)
+- **Each '(' needs "))" (asymmetric brackets)** -> Owed-')' counter; fix a lone ')' when '(' arrives with odd need (1541)
+- **Iterator over a nested list / recursive structure** -> Lazy stack of (list, index) frames (0341)
+- **Lexicographically smallest subsequence of length k** -> Monotonic stack with a "can still reach k" guard (1673)
+- **Largest number from two digit arrays** -> Try each split: max subsequence per array + suffix-comparing merge (0321)
+- **Sum of (max − min) over all subarrays** -> Sum of max − sum of min, each by contribution stacks (2104)
+- **Expression with variables, simplify to polynomial** -> Two-stack evaluator over maps (sorted monomial → coefficient) (0770)
 
 ## Binary Search
 - **Sorted input, find target/boundary** -> Binary search / lower bound (0704, 0035)
@@ -103,6 +126,11 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Sorted, citation-style "h of n"** -> First i with c[i] >= n - i; answer n - i (0275)
 - **Sorted array, unknown length** -> Double hi until get(hi) >= target, then search (0702)
 - **k-th smallest pair distance / implicit sorted set** -> Binary search the value + two-pointer count <= mid (0719)
+- **Count cells in a matrix sorted both ways** -> Staircase walk, pointer only moves left (1351)
+- **Search a value in a mountain array with limited reads** -> Peak by slope, then ascending + descending searches (1095)
+- **k-th smallest in a multiplication table** -> Binary search value, count = Σ min(x / i, n) (0668)
+- **"Maximise the minimum" over contiguous pieces** -> Binary search the floor + greedy cuts, upper midpoint (1231)
+- **Longest repeated substring** -> Binary search length + Rabin-Karp, verify on hash hits (1044)
 
 ## Linked List
 - **Cycle / middle / nth from end** -> Fast & slow pointers (0141, 0019)
@@ -128,6 +156,9 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Sorted list, keep one copy** -> Unlink equal successors, don't advance after unlinking (0083)
 - **Insertion sort on a list** -> Splice each node into a dummy-headed sorted list (0147)
 - **Nested child lists** -> Splice child between node and next; pre-order (0430)
+- **Delete every node with a given value** -> Dummy head + predecessor pointer, don't advance after unlinking (0203)
+- **Split a list into k nearly equal parts** -> Count length; sizes n/k, first n%k get +1; cut tails (0725)
+- **Swap the k-th node from the start and from the end** -> Gap pointers in one pass, swap values (1721)
 
 ## Trees
 - **Depth / height / path property** -> DFS returning a value up, global for the answer (0104, 0124)
@@ -160,6 +191,13 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Min gap in a BST** -> Inorder with prev (0783)
 - **Consecutive run down a path / binary number on a path** -> Pass state down: run length, cur*2+bit (0298, 1022)
 - **Shallowest leaf** -> BFS, stop at the first leaf (0111)
+- **Inorder without recursion / in O(1) space** -> Stack of the left spine, or Morris threading (0094)
+- **BST with two values swapped** -> Inorder with prev: first descent's prev, last descent's node (0099)
+- **Vertical order, top-to-bottom within a column** -> BFS with column index, columns min..max (0314)
+- **Insert into a BST** -> Walk down by comparison, attach at the first null child (0701)
+- **Two Sum on a BST** -> Hash set during DFS, or inorder + two pointers (0653)
+- **Build a BST from its preorder** -> Shared index + upper-bound recursion, O(n) (1008)
+- **Consecutive path that may bend at a node** -> Postorder returning (inc, dec); best = inc + dec − 1 (0549)
 
 ## Tries
 - **Prefix queries / many words against one grid or stream** -> Trie (0208, 0212)
@@ -168,6 +206,8 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Maximum XOR of a pair** -> Binary trie over bits, greedy opposite bit from the top (0421)
 - **Replace each word by its shortest root** -> Trie with end marks, stop at the first mark (0648)
 - **Autocomplete top 3 per typed prefix** -> Sort + lower_bound(prefix), or trie storing top 3 per node (1268)
+- **Max XOR with x using only elements ≤ m** -> Sort queries by m, grow a binary trie offline (1707)
+- **Autocomplete as characters are typed, history counts** -> Trie with sentence counts per node + cursor; reset on '#' (0642)
 
 ## Heap / Priority Queue
 - **Kth largest/smallest, top k** -> Heap of size k (0215, 0973)
@@ -189,6 +229,9 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Top k words by frequency, ties alphabetical** -> Size-k heap with an inverted tie-break (0692)
 - **Trapped water on a 2-D height map** -> Min-heap flood fill from the border (0407)
 - **Group cost = max ratio × sum of qualities** -> Sort by ratio + max-heap keeping the k smallest (0857)
+- **Max sum(picks) × min(other key), pick k** -> Sort by the min key descending, min-heap keeps the k largest sums (2542, 1383)
+- **Most courses before deadlines** -> Sort by deadline, max-heap of durations, drop the longest when late (0630)
+- **Rearrange so no two equal values are adjacent (always possible)** -> Most frequent first into indices 0, 2, 4…, then 1, 3, 5… (1054)
 
 ## Backtracking
 - **All subsets / permutations / combinations** -> Backtracking with choose/explore/unchoose (0078, 0046, 0039)
@@ -208,6 +251,9 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Split into k equal-sum groups (n ≤ 16)** -> Bitmask DP on used set with sum % target (0698)
 - **Walk covering every open grid cell** -> DFS mark/unmark with a cells-left counter (0980)
 - **Pattern letters map to unknown substrings** -> Backtrack with map + used set (0291)
+- **List every path from source to target in a DAG** -> DFS with one shared path, no visited set (0797)
+- **Distribute n ≤ 8 items to k people, minimise the max** -> Backtrack per item, prune ≥ best, one empty bucket only (2305)
+- **Form a square / 4 equal sides from sticks** -> Sort desc, fill 4 buckets, skip equal fills (0473)
 
 ## Graphs
 - **Grid of islands / connected regions** -> DFS/BFS flood fill (0200)
@@ -228,7 +274,7 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Distance from every cell to its nearest 0** -> Multi-source BFS from all 0s (0542)
 - **Min total distance to ALL sources** -> One BFS per source, accumulate sum + reach count (0317)
 - **Combination lock / puzzle states, fewest moves** -> BFS on implicit state graph, deadends pre-visited (0752)
-- **Split nodes into two groups, edges only across** -> BFS/DFS 2-colouring (0785)
+- **Split nodes into two groups, edges only across** -> BFS/DFS 2-colouring (0785, 0886)
 - **Roots that minimise tree height** -> Trim leaves layer by layer, last 1-2 remain (0310)
 - **Flip one cell to make the largest island** -> Label islands with id + size, sum distinct neighbour ids (0827)
 - **Land cells that can't reach the border** -> Flood from border, count what's left (1020)
@@ -238,10 +284,20 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Friend circles / provinces from adjacency matrix** -> DFS components or Union-Find (0547)
 - **Jump ±arr[i], can you reach a 0** -> BFS/DFS over indices (1306)
 - **Perimeter of a grid island** -> 4 per land cell minus 2 per shared edge (0463)
+- **Count islands up to translation** -> Flood fill, store cells relative to the first cell, hash set of shapes (0694)
+- **Merge records that share any key (emails)** -> Union-Find: map each key to its first owner (0721)
+- **Water cell farthest from any land** -> Multi-source BFS from all land, answer = last layer (1162)
+- **Islands that don't touch the edge** -> Flood from the border first, then count islands (1254)
+- **Return every shortest transformation sequence** -> Level BFS building parents, then backtrack (0126)
+- **Meeting point minimising total Manhattan distance** -> Median of rows and median of columns (0296)
+- **Rooted tree + one extra directed edge** -> Two-parent candidates, then Union-Find cycle check (0685)
+- **Fewest moves to solve a small puzzle board** -> BFS over serialised board states (0773)
+- **Shortest walk visiting every node (revisits allowed)** -> BFS over (node, visited-mask), all nodes as sources (0847)
+- **Jump to i±1 or any equal value, fewest jumps** -> BFS + value buckets, clear each bucket after use (1345)
 
 ## Advanced Graphs
 - **Shortest path, non-negative weights** -> Dijkstra (0743)
-- **Connect all points with min total cost** -> MST, Prim's or Kruskal's (1584)
+- **Connect all points with min total cost** -> MST, Prim's or Kruskal's (1584, 1135)
 - **Shortest path with at most k edges** -> Bellman-Ford, k+1 rounds (0787)
 - **Path cost = max cell/edge on the path** -> Dijkstra with max instead of +, or binary search + flood fill (0778, 1631)
 - **Use every edge exactly once / itinerary** -> Hierholzer post-order DFS, reverse at the end (0332)
@@ -249,6 +305,8 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Maximise product of edge probabilities** -> Max-heap Dijkstra with multiplication (1514)
 - **Edges whose removal disconnects the graph** -> Tarjan bridges, low[v] > disc[u] (1192)
 - **Are words sorted in a custom alphabet?** -> Rank map, compare adjacent pairs, prefix rule (0953)
+- **Maximise the smallest value on a path** -> Max-heap Dijkstra, key = min along the path (1102)
+- **Min cells to remove to break connectivity** -> Answer ≤ 2: count islands, try each cell or find an articulation point (1568)
 
 ## 1-D DP
 - **Count ways / min cost to reach step i** -> dp[i] from dp[i-1], dp[i-2] (0070, 0746)
@@ -272,6 +330,7 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Words that are concatenations of other list words** -> Sort by length, Word Break vs shorter words (0472)
 - **Decode with '*' wildcards, mod 1e9+7** -> Decode Ways recurrence with per-case multipliers (0639)
 - **Smash stones / ± signs, minimise the result** -> Min-difference partition, 0/1 knapsack to total/2 (1049)
+- **Distinct binary subsequences without leading zeros** -> end0 / end1 counters, overwrite on each digit, + 1 for "0" (1987)
 
 ## 2-D DP
 - **Two strings, compare/align** -> dp[i][j] over prefixes (1143, 0072)
@@ -299,6 +358,13 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Min starting resource to survive a grid path** -> Backward DP, need = max(1, min(next) − cell) (0174)
 - **Count all-1 squares** -> Maximal-square DP, sum the table (1277)
 - **Glob pattern with `?` and `*`** -> Prefix DP; `*` = dp[i][j−1] or dp[i−1][j] (0044)
+- **Insertions/deletions to make a palindrome** -> n − longest palindromic subsequence (1312, 1216)
+- **Weighted deletions to make two strings equal** -> LCS-style DP with ASCII costs (0712)
+- **Count all-1 rectangles** -> Per-row column heights, count rectangles by bottom-right corner (1504)
+- **Falling path, can't reuse the column above** -> Keep best and second-best of the previous row (1289)
+- **Go there and back collecting once** -> Two walkers at once, DP over (step, r1, r2) (0741)
+- **Merge exactly k adjacent piles** -> Feasible iff (n−1) % (k−1) == 0; interval DP stepping by k−1 (1000)
+- **Score grows with group size, removals merge groups** -> dp(i, j, k) with k equal boxes glued on the left (0546)
 
 ## Greedy
 - **Max subarray sum** -> Kadane (0053)
@@ -329,6 +395,10 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Online booking without overlap** -> Sorted map, check predecessor and successor (0729)
 - **Stream of numbers → disjoint ranges** -> Sorted map start→end, merge left/right on add (0352)
 - **Outline or height profile of overlapping rectangles** -> Sweep edges + max-heap of (height, right), lazy pop (0218)
+- **Missing numbers of [lower, upper] as ranges** -> Gap scan with sentinels lower − 1 and upper + 1 (0163)
+- **Many range increments, read the array once at the end** -> Difference array: +inc at start, −inc at end + 1, prefix sum (0370)
+- **Reject a booking that would triple-book** -> Keep double-booked overlaps; reject if the new event hits one (0731)
+- **Area of a union of rectangles** -> Sweep x, union length of active y-intervals per strip (0850)
 
 ## Math & Geometry
 - **Integer palindrome, no strings** -> Reverse half; reject negatives and trailing zeros (0009)
@@ -349,6 +419,9 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **a^b mod m with b as a digit array** -> res = res^10 · a^d per digit (0372)
 - **Transpose a non-square matrix** -> New n × m grid, t[c][r] = m[r][c] (0867)
 - **Smallest axis-aligned rectangle from points** -> Diagonal pairs + set lookup of the other corners (0939)
+- **Spiral outward from a start cell, may leave the grid** -> Runs 1,1,2,2,...; record in-bounds cells (0885)
+- **Smallest rectangle of any orientation from points** -> Hash pairs by (2·midpoint, length²); same bucket = diagonals (0963)
+- **k-th lexicographic permutation of 1..n** -> Factorial number system: idx = k / (i−1)! on unused digits (0060)
 
 ## Bit Manipulation
 - **Every element twice except one** -> XOR all (0136)
@@ -373,6 +446,9 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Did this move win the n × n game?** -> ±1 counters per row/col/diagonal, win at |count| == n (0348)
 - **Bounded FIFO reusing slots** -> Ring buffer: array + head + count (0622)
 - **Build a hash map from scratch** -> Prime bucket count + separate chaining (0706)
+- **Allow an event at most once per N seconds per key** -> Hash map key → next allowed time (0359)
+- **Pop the most frequent element, ties by recency** -> freq map + group[k] stacks, track maxFreq (0895)
+- **O(1) inc/dec with min and max key** -> Doubly linked list of count buckets + key → bucket map (0432)
 
 ## Advanced Data Structures
 - **Range sum with point updates, interleaved** -> Fenwick tree or segment tree (0307)
@@ -380,3 +456,5 @@ Read the problem, spot the signal, pick the pattern. Numbers are LC problems in 
 - **Count pairs i < j with a condition like a[i] > 2·a[j]** -> Merge sort, count with a two-pointer pass between the sorted halves, then merge (0493)
 - **Max overlap / k-booking over coordinates up to 10⁹** -> Difference map sweep (+1 start, −1 end), or dynamic segment tree with lazy max (0732)
 - **Add / remove / query covered half-open ranges** -> Ordered map of disjoint merged intervals, or a sorted boundary list + bisect (0715)
+- **Rectangle sums with point updates** -> 2-D Fenwick tree, inclusion-exclusion over four prefixes (0308)
+- **Count subarrays with sum in [lower, upper]** -> Prefix sums, merge-sort pair counting with two pointers (0327)

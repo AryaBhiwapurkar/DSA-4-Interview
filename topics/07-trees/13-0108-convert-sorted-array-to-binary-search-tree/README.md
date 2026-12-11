@@ -86,6 +86,6 @@ Same splits without recursion: create the root, push its pending ranges, fill ch
 - Index-based recursion, O(n) total.
 
 ## Follow-ups
-- **Sorted linked list input:** find the middle with slow/fast or simulate inorder: [LC 0109 Convert Sorted List to Binary Search Tree](../47-0109-convert-sorted-list-to-binary-search-tree/)
-- **Rebalance an existing BST:** inorder to an array, then this: [LC 1382 Balance a Binary Search Tree](../46-1382-balance-a-binary-search-tree/)
+- **Sorted linked list input:** find the middle with slow/fast or simulate inorder: [LC 0109 Convert Sorted List to Binary Search Tree](../55-0109-convert-sorted-list-to-binary-search-tree/)
+- **Rebalance an existing BST:** inorder to an array, then this: [LC 1382 Balance a Binary Search Tree](../54-1382-balance-a-binary-search-tree/)
 - **Check balance:** [LC 0110 Balanced Binary Tree](../11-0110-balanced-binary-tree/)

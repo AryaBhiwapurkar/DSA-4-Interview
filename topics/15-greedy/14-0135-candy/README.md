@@ -93,5 +93,5 @@ The peak 5 needs 3 from the left but 4 from the right (it sits above a descent o
 - Optionally, the O(1)-space slope method.
 
 ## Follow-ups
-- **Same left/right two-pass idea:** [LC 0042 Trapping Rain Water](../../02-two-pointers/17-0042-trapping-rain-water/), [LC 0238 Product of Array Except Self](../../01-arrays-hashing/28-0238-product-of-array-except-self/)
+- **Same left/right two-pass idea:** [LC 0042 Trapping Rain Water](../../02-two-pointers/23-0042-trapping-rain-water/), [LC 0238 Product of Array Except Self](../../01-arrays-hashing/33-0238-product-of-array-except-self/)
 - **Return the actual distribution:** return `c` instead of its sum.

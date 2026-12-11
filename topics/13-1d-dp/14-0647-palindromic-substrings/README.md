@@ -92,5 +92,5 @@ Sum successful expansion steps over all 2n-1 centers.
 
 ## Follow-ups
 - **Longest instead of count:** [LC 0005 Longest Palindromic Substring](../15-0005-longest-palindromic-substring/)
-- **Min cuts to split into palindromes:** [LC 0132 Palindrome Partitioning II](../22-0132-palindrome-partitioning-ii/). Precompute pal[i][j], then 1-D DP.
-- **List all partitions:** [LC 0131 Palindrome Partitioning](../../10-backtracking/10-0131-palindrome-partitioning/)
+- **Min cuts to split into palindromes:** [LC 0132 Palindrome Partitioning II](../23-0132-palindrome-partitioning-ii/). Precompute pal[i][j], then 1-D DP.
+- **List all partitions:** [LC 0131 Palindrome Partitioning](../../10-backtracking/11-0131-palindrome-partitioning/)

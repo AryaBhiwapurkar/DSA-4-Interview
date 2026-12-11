@@ -93,5 +93,5 @@ Written "10101" (least significant first) → reversed **"10101"**.
 
 ## Follow-ups
 - **Decimal strings:** [LC 0415 Add Strings](../../17-math-geometry/03-0415-add-strings/). Same loop with base 10.
-- **Digits in linked lists:** [LC 0002 Add Two Numbers](../../06-linked-list/10-0002-add-two-numbers/)
+- **Digits in linked lists:** [LC 0002 Add Two Numbers](../../06-linked-list/12-0002-add-two-numbers/)
 - **Add without + at all:** [LC 0371 Sum of Two Integers](../10-0371-sum-of-two-integers/)

@@ -91,5 +91,5 @@ n = 10, bad = 7.
 
 ## Follow-ups
 - **Plain search in a sorted array:** [LC 0704 Binary Search](../01-0704-binary-search/)
-- **First and last position of a value:** [LC 0034 Find First and Last Position of Element in Sorted Array](../06-0034-find-first-and-last-position-of-element-in-sorted-array/)
-- **Predicate over an answer range instead of indices:** [LC 0875 Koko Eating Bananas](../17-0875-koko-eating-bananas/)
+- **First and last position of a value:** [LC 0034 Find First and Last Position of Element in Sorted Array](../07-0034-find-first-and-last-position-of-element-in-sorted-array/)
+- **Predicate over an answer range instead of indices:** [LC 0875 Koko Eating Bananas](../18-0875-koko-eating-bananas/)

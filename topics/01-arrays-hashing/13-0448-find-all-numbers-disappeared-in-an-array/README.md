@@ -96,6 +96,6 @@ Still positive: indices 4 and 5 → **[5,6]**.
 - O(1) extra space, with output space excluded explicitly.
 
 ## Follow-ups
-- **Smallest missing positive, arbitrary values:** [LC 0041 First Missing Positive](../38-0041-first-missing-positive/)
-- **Values seen twice instead of never:** LC 0442 Find All Duplicates in an Array (not added yet). Report j + 1 when nums[j] is already negative.
+- **Smallest missing positive, arbitrary values:** [LC 0041 First Missing Positive](../47-0041-first-missing-positive/)
+- **Values seen twice instead of never:** [LC 0442 Find All Duplicates in an Array](../17-0442-find-all-duplicates-in-an-array/). Report j + 1 when nums[j] is already negative.
 - **Exactly one missing in 0..n:** [LC 0268 Missing Number](../../18-bit-manipulation/02-0268-missing-number/)

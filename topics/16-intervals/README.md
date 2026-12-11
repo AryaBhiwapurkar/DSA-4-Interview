@@ -69,6 +69,9 @@ for q, qi in sorted((q, k) for k, q in enumerate(queries)):
 - **Intersect two sorted lists:** overlap = `[max starts, min ends]`; advance whichever interval ends first (0986).
 - **Max load or overlap over time:** difference array for small coordinates, else sorted events with ends before starts on ties (1094); max height instead of count → max-heap with lazy removal (0218).
 - **Online intervals:** sorted map start → end; check or merge only the predecessor and successor (0729, 0352).
+- **Gaps instead of runs:** scan (lower − 1, nums..., upper + 1) and emit [prev + 1, cur − 1] whenever cur − prev ≥ 2 (0163).
+- **At most k overlapping bookings:** k = 2 → keep the double-booked overlaps and reject anything hitting one (0731); general k → difference-map sweep (0732).
+- **2-D union area:** sweep x; each strip adds width × union length of the active y-intervals (0850).
 
 ## ⚠️ Pitfalls
 - **`<` vs `<=`** for touching intervals: read the statement carefully.
@@ -81,32 +84,38 @@ for q, qi in sorted((q, k) for k, q in enumerate(queries)):
 
 Solve in this order: Easy → Medium → Hard, and within each level from genuinely easier to harder. Problems in the same step are about the same level; do them in any order.
 
-1. **Scan consecutive runs into ranges** (Easy): 0228
+1. **Scan sorted values into runs and gaps** (Easy): 0228, 0163
 2. **Sort by start, compare neighbours** (Easy): 0252
 3. **Sort by start and merge overlaps** (Medium): 0056
 4. **Insert in three phases without re-sorting** (Medium): 0057
 5. **Two pointers over two sorted lists** (Medium): 0986
 6. **Sort by end, greedily keep earliest finishers** (Medium): 0435, 0452, 0646
 7. **Count concurrent intervals with sorted ends** (Medium): 0253
-8. **Difference array for load over time** (Medium): 1094
+8. **Difference array: range updates, then prefix sum** (Medium): 0370, 1094
 9. **Sorted map: check predecessor and successor** (Medium): 0729
-10. **Sorted map: merge with neighbours on insert** (Hard): 0352
-11. **Offline queries sorted, min-heap of sizes** (Hard): 1851
-12. **Sweep edges with a lazy max-heap** (Hard): 0218
+10. **Keep double-booked overlaps to reject triples** (Medium): 0731
+11. **Sorted map: merge with neighbours on insert** (Hard): 0352
+12. **Offline queries sorted, min-heap of sizes** (Hard): 1851
+13. **Sweep edges with a lazy max-heap** (Hard): 0218
+14. **Sweep x, union of active y-intervals** (Hard): 0850
 
 | Step | # | Problem | Difficulty | Pattern | Status |
 |-----:|---|---------|------------|---------|--------|
 | 1 | 0228 | [Summary Ranges](01-0228-summary-ranges/) | Easy | Linear scan of runs | ✅ |
-| 2 | 0252 | [Meeting Rooms](02-0252-meeting-rooms/) | Easy | Sort + check overlap | ✅ |
-| 3 | 0056 | [Merge Intervals](03-0056-merge-intervals/) | Medium | Sort by start + merge | ✅ |
-| 4 | 0057 | [Insert Interval](04-0057-insert-interval/) | Medium | Merge on the fly | ✅ |
-| 5 | 0986 | [Interval List Intersections](05-0986-interval-list-intersections/) | Medium | Two pointers, advance the earlier end | ✅ |
-| 6 | 0435 | [Non-overlapping Intervals](06-0435-non-overlapping-intervals/) | Medium | Sort by end, greedy | ✅ |
-| 6 | 0452 | [Minimum Number of Arrows to Burst Balloons](07-0452-minimum-number-of-arrows-to-burst-balloons/) | Medium | Sort by end, greedy | ✅ |
-| 6 | 0646 | [Maximum Length of Pair Chain](08-0646-maximum-length-of-pair-chain/) | Medium | Sort by end, greedy (strict) | ✅ |
-| 7 | 0253 | [Meeting Rooms II](09-0253-meeting-rooms-ii/) | Medium | Sorted starts/ends or min-heap | ✅ |
-| 8 | 1094 | [Car Pooling](10-1094-car-pooling/) | Medium | Difference array / sweep line | ✅ |
-| 9 | 0729 | [My Calendar I](11-0729-my-calendar-i/) | Medium | Sorted map, check both neighbours | ✅ |
-| 10 | 0352 | [Data Stream as Disjoint Intervals](12-0352-data-stream-as-disjoint-intervals/) | Hard | Sorted map, merge with neighbours | ✅ |
-| 11 | 1851 | [Minimum Interval to Include Each Query](13-1851-minimum-interval-to-include-each-query/) | Hard | Sort queries + min-heap | ✅ |
-| 12 | 0218 | [The Skyline Problem](14-0218-the-skyline-problem/) | Hard | Sweep + max-heap, lazy removal | ✅ |
+| 1 | 0163 | [Missing Ranges](02-0163-missing-ranges/) | Easy | Gap scan with sentinels | ✅ |
+| 2 | 0252 | [Meeting Rooms](03-0252-meeting-rooms/) | Easy | Sort + check overlap | ✅ |
+| 3 | 0056 | [Merge Intervals](04-0056-merge-intervals/) | Medium | Sort by start + merge | ✅ |
+| 4 | 0057 | [Insert Interval](05-0057-insert-interval/) | Medium | Merge on the fly | ✅ |
+| 5 | 0986 | [Interval List Intersections](06-0986-interval-list-intersections/) | Medium | Two pointers, advance the earlier end | ✅ |
+| 6 | 0435 | [Non-overlapping Intervals](07-0435-non-overlapping-intervals/) | Medium | Sort by end, greedy | ✅ |
+| 6 | 0452 | [Minimum Number of Arrows to Burst Balloons](08-0452-minimum-number-of-arrows-to-burst-balloons/) | Medium | Sort by end, greedy | ✅ |
+| 6 | 0646 | [Maximum Length of Pair Chain](09-0646-maximum-length-of-pair-chain/) | Medium | Sort by end, greedy (strict) | ✅ |
+| 7 | 0253 | [Meeting Rooms II](10-0253-meeting-rooms-ii/) | Medium | Sorted starts/ends or min-heap | ✅ |
+| 8 | 0370 | [Range Addition](11-0370-range-addition/) | Medium | Difference array + prefix sum | ✅ |
+| 8 | 1094 | [Car Pooling](12-1094-car-pooling/) | Medium | Difference array / sweep line | ✅ |
+| 9 | 0729 | [My Calendar I](13-0729-my-calendar-i/) | Medium | Sorted map, check both neighbours | ✅ |
+| 10 | 0731 | [My Calendar II](14-0731-my-calendar-ii/) | Medium | Bookings + double-booked overlaps | ✅ |
+| 11 | 0352 | [Data Stream as Disjoint Intervals](15-0352-data-stream-as-disjoint-intervals/) | Hard | Sorted map, merge with neighbours | ✅ |
+| 12 | 1851 | [Minimum Interval to Include Each Query](16-1851-minimum-interval-to-include-each-query/) | Hard | Sort queries + min-heap | ✅ |
+| 13 | 0218 | [The Skyline Problem](17-0218-the-skyline-problem/) | Hard | Sweep + max-heap, lazy removal | ✅ |
+| 14 | 0850 | [Rectangle Area II](18-0850-rectangle-area-ii/) | Hard | Sweep x, union of active y-intervals | ✅ |

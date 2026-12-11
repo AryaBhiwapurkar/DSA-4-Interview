@@ -84,6 +84,6 @@ Preorder strings with null markers and value delimiters (e.g. `,4,1,#,#,2,#,#`),
 - State O(m·n) and know the O(m + n) serialize + KMP improvement.
 
 ## Follow-ups
-- **Find all duplicate subtrees:** serialize each subtree into a hashmap: [LC 0652 Find Duplicate Subtrees](../50-0652-find-duplicate-subtrees/)
+- **Find all duplicate subtrees:** serialize each subtree into a hashmap: [LC 0652 Find Duplicate Subtrees](../58-0652-find-duplicate-subtrees/)
 - **Substring search in linear time:** [LC 0028 Find the Index of the First Occurrence in a String](../../01-arrays-hashing/14-0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Merkle hashing:** hash each subtree bottom-up and compare hashes.

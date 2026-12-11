@@ -85,6 +85,6 @@ After insert("apple") and insert("app"):
 
 ## Follow-ups
 - **Wildcard search ('.'):** [LC 0211 Design Add and Search Words Data Structure](../04-0211-design-add-and-search-words-data-structure/)
-- **Many words on a grid:** [LC 0212 Word Search II](../06-0212-word-search-ii/)
+- **Many words on a grid:** [LC 0212 Word Search II](../08-0212-word-search-ii/)
 - **Autocomplete suggestions:** [LC 1268 Search Suggestions System](../03-1268-search-suggestions-system/)
 - **Prefix shared by all words:** [LC 0014 Longest Common Prefix](../../01-arrays-hashing/08-0014-longest-common-prefix/)

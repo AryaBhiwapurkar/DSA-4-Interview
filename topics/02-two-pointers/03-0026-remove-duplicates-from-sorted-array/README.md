@@ -91,7 +91,7 @@ Return 2.
 - Use of the sorted property (no set needed).
 
 ## Follow-ups
-- **Allow at most two copies:** compare with nums[k-2]: [LC 0080 Remove Duplicates from Sorted Array II](../10-0080-remove-duplicates-from-sorted-array-ii/)
+- **Allow at most two copies:** compare with nums[k-2]: [LC 0080 Remove Duplicates from Sorted Array II](../11-0080-remove-duplicates-from-sorted-array-ii/)
 - **Remove a given value instead:** [LC 0027 Remove Element](../01-0027-remove-element/)
 - **Same on a sorted linked list:** [LC 0083 Remove Duplicates from Sorted List](../../06-linked-list/02-0083-remove-duplicates-from-sorted-list/)
 - **Unsorted input:** needs a hash set to track seen values (O(n) space).

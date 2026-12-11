@@ -91,5 +91,5 @@ For each start, multiply forward and stop when the product reaches k. Fine for s
 
 ## Follow-ups
 - **Sum version, shortest window:** [LC 0209 Minimum Size Subarray Sum](../04-0209-minimum-size-subarray-sum/)
-- **Exactly k via atMost(k) − atMost(k−1):** [LC 0992 Subarrays with K Different Integers](../15-0992-subarrays-with-k-different-integers/)
-- **Negatives allowed (sums):** [LC 0560 Subarray Sum Equals K](../../01-arrays-hashing/30-0560-subarray-sum-equals-k/)
+- **Exactly k via atMost(k) − atMost(k−1):** [LC 0992 Subarrays with K Different Integers](../18-0992-subarrays-with-k-different-integers/)
+- **Negatives allowed (sums):** [LC 0560 Subarray Sum Equals K](../../01-arrays-hashing/35-0560-subarray-sum-equals-k/)

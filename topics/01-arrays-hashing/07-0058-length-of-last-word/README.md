@@ -98,5 +98,5 @@ Index from the end, skip spaces, then count characters until a space.
 - Correct loop bounds.
 
 ## Follow-ups
-- **Reverse the order of all words:** [LC 0151 Reverse Words in a String](../25-0151-reverse-words-in-a-string/)
+- **Reverse the order of all words:** [LC 0151 Reverse Words in a String](../28-0151-reverse-words-in-a-string/)
 - **Length of the longest word:** single forward pass with a running counter.

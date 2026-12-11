@@ -90,6 +90,6 @@ heights = [[1,10],[2,3]].
 - Binary search + BFS (or Union-Find) as alternatives, with trade-offs.
 
 ## Follow-ups
-- **Same minimax on cell heights:** [LC 0778 Swim in Rising Water](../07-0778-swim-in-rising-water/)
+- **Same minimax on cell heights:** [LC 0778 Swim in Rising Water](../09-0778-swim-in-rising-water/)
 - **Plain Dijkstra (sum of weights):** [LC 0743 Network Delay Time](../02-0743-network-delay-time/)
-- **Maximise the minimum instead:** LC 1102 Path With Maximum Minimum Value (not added yet)
+- **Maximise the minimum instead:** [LC 1102 Path With Maximum Minimum Value](../05-1102-path-with-maximum-minimum-value/)

@@ -91,5 +91,5 @@ k = 3, heap {4,5,8}
 
 ## Follow-ups
 - **Static array version:** [LC 0215 Kth Largest Element in an Array](../03-0215-kth-largest-element-in-an-array/)
-- **Median instead of k-th:** two heaps: [LC 0295 Find Median from Data Stream](../13-0295-find-median-from-data-stream/)
-- **Top k by frequency:** [LC 0347 Top K Frequent Elements](../../01-arrays-hashing/19-0347-top-k-frequent-elements/)
+- **Median instead of k-th:** two heaps: [LC 0295 Find Median from Data Stream](../15-0295-find-median-from-data-stream/)
+- **Top k by frequency:** [LC 0347 Top K Frequent Elements](../../01-arrays-hashing/21-0347-top-k-frequent-elements/)

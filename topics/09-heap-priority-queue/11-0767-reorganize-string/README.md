@@ -87,5 +87,5 @@ Check the max count; write the most frequent letter at indices 0, 2, 4, …, the
 
 ## Follow-ups
 - **Minimum time with cooldown n:** [LC 0621 Task Scheduler](../10-0621-task-scheduler/)
-- **Same letters at least k apart:** [LC 0358 Rearrange String k Distance Apart](../15-0358-rearrange-string-k-distance-apart/)
-- **Same problem on integers:** LC 1054 Distant Barcodes (not added yet)
+- **Same letters at least k apart:** [LC 0358 Rearrange String k Distance Apart](../17-0358-rearrange-string-k-distance-apart/)
+- **Same problem on integers:** [LC 1054 Distant Barcodes](../12-1054-distant-barcodes/)

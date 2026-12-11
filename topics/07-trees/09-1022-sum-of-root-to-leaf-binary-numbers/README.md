@@ -85,6 +85,6 @@ Pass the running value down and return the sum of the leaves below.
 - The doubling recurrence for building a number digit by digit.
 
 ## Follow-ups
-- **Decimal digits:** [LC 0129 Sum Root to Leaf Numbers](../28-0129-sum-root-to-leaf-numbers/)
+- **Decimal digits:** [LC 0129 Sum Root to Leaf Numbers](../31-0129-sum-root-to-leaf-numbers/)
 - **Collect the paths themselves:** [LC 0257 Binary Tree Paths](../10-0257-binary-tree-paths/)
 - **Path sum yes/no:** [LC 0112 Path Sum](../08-0112-path-sum/)
